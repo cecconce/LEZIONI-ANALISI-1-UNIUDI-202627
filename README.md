@@ -9,11 +9,55 @@ Si aggiorna ogni domenica alle 20:17 con l'attività «Aggiornamento Analisi 1»
 | N. | Data | Argomento | Cartella |
 |---|---|---|---|
 | 03 | 29/09/2026 | Logica: contronominale, $n$ pari $\iff n^2$ pari, quantificatori e insiemi | [03 LEZ UNIVERSITA'](<03%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
-| 04 | da confermare | Famiglie di insiemi, complementare e differenza, De Morgan, prodotto cartesiano, insiemi numerici | [04 LEZ UNIVERSITA'](<04%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 04 | 30/09/2026 | Famiglie di insiemi, complementare e differenza, De Morgan, prodotto cartesiano, insiemi numerici | [04 LEZ UNIVERSITA'](<04%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 06 | 02/10/2026 | Funzioni: grafico, immagine e controimmagine, iniettive/suriettive/biiettive, dominio naturale | [06 LEZ UNIVERSITA'](<06%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 07 | 06/10/2026 | Funzione composta, funzione inversa, unicità dell'inversa, invertibile $\iff$ biiettiva | [07 LEZ UNIVERSITA'](<07%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 08 | 07/10/2026 | Grafico dell'inversa, funzioni monotone e disequazioni, valore assoluto, disuguaglianza triangolare | [08 LEZ UNIVERSITA'](<08%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 09 | 09/10/2026 | Funzioni elementari: affini, potenze, pari/dispari, polinomi e razionali, radici, esponente razionale | [09 LEZ UNIVERSITA'](<09%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 10 | 12/10/2026 | Funzioni elementari: esponente reale, esponenziale, logaritmo, funzioni periodiche, seno e coseno | [10 LEZ UNIVERSITA'](<10%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+
+## Calendario ufficiale del corso (registro del prof. Freddi)
+Dal registro delle lezioni del 24/11/2026: 38 lezioni, 75 ore svolte su 96 previste. Gli argomenti sono riassunti dal registro. L'ultima colonna dice in quale cartella di questo repository l'ho studiata (vuota = ancora da studiare).
+
+| Reg. | Data | Ore | Argomenti | Cartella |
+|---|---|---|---|---|
+| 1 | 28/09/2026 | 2 | Presentazione del corso, linguaggio matematico, connettivi, tabelle di verità, logica dei circuiti, contronominale | — |
+| 2 | 29/09/2026 | 2 | Quantificatori, insiemi, paradosso di Russell, insieme vuoto, inclusione, insieme delle parti, unione e intersezione | 03 |
+| 3 | 30/09/2026 | 2 | Famiglie di insiemi, complementare e differenza, prodotto cartesiano, insiemi numerici, irrazionalità di √2, rappresentazione decimale, intervalli | 04, 05 |
+| 4 | 02/10/2026 | 6 | Funzioni: dominio, codominio, legge, immagine e controimmagine, iniettive/suriettive/biiettive, dominio naturale | 06 |
+| 5 | 06/10/2026 | 2 | Funzioni composte e restrizione, funzione inversa, unicità dell'inversa, invertibile ⇔ biiettiva | 07 |
+| 6 | 07/10/2026 | 2 | Grafico dell'inversa, funzioni monotone, monotonia e invertibilità, valore assoluto, disuguaglianze col valore assoluto | 08 |
+| 7 | 09/10/2026 | 2 | Funzioni affini, potenze a esponente naturale, polinomi e funzioni razionali, radici | 09 |
+| 8 | 12/10/2026 | 2 | Potenza a esponente razionale e reale, esponenziale, logaritmo, disuguaglianze con esponenziali e logaritmi, funzioni periodiche, seno e coseno | 10 |
+| 9 | 13/10/2026 | 2 | Seno e coseno, arcoseno e arcocoseno, tangente e arcotangente, funzioni iperboliche |  |
+| 10 | 14/10/2026 | 2 | Massimo e minimo, maggioranti e minoranti, estremo superiore e inferiore, insiemi limitati |  |
+| 11 | 15/10/2026 | 1 | Proprietà caratteristiche di sup e inf, funzioni reali limitate |  |
+| 12 | 16/10/2026 | 2 | Operazioni binarie, gruppi, campi, campi ordinati completi, proprietà dei reali, densità di ℚ in ℝ, principio di induzione |  |
+| 13 | 19/10/2026 | 2 | Principio di induzione, disuguaglianza di Bernoulli, somma geometrica, fattoriale e binomiali, binomio di Newton |  |
+| 14 | 20/10/2026 | 2 | Campo dei numeri complessi, forma algebrica, coordinate polari, notazione esponenziale |  |
+| 15 | 21/10/2026 | 2 | Notazione esponenziale, radici n-esime di un numero complesso |  |
+| 16 | 22/10/2026 | 1 | Teorema fondamentale dell'algebra, equazioni in campo complesso |  |
+| 17 | 23/10/2026 | 2 | Disuguaglianza di Young, problema isoperimetrico, disuguaglianze tra le medie, cardinalità, equipotenza, insiemi numerabili |  |
+| 18 | 26/10/2026 | 2 | Non numerabilità di ℝ, disposizioni con e senza ripetizione, permutazioni, cardinalità dei sottoinsiemi, topologia: punti interni e aperti |  |
+| 19 | 27/10/2026 | 2 | Insiemi chiusi, intorni, punti aderenti e chiusura, punti di accumulazione |  |
+| 20 | 28/10/2026 | 2 | Parte interna, frontiera, limiti per x → +∞ |  |
+| 21 | 30/10/2026 | 2 | Unicità del limite, limite di una successione, limitatezza delle successioni convergenti |  |
+| 22 | 02/11/2026 | 2 | Limiti di successioni monotone, limiti per x → −∞, limiti al finito, definizione unificata di limite |  |
+| 23 | 03/11/2026 | 2 | Limiti destro e sinistro, limiti di funzioni monotone, permanenza del segno, calcolo dei limiti |  |
+| 24 | 04/11/2026 | 2 | Funzione continua in un punto, funzioni lipschitziane e loro continuità, continuità del seno |  |
+| 25 | 05/11/2026 | 1 | Esercizi sui limiti in forma indeterminata |  |
+| 26 | 06/11/2026 | 2 | Teorema del confronto, limiti di funzioni composte, cambio di variabile nei limiti |  |
+| 27 | 09/11/2026 | 2 | Limiti di funzioni mediante successioni, sottosuccessioni |  |
+| 28 | 10/11/2026 | 2 | Successioni definite per induzione |  |
+| 29 | 11/11/2026 | 2 | Limite di ⁿ√n, o piccolo, il numero e di Eulero |  |
+| 30 | 12/11/2026 | 1 | Limite inferiore e superiore di una successione, criterio della radice per le successioni |  |
+| 31 | 13/11/2026 | 2 | Limiti fondamentali |  |
+| 32 | 16/11/2026 | 2 | Teorema degli zeri, teorema di Bolzano-Weierstrass |  |
+| 33 | 17/11/2026 | 2 | Teorema di Weierstrass, funzioni uniformemente continue, teorema di Heine-Cantor |  |
+| 34 | 18/11/2026 | 2 | Derivata, regole di derivazione, derivate delle funzioni elementari, funzioni composte e inversa |  |
+| 35 | 19/11/2026 | 1 | Derivate di ordine superiore, retta tangente, problemi di massimo e minimo, massimi e minimi locali |  |
+| 36 | 20/11/2026 | 2 | Teorema dei punti critici, teoremi di Rolle, Cauchy e Lagrange, funzioni con derivata nulla in un intervallo |  |
+| 37 | 23/11/2026 | 2 | Esempi di equazioni differenziali, criterio di monotonia, teoremi di de l'Hôpital, approssimazione del grafico |  |
+| 38 | 24/11/2026 | 2 | Approssimazione del grafico, teorema di Taylor, simboli di Landau, irrazionalità di e, calcolo approssimato |  |
 
 Ultimo aggiornamento: 2026-11-30

@@ -1,7 +1,7 @@
 # 04 LEZ UNIVERSITA' – Famiglie di insiemi, De Morgan, prodotto cartesiano, insiemi numerici
 
 - **Docente:** prof. Lorenzo Freddi – Analisi Matematica 1, Università di Udine, a.a. 2026/27
-- **Data della lezione:** da confermare (videolezione successiva alla lezione 03 del 29/09/2026)
+- **Data della lezione:** 30/09/2026 (dal registro ufficiale del prof., lezione n. 3)
 - **Studiata in chat:** dal 05/10/2026 al 18/10/2026
 
 ## Argomenti trattati
@@ -311,7 +311,7 @@ $$(A \cap B)^C = \{1,3,4,5,6\}, \qquad A^C \cup B^C = \{3,4,5,6\} \cup \{1,4,5,6
 
 ## Dubbi aperti
 
-- **Data della lezione** da confermare.
+- ~~**Data della lezione** da confermare.~~ Risolto: 30/09/2026, dal registro ufficiale del prof.
 - **Slide 40**: nessuno screenshot, contenuto da verificare sul video (probabilmente il seguito del prodotto cartesiano).
 - **Da ripassare**: nelle intersezioni tengo elementi che non sono in comune o ne perdo alcuni (Esercizi 2 e 5). Controllare riga per riga in tabella.
 - **Da fare**: dimostrare con la catena di $\iff$ le altre proprietà della slide 36 e le leggi di De Morgan (slide 38), anche per una famiglia.

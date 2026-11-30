@@ -13,5 +13,6 @@ Si aggiorna ogni domenica alle 20:17 con l'attività «Aggiornamento Analisi 1»
 | 06 | 02/10/2026 | Funzioni: grafico, immagine e controimmagine, iniettive/suriettive/biiettive, dominio naturale | [06 LEZ UNIVERSITA'](<06%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 07 | 06/10/2026 | Funzione composta, funzione inversa, unicità dell'inversa, invertibile $\iff$ biiettiva | [07 LEZ UNIVERSITA'](<07%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 08 | 07/10/2026 | Grafico dell'inversa, funzioni monotone e disequazioni, valore assoluto, disuguaglianza triangolare | [08 LEZ UNIVERSITA'](<08%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 09 | 09/10/2026 | Funzioni elementari: affini, potenze, pari/dispari, polinomi e razionali, radici, esponente razionale | [09 LEZ UNIVERSITA'](<09%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 
-Ultimo aggiornamento: 2026-11-16
+Ultimo aggiornamento: 2026-11-30

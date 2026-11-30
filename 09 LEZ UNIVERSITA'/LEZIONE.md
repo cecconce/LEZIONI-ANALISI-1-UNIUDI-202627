@@ -196,7 +196,38 @@ Con i numeri: $\sqrt{(-3)^2} = \sqrt 9 = 3 = -(-3)$.
 **Dimostrazione della 1.** Scrivo $r_1 = \frac{m_1}{n}$ e $r_2 = \frac{m_2}{n}$ con lo stesso denominatore, e pongo $a = \sqrt[n]{x}$:
 $$x^{r_1}x^{r_2} = a^{m_1}\, a^{m_2} = a^{m_1+m_2} = (\sqrt[n]{x})^{m_1+m_2} = x^{\frac{m_1+m_2}{n}} = x^{r_1+r_2}$$
 
-Le proprietà 2–4 restano da dimostrare.
+Le proprietà 2–4 sono state impostate in chat il 30/11/2026, all'inizio della lezione 10. Gli strumenti sono sempre gli stessi:
+- la definizione $x^{m/n} := (\sqrt[n]{x})^m$ della slide 16;
+- le proprietà delle potenze con esponente **intero**;
+- l'**unicità della radice positiva**: se $s > 0$ e $s^n = x$, allora $s = \sqrt[n]{x}$. È l'iniettività di $t \mapsto t^n$ su $(0,+\infty)$.
+
+**Dimostrazione della 2.** Scrivo $r_1 = \frac{m_1}{n_1}$ e $r_2 = \frac{m_2}{n_2}$ e pongo $t := \sqrt[n_1 n_2]{x}$, cioè $t > 0$ e $t^{n_1 n_2} = x$. Il trucco è scrivere tutto come potenza intera di un'unica radice $t$.
+
+| Passo | Cosa scrivo | Perché |
+|---|---|---|
+| 1 | $(t^{n_2})^{n_1} = t^{n_1 n_2} = x$ | potenza di potenza (esponenti interi) |
+| 2 | $\sqrt[n_1]{x} = t^{n_2}$ | $t^{n_2} > 0$ e la sua potenza $n_1$-esima è $x$: unicità della radice positiva |
+| 3 | $x^{r_1} = (\sqrt[n_1]{x})^{m_1} = (t^{n_2})^{m_1} = t^{n_2 m_1}$ | definizione (slide 16), passo 2, potenza di potenza |
+| 4 | $(t^{m_1})^{n_2} = t^{m_1 n_2}$ | potenza di potenza |
+| 5 | $\sqrt[n_2]{t^{n_2 m_1}} = t^{m_1}$ | $t^{m_1} > 0$ e la sua potenza $n_2$-esima è $t^{n_2 m_1}$: unicità della radice positiva |
+| 6 | $(x^{r_1})^{r_2} = \left(\sqrt[n_2]{t^{n_2 m_1}}\right)^{m_2} = (t^{m_1})^{m_2} = t^{m_1 m_2}$ | definizione applicata alla base $x^{r_1}$, passi 3 e 5, potenza di potenza |
+| 7 | $t^{m_1 m_2} = \left(\sqrt[n_1 n_2]{x}\right)^{m_1 m_2} = x^{\frac{m_1 m_2}{n_1 n_2}} = x^{r_1 r_2}$ | definizione di $t$, definizione (slide 16), $\frac{m_1}{n_1}\cdot\frac{m_2}{n_2} = \frac{m_1 m_2}{n_1 n_2}$ |
+
+**Dimostrazione della 3.** Scrivo $r = \frac{m}{n}$ e pongo $a := \sqrt[n]{x}$ e $b := \sqrt[n]{y}$, cioè $a, b > 0$, $a^n = x$ e $b^n = y$.
+
+| Passo | Cosa scrivo | Perché |
+|---|---|---|
+| 1 | $(ab)^n = a^n b^n = xy$ | prodotto di potenze con lo stesso esponente (esponente naturale) |
+| 2 | $\sqrt[n]{xy} = ab$ | $ab > 0$ e la sua potenza $n$-esima è $xy$: unicità della radice positiva |
+| 3 | $x^r y^r = a^m b^m = (ab)^m$ | definizione (slide 16), proprietà con esponente intero |
+| 4 | $(ab)^m = (\sqrt[n]{xy})^m = (xy)^r$ | passo 2, definizione (slide 16) |
+
+**Dimostrazione della 4.** Scrivo $r = \frac{m}{n}$, quindi $-r = \frac{-m}{n}$, e pongo $a := \sqrt[n]{x}$.
+$$x^{-r} = a^{-m} \qquad \text{(definizione, slide 16)}$$
+$$a^{-m} = \frac{1}{a^{m}} \qquad \text{(esponente intero: } a^{-k} = 1/a^{k} \text{ per ogni } k \in \mathbb{Z}\text{)}$$
+$$\frac{1}{a^{m}} = \frac{1}{x^{r}} \qquad \text{(definizione, slide 16)}$$
+
+In tutte e tre le dimostrazioni il passaggio chiave è lo stesso: **stessa potenza positiva ⇒ stessa base**.
 
 **A cosa serve.** Con queste regole si calcola con le radici come con le potenze ($\sqrt{x} = x^{1/2}$), cosa che servirà per derivate e integrali di $x^{a}$.
 
@@ -245,7 +276,7 @@ Le proprietà 2–4 restano da dimostrare.
 - **Da verificare sul video (lezione 07/08):** le dimostrazioni delle slide 13–14 di pres_02 sono del 06/10 o del 07/10?
 - **Da verificare sul video (lezione 08):** la disequazione $|x+3| - |2x-1| \le x+1$ il prof l'ha svolta il 07/10 o l'ha lasciata per casa?
 - **Da aggiungere:** il link di pres_04 su Drive.
-- **Da fare:** dimostrare le proprietà 2–4 della slide 17.
+- **Da rifare a mano:** le dimostrazioni delle proprietà 2–4 della slide 17 sono scritte al punto 8 (30/11/2026). Le sto rifacendo in chat, a partire dal passo 2 della proprietà 2: $\sqrt[n_1]{x} = t^{n_2}$.
 - **Da ripassare (ricaduto due volte):** nel prodotto di potenze con la stessa base gli esponenti si **sommano** ($a^2 a^3 = a^5$); si moltiplicano solo nella potenza di potenza.
 - **Da ripassare:** con indice pari $x^n = c$ ha due soluzioni $\pm\sqrt[n]{c}$; il simbolo $\sqrt[n]{c}$ da solo è quella positiva.
 - **Da ripassare:** in una dimostrazione non si scrive la tesi come passaggio intermedio; si arriva a $|x|$ passando da $-x$.

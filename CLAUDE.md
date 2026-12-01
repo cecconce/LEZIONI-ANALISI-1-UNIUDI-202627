@@ -1,6 +1,6 @@
 # LEZIONI ANALISI 1 UNIUD 2026/27 — regole per chi aggiorna
 
-Repository privato con le lezioni universitarie di Analisi Matematica 1 (Università di Udine, prof. Lorenzo Freddi, a.a. 2026/27) che Pierluigi Ceccon sta studiando. Scrivi sempre in italiano.
+Repository pubblico con le lezioni universitarie di Analisi Matematica 1 (Università di Udine, prof. Lorenzo Freddi, a.a. 2026/27) che Pierluigi Ceccon sta studiando. Scrivi sempre in italiano.
 
 ## Struttura
 - Una cartella per lezione, numerata in ordine progressivo: `03 LEZ UNIVERSITA'`, `04 LEZ UNIVERSITA'`, `05 LEZ UNIVERSITA'` e così via (numero sempre a due cifre).

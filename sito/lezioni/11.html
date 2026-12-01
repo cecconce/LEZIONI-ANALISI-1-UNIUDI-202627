@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11 LEZ UNIVERSITA&#x27; – Seno e coseno, arcocoseno e arcoseno, tangente e arcotangente, funzioni iperboliche</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-seno-e-coseno-arcocoseno-e-arcoseno-tangente-e-arcotangente-funzioni-iperboliche">11
+LEZ UNIVERSITA’ – Seno e coseno, arcocoseno e arcoseno, tangente e
+arcotangente, funzioni iperboliche</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 13/10/2026, videolezioni ore
+8:31 (1 h 14 min) e ore 9:53 (25 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Ripasso: la funzione circolare <span
+class="math inline">\rho</span>, coseno e seno come coordinate</li>
+<li>Identità fondamentale <span class="math inline">\cos^2 x + \sin^2 x
+= 1</span></li>
+<li>Grafici di coseno (pari) e seno (dispari), valori notevoli</li>
+<li>Tangente: definizione, dominio naturale, periodo <span
+class="math inline">\pi</span></li>
+<li>Formule di trigonometria (archi associati, duplicazione,
+addizione)</li>
+<li>Equazione <span class="math inline">\cos x = \alpha</span> e
+arcocoseno; <span class="math inline">\sin x = \alpha</span> e
+arcoseno</li>
+<li>Composizioni tra funzioni e inverse: quando <span
+class="math inline">\arccos(\cos x) = x</span></li>
+<li>Arcotangente e cotangente</li>
+<li>Funzioni iperboliche: <span class="math inline">\cosh</span>, <span
+class="math inline">\sinh</span> e l’iperbole <span
+class="math inline">x^2 - y^2 = 1</span></li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (funzioni
+elementari)</li>
+<li><a
+href="https://docs.google.com/document/d/1LNFZoc-l09VbBfO_rnIkumLh3LL5q0qUzuZHZg35z1c/edit">Trascrizione
+delle videolezioni</a> – documento su Drive, lezione del 13/10</li>
+</ul>
+<hr />
+<h2 id="coseno-e-seno-dalla-funzione-circolare">1. Coseno e seno dalla
+funzione circolare</h2>
+<p><strong>L’idea.</strong> Cammino sulla circonferenza di raggio 1
+partendo dal punto <span class="math inline">(1, 0)</span>. Se faccio un
+tratto lungo <span class="math inline">x</span> (in senso antiorario se
+<span class="math inline">x &gt; 0</span>, orario se <span
+class="math inline">x &lt; 0</span>) mi fermo in un punto: le sue due
+coordinate sono il coseno e il seno di <span
+class="math inline">x</span>.</p>
+<p><strong>I simboli del prof.</strong> <span class="math inline">C =
+\{(x, y) \in \mathbb{R} \times \mathbb{R} : x^2 + y^2 = 1\}</span> e</p>
+<p><span class="math display">\rho : \mathbb{R} \to C, \qquad \rho(x) =
+(\rho_1(x), \rho_2(x)) = (\cos x, \sin x)</span></p>
+<ul>
+<li><span class="math inline">\rho</span> ha valori nel cerchio
+(funzione <strong>circolare</strong>); <span class="math inline">\rho_1
+= \cos</span> e <span class="math inline">\rho_2 = \sin</span> sono
+funzioni <strong>reali</strong> di variabile reale: dominio <span
+class="math inline">\mathbb{R}</span>, codominio <span
+class="math inline">\mathbb{R}</span> (immagine <span
+class="math inline">[-1, 1]</span>).</li>
+<li><span class="math inline">\rho(x + 2\pi) = \rho(x)</span>: un giro
+completo è lungo <span class="math inline">2\pi</span>, quindi seno e
+coseno sono <strong>periodiche di periodo <span
+class="math inline">2\pi</span></strong>.</li>
+</ul>
+<p><strong>Identità fondamentale.</strong> Il punto <span
+class="math inline">(\cos x, \sin x)</span> sta sulla circonferenza,
+quindi</p>
+<p><span class="math display">\cos^2 x + \sin^2 x = 1 \qquad \text{per
+ogni } x \in \mathbb{R}</span></p>
+<p>È il teorema di Pitagora scritto con seno e coseno.</p>
+<hr />
+<h2 id="i-grafici">2. I grafici</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><span class="math inline">x</span></th>
+<th style="text-align: center;"><span class="math inline">0</span></th>
+<th style="text-align: center;"><span
+class="math inline">\pi/6</span></th>
+<th style="text-align: center;"><span
+class="math inline">\pi/4</span></th>
+<th style="text-align: center;"><span
+class="math inline">\pi/3</span></th>
+<th style="text-align: center;"><span
+class="math inline">\pi/2</span></th>
+<th style="text-align: center;"><span
+class="math inline">\pi</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="math inline">\sin
+x</span></td>
+<td style="text-align: center;"><span class="math inline">0</span></td>
+<td style="text-align: center;"><span
+class="math inline">1/2</span></td>
+<td style="text-align: center;"><span
+class="math inline">\sqrt2/2</span></td>
+<td style="text-align: center;"><span
+class="math inline">\sqrt3/2</span></td>
+<td style="text-align: center;"><span class="math inline">1</span></td>
+<td style="text-align: center;"><span class="math inline">0</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="math inline">\cos
+x</span></td>
+<td style="text-align: center;"><span class="math inline">1</span></td>
+<td style="text-align: center;"><span
+class="math inline">\sqrt3/2</span></td>
+<td style="text-align: center;"><span
+class="math inline">\sqrt2/2</span></td>
+<td style="text-align: center;"><span
+class="math inline">1/2</span></td>
+<td style="text-align: center;"><span class="math inline">0</span></td>
+<td style="text-align: center;"><span class="math inline">-1</span></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Coseno.</strong> Parte da <span
+class="math inline">1</span>, scende a <span
+class="math inline">0</span> in <span class="math inline">\pi/2</span> e
+a <span class="math inline">-1</span> in <span
+class="math inline">\pi</span>. In <span
+class="math inline">\pi/4</span> vale <span class="math inline">\sqrt2/2
+&gt; 1/2</span>: il grafico passa <strong>sopra</strong> la corda tra
+<span class="math inline">(0,1)</span> e <span
+class="math inline">(\pi/2, 0)</span>. Andare da <span
+class="math inline">x</span> a <span class="math inline">-x</span> vuol
+dire girare in senso opposto: la prima coordinata non cambia, quindi
+<span class="math inline">\cos(-x) = \cos x</span>
+(<strong>pari</strong>, grafico simmetrico rispetto all’asse <span
+class="math inline">y</span>).</li>
+<li><strong>Seno.</strong> Parte da <span class="math inline">0</span>,
+sale a <span class="math inline">1</span> in <span
+class="math inline">\pi/2</span>, torna a <span
+class="math inline">0</span> in <span class="math inline">\pi</span>. Da
+<span class="math inline">x</span> a <span class="math inline">-x</span>
+la seconda coordinata cambia segno: <span class="math inline">\sin(-x) =
+-\sin x</span> (<strong>dispari</strong>, simmetrico rispetto
+all’origine).</li>
+<li>Il grafico del seno è quello del coseno spostato a destra di <span
+class="math inline">\pi/2</span>.</li>
+</ul>
+<p><strong>Perché <span class="math inline">\sin(\pi/4) =
+\sqrt2/2</span></strong> (domanda in aula). In <span
+class="math inline">\pi/4</span> ho fatto metà del quarto di cerchio,
+quindi il punto sta sulla bisettrice <span class="math inline">y =
+x</span>: seno e coseno sono uguali. Dall’identità fondamentale <span
+class="math inline">2\sin^2(\pi/4) = 1</span>, cioè <span
+class="math inline">\sin(\pi/4) = \frac{1}{\sqrt2} =
+\frac{\sqrt2}{2}</span>.</p>
+<hr />
+<h2 id="tangente">3. Tangente</h2>
+<p><span class="math display">\tan x := \frac{\sin x}{\cos x}, \qquad D
+= \mathbb{R} \setminus \{x : \exists k \in \mathbb{Z},\ x =
+\tfrac{\pi}{2} + k\pi\}</span></p>
+<p>Si tolgono i punti dove il coseno si annulla (sul grafico: rette
+verticali che il grafico non tocca).</p>
+<ul>
+<li><span class="math inline">\tan 0 = 0</span>; se <span
+class="math inline">x \to \pi/2</span> il numeratore va verso <span
+class="math inline">1</span> e il denominatore verso <span
+class="math inline">0</span>: la tangente cresce senza limite,
+avvicinandosi alla retta verticale.</li>
+<li><span class="math inline">\tan(-x) = -\tan x</span>:
+<strong>dispari</strong>.</li>
+<li><span class="math inline">\sin(x + \pi) = -\sin x</span> e <span
+class="math inline">\cos(x + \pi) = -\cos x</span>, quindi <span
+class="math inline">\tan(x + \pi) = \tan x</span>: la tangente ha
+<strong>periodo <span class="math inline">\pi</span></strong>, più
+piccolo di quello di seno e coseno. Basta il grafico su <span
+class="math inline">(-\pi/2, \pi/2)</span>.</li>
+</ul>
+<hr />
+<h2 id="formule-da-tenere-nel-formulario">4. Formule (da tenere nel
+formulario)</h2>
+<p>Dalla definizione, con triangoli simili sulla circonferenza:</p>
+<p><span class="math display">\sin x = \cos\!\left(x -
+\tfrac{\pi}{2}\right), \qquad \sin\!\left(x + \tfrac{\pi}{2}\right) =
+\cos x, \qquad \cos(x + \pi) = -\cos x</span></p>
+<p><strong>Attenzione: seno e coseno non sono lineari.</strong> <span
+class="math inline">\sin(2x) \neq 2\sin x</span>: se valesse <span
+class="math inline">\sin(\lambda x) = \lambda \sin x</span> il grafico
+sarebbe una retta. Le formule giuste:</p>
+<p><span class="math display">\sin 2x = 2 \sin x \cos x, \qquad \cos 2x
+= \cos^2 x - \sin^2 x, \qquad \sin(x + y) = \sin x \cos y + \cos x \sin
+y</span></p>
+<p>Poi bisezione, sottrazione, Werner e prostaferesi: sono su tutti i
+formulari. Il prof consiglia di farsi <strong>un proprio
+formulario</strong> da portare allo scritto (libri e formulari sono
+ammessi).</p>
+<hr />
+<h2 id="risolvere-cos-x-alpha-larcocoseno">5. Risolvere <span
+class="math inline">\cos x = \alpha</span>: l’arcocoseno</h2>
+<p><strong>Il problema.</strong> Seno e coseno non sono iniettivi,
+quindi non sono invertibili su <span
+class="math inline">\mathbb{R}</span>. Si fa come con <span
+class="math inline">x^2</span> e la radice: <strong>restringo</strong> a
+un intervallo dove la funzione è invertibile.</p>
+<p><strong>Il ragionamento per casi</strong> (<span
+class="math inline">S</span> = insieme delle soluzioni):</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th><span class="math inline">\alpha</span></th>
+<th>soluzioni</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="math inline">\alpha &gt; 1</span> o <span
+class="math inline">\alpha &lt; -1</span></td>
+<td><span class="math inline">S = \emptyset</span></td>
+</tr>
+<tr>
+<td><span class="math inline">\alpha = 1</span></td>
+<td><span class="math inline">x = 2k\pi</span>, <span
+class="math inline">k \in \mathbb{Z}</span></td>
+</tr>
+<tr>
+<td><span class="math inline">\alpha = 0</span></td>
+<td><span class="math inline">x = \frac{\pi}{2} + k\pi</span>, <span
+class="math inline">k \in \mathbb{Z}</span></td>
+</tr>
+<tr>
+<td><span class="math inline">\alpha = -1</span></td>
+<td><span class="math inline">x = \pi + 2k\pi</span> (multipli dispari
+di <span class="math inline">\pi</span>)</td>
+</tr>
+<tr>
+<td><span class="math inline">-1 \le \alpha \le 1</span> (formula
+generale)</td>
+<td><span class="math inline">x = \pm \arccos \alpha + 2k\pi</span>,
+<span class="math inline">k \in \mathbb{Z}</span></td>
+</tr>
+</tbody>
+</table>
+<p>Basta trovare <strong>una</strong> soluzione <span
+class="math inline">x_0 \in [0, \pi]</span>: l’altra è <span
+class="math inline">-x_0</span> (coseno pari), tutte le altre si
+ottengono aggiungendo multipli di <span
+class="math inline">2\pi</span>.</p>
+<p><strong>I simboli del prof.</strong> Su <span class="math inline">[0,
+\pi]</span> il coseno è strettamente decrescente (quindi iniettivo) e
+assume tutti i valori di <span class="math inline">[-1, 1]</span>
+(suriettivo):</p>
+<p><span class="math display">\cos|_{[0,\pi]} : [0, \pi] \to [-1, 1] \
+\text{è biiettiva}, \qquad \arccos := \left(\cos|_{[0,\pi]}\right)^{-1}
+: [-1, 1] \to [0, \pi]</span></p>
+<p><span class="math inline">\cos</span> e <span
+class="math inline">\cos|_{[0,\pi]}</span> hanno la <strong>stessa
+legge</strong> ma <strong>dominio diverso</strong>: sono funzioni
+diverse.</p>
+<p><strong>Seno.</strong> Allo stesso modo si restringe a <span
+class="math inline">[-\pi/2, \pi/2]</span> e si ottiene <span
+class="math inline">\arcsin : [-1, 1] \to [-\pi/2, \pi/2]</span>. Le
+soluzioni di <span class="math inline">\sin x = \alpha</span> sono <span
+class="math inline">x_1 = \arcsin \alpha</span> e <span
+class="math inline">x_2 = \pi - x_1</span> (per simmetria), più multipli
+di <span class="math inline">2\pi</span>.</p>
+<hr />
+<h2 id="funzione-e-inversa-attenzione-ai-domini">6. Funzione e inversa:
+attenzione ai domini</h2>
+<ul>
+<li><span class="math inline">\cos(\arccos x) = x</span> per ogni <span
+class="math inline">x \in [-1, 1]</span> (fuori, <span
+class="math inline">\arccos x</span> non ha senso).</li>
+<li><span class="math inline">\arccos(\cos x) = x</span> <strong>se e
+solo se</strong> <span class="math inline">x \in [0, \pi]</span>.
+L’arcocoseno è l’inversa del coseno <em>ristretto</em>, non del coseno;
+e i suoi valori stanno sempre in <span class="math inline">[0,
+\pi]</span>, quindi non può dare un <span class="math inline">x</span>
+fuori da lì.</li>
+<li>Allo stesso modo <span class="math inline">\arcsin(\sin x) =
+x</span> se e solo se <span class="math inline">x \in [-\pi/2,
+\pi/2]</span>.</li>
+<li>Altre relazioni (dalla identità fondamentale): <span
+class="math inline">\arccos x + \arcsin x = \frac{\pi}{2}</span> e <span
+class="math inline">\cos(\arcsin x) = \sin(\arccos x) = \sqrt{1 -
+x^2}</span> per <span class="math inline">x \in [-1, 1]</span>. Il prof
+dice che quest’ultima servirà presto.</li>
+</ul>
+<hr />
+<h2 id="arcotangente-e-cotangente">7. Arcotangente e cotangente</h2>
+<ul>
+<li>La tangente ristretta a <span class="math inline">(-\pi/2,
+\pi/2)</span> è invertibile: <span class="math inline">\arctan :
+\mathbb{R} \to (-\pi/2, \pi/2)</span>. Il grafico si ottiene riflettendo
+quello della tangente rispetto alla bisettrice. Il prof dice che la
+useremo spesso.</li>
+<li><span class="math inline">\cot x := \frac{\cos x}{\sin x}</span>,
+usata molto meno; vale <span class="math inline">\cot x =
+\tan\!\left(\frac{\pi}{2} - x\right)</span>.</li>
+</ul>
+<hr />
+<h2 id="funzioni-iperboliche">8. Funzioni iperboliche</h2>
+<p><strong>L’idea.</strong> Seno e coseno vengono dal cerchio. Si può
+fare qualcosa di simile con altre curve; con l’<strong>iperbole</strong>
+si ottengono le funzioni iperboliche.</p>
+<p><strong>I simboli del prof</strong> (<span class="math inline">e &gt;
+1</span> è il numero di Nepero):</p>
+<p><span class="math display">\cosh x := \frac{e^x + e^{-x}}{2}, \qquad
+\sinh x := \frac{e^x - e^{-x}}{2}, \qquad \tanh x := \frac{\sinh
+x}{\cosh x}</span></p>
+<p><strong>La relazione fondamentale ha un meno:</strong></p>
+<p><span class="math display">\cosh^2 x - \sinh^2 x =
+\tfrac14\big[(e^{2x} + 2 + e^{-2x}) - (e^{2x} - 2 + e^{-2x})\big] =
+\tfrac14 \cdot 4 = 1</span></p>
+<p>(in aula il prof ha prima scritto i termini al contrario e si è
+corretto facendo il conto). Significa che il punto <span
+class="math inline">(\cosh x, \sinh x)</span> sta sull’<strong>iperbole
+equilatera</strong> <span class="math inline">x^2 - y^2 = 1</span>, non
+sul cerchio: per questo si chiamano <em>iperboliche</em>, mentre seno e
+coseno sono <em>circolari</em>.</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

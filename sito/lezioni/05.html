@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>05 LEZ UNIVERSITA&#x27; – Irrazionalità di √2, rappresentazione decimale, intervalli</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-irrazionalità-di-2-rappresentazione-decimale-intervalli">05
+LEZ UNIVERSITA’ – Irrazionalità di √2, rappresentazione decimale,
+intervalli</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 30/09/2026, videolezione ore
+9:39 (40 min) – seconda parte (la prima è nella cartella 04)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Dimostrazione per assurdo: <span class="math inline">\sqrt2</span>
+non è una frazione</li>
+<li>Le frazioni come allineamenti decimali periodici</li>
+<li><span class="math inline">0{,}\overline{9} = 1</span> e le somme
+infinite</li>
+<li>I numeri irrazionali come allineamenti non periodici</li>
+<li>Intervalli</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li><a
+href="https://drive.google.com/file/d/1K72wRUI-xyKGGE2JaSwpFnFshwy3CFT6/view">2026_pres_01_logica_e_insiemi.pdf</a>
+– slide del prof. Freddi</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del 30/09,
+ore 9:39)</li>
+</ul>
+<hr />
+<h2 id="sqrt2-non-è-razionale">1. <span
+class="math inline">\sqrt2</span> non è razionale</h2>
+<p><strong>L’idea (dimostrazione per assurdo).</strong> Suppongo che la
+tesi sia <strong>falsa</strong> e arrivo a una contraddizione. Siccome
+una proposizione non può essere vera e falsa insieme, la tesi non può
+essere falsa: è vera.</p>
+<p><strong>Teorema.</strong> Non esiste nessun numero razionale <span
+class="math inline">x</span> con <span class="math inline">x^2 =
+2</span>.</p>
+<p><strong>Dimostrazione.</strong> Suppongo per assurdo che <span
+class="math inline">x</span> esista.</p>
+<ol type="1">
+<li>Posso prendere <span class="math inline">x &gt; 0</span>: se fosse
+negativo cambierei segno e il quadrato non cambia; <span
+class="math inline">0</span> non va bene perché <span
+class="math inline">0^2 \neq 2</span>.</li>
+<li><span class="math inline">x = \frac pq</span> con <span
+class="math inline">p, q</span> interi positivi e <strong>primi tra
+loro</strong> (frazione ridotta ai minimi termini: si può sempre
+fare).</li>
+<li><span class="math inline">\frac{p^2}{q^2} = 2 \ \Rightarrow\ p^2 =
+2q^2 \ \Rightarrow\ p^2</span> è pari <span class="math inline">\
+\Rightarrow\ p</span> è pari (lemma della lezione 03).</li>
+<li>Quindi <span class="math inline">p = 2k</span> con <span
+class="math inline">k</span> intero. Sostituisco: <span
+class="math inline">4k^2 = 2q^2 \ \Rightarrow\ q^2 = 2k^2 \ \Rightarrow\
+q^2</span> è pari <span class="math inline">\ \Rightarrow\ q</span> è
+pari.</li>
+<li><span class="math inline">p</span> e <span
+class="math inline">q</span> sono entrambi pari, ma erano primi tra
+loro: <strong>contraddizione</strong>. <span
+class="math inline">\blacksquare</span></li>
+</ol>
+<p><strong>Attenzione</strong> (domanda in aula). Scegliere <span
+class="math inline">p</span> e <span class="math inline">q</span> primi
+tra loro è sempre possibile; l’assurdo è che, dopo averli scelti così,
+si dimostra che <strong>non</strong> lo sono.</p>
+<hr />
+<h2 id="frazioni-e-cifre-decimali">2. Frazioni e cifre decimali</h2>
+<p><strong>L’idea.</strong> Ogni numero razionale si può scrivere come
+parte intera più infinite cifre:</p>
+<p><span class="math display">p{,}\alpha_1 \alpha_2 \alpha_3 \dots
+\qquad p \in \mathbb{Z}, \quad \alpha_i \in \{0, 1, \dots,
+9\}</span></p>
+<p><strong>Con i numeri.</strong></p>
+<ul>
+<li><span class="math inline">\frac{11}{4} = \frac84 + \frac34 = 2 +
+0{,}75 = 2{,}75\overline{0}</span></li>
+<li><span class="math inline">\frac19</span>: scrivo i decimi, poi i
+centesimi, e così via:</li>
+</ul>
+<p><span class="math display">\frac19 = \frac{10}{9}\cdot\frac1{10} =
+\left(1 + \frac19\right)\frac1{10} = \frac1{10} + \frac19 \cdot
+\frac1{10} = \frac1{10} + \frac1{100} + \frac1{1000} + \dots =
+0{,}\overline{1}</span></p>
+<p>Le cifre si ripetono sempre: gli allineamenti
+<strong>periodici</strong> sono esattamente i numeri razionali.</p>
+<hr />
+<h2 id="perché-0overline9-1">3. Perché <span
+class="math inline">0{,}\overline{9} = 1</span></h2>
+<p>Moltiplicando <span class="math inline">\frac19 =
+0{,}\overline1</span> si trova <span class="math inline">\frac29 =
+0{,}\overline2</span>, <span class="math inline">\frac39 =
+0{,}\overline3</span>, … e</p>
+<p><span class="math display">1 = \frac99 = 0{,}\overline{9} \qquad
+\text{cioè} \qquad \sum_{n=1}^{\infty} \frac{9}{10^n} = 1</span></p>
+<p>Una somma di <strong>infiniti</strong> numeri positivi può dare un
+risultato finito. Il significato preciso delle somme infinite (le
+<strong>serie</strong>) arriverà alla fine del corso.</p>
+<hr />
+<h2 id="gli-irrazionali">4. Gli irrazionali</h2>
+<p><strong>Con i numeri.</strong> Trovo le cifre di <span
+class="math inline">\sqrt2</span> per tentativi:</p>
+<ul>
+<li><span class="math inline">1^2 &lt; 2 &lt; 2^2</span>, quindi <span
+class="math inline">1 &lt; \sqrt2 &lt; 2</span>: la parte intera è <span
+class="math inline">1</span>.</li>
+<li><span class="math inline">1{,}4^2 = 1{,}96 &lt; 2 &lt; 2{,}25 =
+1{,}5^2</span>: la prima cifra decimale è <span
+class="math inline">4</span>.</li>
+<li>Continuando: <span class="math inline">\sqrt2 =
+1{,}4142\dots</span>, senza nessun gruppo di cifre che si ripete per
+sempre (altrimenti sarebbe razionale).</li>
+</ul>
+<p><strong>I simboli del prof.</strong> <span
+class="math inline">\mathbb{R}</span> è l’insieme di
+<strong>tutti</strong> gli allineamenti decimali; quelli non periodici
+sono gli <strong>irrazionali</strong> <span
+class="math inline">\mathbb{R} \setminus \mathbb{Q}</span>. Il prof
+avverte che questa definizione non è ancora rigorosa, perché usa somme
+infinite non ancora definite.</p>
+<hr />
+<h2 id="intervalli">5. Intervalli</h2>
+<p><strong>I simboli del prof.</strong> Per <span class="math inline">a,
+b \in \mathbb{R}</span> con <span class="math inline">a &lt;
+b</span>:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: center;">Scrittura</th>
+<th style="text-align: center;">Anche</th>
+<th>Elementi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="math inline">]a,
+b[</span></td>
+<td style="text-align: center;"><span class="math inline">(a,
+b)</span></td>
+<td><span class="math inline">x \in \mathbb{R}</span> con <span
+class="math inline">a &lt; x &lt; b</span>
+(<strong>aperto</strong>)</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="math inline">[a,
+b]</span></td>
+<td style="text-align: center;"></td>
+<td><span class="math inline">x \in \mathbb{R}</span> con <span
+class="math inline">a \le x \le b</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="math inline">[a,
+b[</span></td>
+<td style="text-align: center;"><span class="math inline">[a,
+b)</span></td>
+<td><span class="math inline">x \in \mathbb{R}</span> con <span
+class="math inline">a \le x &lt; b</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="math inline">]a,
+b]</span></td>
+<td style="text-align: center;"><span class="math inline">(a,
+b]</span></td>
+<td><span class="math inline">x \in \mathbb{R}</span> con <span
+class="math inline">a &lt; x \le b</span></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Attenzione al simbolo</strong> <span class="math inline">(a,
+b)</span>: può indicare l’intervallo aperto o la coppia ordinata; lo si
+capisce dal contesto.</li>
+<li>Un intervallo contiene <strong>tutti</strong> i reali compresi tra i
+suoi estremi. Se tolgo un punto <span class="math inline">c</span>
+interno non ho più un intervallo, ma l’unione di due intervalli: quello
+da <span class="math inline">a</span> a <span
+class="math inline">c</span> (<span class="math inline">c</span>
+escluso) e quello da <span class="math inline">c</span> (<span
+class="math inline">c</span> escluso) a <span
+class="math inline">b</span>.</li>
+</ul>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

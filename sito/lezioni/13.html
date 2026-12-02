@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13 LEZ UNIVERSITA&#x27; – Proprietà caratteristiche di sup e inf, funzioni reali limitate</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-proprietà-caratteristiche-di-sup-e-inf-funzioni-reali-limitate">13
+LEZ UNIVERSITA’ – Proprietà caratteristiche di sup e inf, funzioni reali
+limitate</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 15/10/2026, videolezione ore
+13:32 (48 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Ripasso: limitato superiormente, maggiorante, estremo superiore</li>
+<li>Teorema di caratterizzazione dell’estremo superiore</li>
+<li>La stessa proprietà con <span
+class="math inline">\varepsilon</span></li>
+<li>Proprietà caratteristiche dell’estremo inferiore</li>
+<li><span class="math inline">\sup</span>, <span
+class="math inline">\inf</span>, <span class="math inline">\max</span>,
+<span class="math inline">\min</span> di una funzione</li>
+<li>Funzioni limitate: <span class="math inline">f</span> limitata <span
+class="math inline">\iff</span> <span class="math inline">|f| \le
+M</span></li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+15/10)</li>
+</ul>
+<hr />
+<h2 id="ripasso">1. Ripasso</h2>
+<p>Per <span class="math inline">A \subseteq \mathbb{R}</span> non
+vuoto:</p>
+<ul>
+<li><span class="math inline">x</span> è <strong>maggiorante</strong> di
+<span class="math inline">A</span> se <span class="math inline">x \ge
+a</span> per ogni <span class="math inline">a \in A</span></li>
+<li><span class="math inline">A</span> è <strong>limitato
+superiormente</strong> se esiste almeno un maggiorante</li>
+<li><span class="math inline">\sup A</span> è il <strong>minimo dei
+maggioranti</strong></li>
+</ul>
+<hr />
+<h2 id="teorema-di-caratterizzazione-del-sup">2. Teorema di
+caratterizzazione del sup</h2>
+<p><strong>L’idea.</strong> “<span class="math inline">M</span> è il
+minimo dei maggioranti” vuol dire due cose insieme: <span
+class="math inline">M</span> è un maggiorante, <strong>e</strong> nessun
+numero più piccolo di <span class="math inline">M</span> lo è. Il
+teorema traduce questa frase in formule.</p>
+<p><strong>I simboli del prof.</strong> Sia <span
+class="math inline">A</span> non vuoto e limitato superiormente. Allora
+<span class="math inline">\sup A = M \in \mathbb{R}</span> se e solo
+se</p>
+<ol type="1">
+<li><span class="math inline">\forall a \in A: \ a \le M</span></li>
+<li><span class="math inline">\forall \alpha &lt; M \ \ \exists a_\alpha
+\in A: \ a_\alpha &gt; \alpha</span></li>
+</ol>
+<p><strong>Dimostrazione.</strong></p>
+<ul>
+<li>La (1) dice che <span class="math inline">M</span> <strong>è un
+maggiorante</strong>.</li>
+<li>Resta da vedere che la (2) dice “non esistono maggioranti più
+piccoli di <span class="math inline">M</span>”. Scrivo questa frase e la
+nego un pezzo alla volta:</li>
+</ul>
+<p><span class="math display">\lnot\big(\exists \alpha &lt; M : \alpha
+\text{ è maggiorante}\big)</span></p>
+<p><span class="math display">\iff \lnot\big(\exists \alpha &lt; M \ \
+\forall a \in A : \alpha \ge a\big)</span></p>
+<p><span class="math display">\iff \forall \alpha &lt; M \ \
+\lnot\big(\forall a \in A : \alpha \ge a\big)</span></p>
+<p><span class="math display">\iff \forall \alpha &lt; M \ \ \exists a
+\in A : \alpha &lt; a</span></p>
+<p>che è proprio la (2). L’elemento si chiama <span
+class="math inline">a_\alpha</span> solo per ricordare che
+<strong>dipende da <span class="math inline">\alpha</span></strong>.
+<span class="math inline">\blacksquare</span></p>
+<p><strong>A cosa serve.</strong> (1) e (2) si chiamano
+<strong>proprietà caratteristiche</strong> del sup: insieme equivalgono
+alla definizione, e negli esercizi si lavora con queste formule.</p>
+<hr />
+<h2 id="la-2-con-varepsilon">3. La (2) con <span
+class="math inline">\varepsilon</span></h2>
+<p><strong>L’idea.</strong> Ogni <span class="math inline">\alpha &lt;
+M</span> si scrive come <span class="math inline">M - \varepsilon</span>
+con <span class="math inline">\varepsilon &gt; 0</span>. Quindi la (2)
+equivale a</p>
+<p><span class="math display">2&#39;) \quad \forall \varepsilon &gt; 0 \
+\ \exists a_\varepsilon \in A: \ a_\varepsilon &gt; M -
+\varepsilon</span></p>
+<p>Anche se scendo di pochissimo sotto <span
+class="math inline">M</span>, trovo ancora qualcuno di <span
+class="math inline">A</span>.</p>
+<hr />
+<h2 id="lestremo-inferiore">4. L’estremo inferiore</h2>
+<p>Tutto uguale, con i versi scambiati. Se <span
+class="math inline">A</span> è non vuoto e limitato inferiormente, <span
+class="math inline">\inf A = m</span> se e solo se</p>
+<ol type="1">
+<li><span class="math inline">\forall a \in A: \ a \ge m</span> (<span
+class="math inline">m</span> è minorante)</li>
+<li><span class="math inline">\forall \alpha &gt; m \ \ \exists a_\alpha
+\in A: \ a_\alpha &lt; \alpha</span>, cioè <span
+class="math inline">\forall \varepsilon &gt; 0 \ \ \exists a_\varepsilon
+\in A: \ a_\varepsilon &lt; m + \varepsilon</span></li>
+</ol>
+<hr />
+<h2 id="sup-inf-max-min-di-una-funzione">5. sup, inf, max, min di una
+funzione</h2>
+<p><strong>L’idea.</strong> Una funzione <span class="math inline">f : A
+\to \mathbb{R}</span> ha un insieme di valori,
+l’<strong>immagine</strong> <span class="math inline">f(A) = \{f(x) : x
+\in A\} \subseteq \mathbb{R}</span>. I concetti visti per gli insiemi si
+applicano a <span class="math inline">f(A)</span>.</p>
+<p><strong>I simboli del prof.</strong></p>
+<p><span class="math display">\sup f := \sup f(A) = \sup_{x \in A} f(x)
+= \sup_A f</span></p>
+<p>e allo stesso modo <span class="math inline">\inf f</span>, <span
+class="math inline">\max f</span>, <span class="math inline">\min
+f</span>. Inoltre <span class="math inline">f</span> si dice
+<strong>limitata superiormente / inferiormente / limitata</strong> se lo
+è l’insieme <span class="math inline">f(A)</span>.</p>
+<hr />
+<h2 id="funzioni-limitate-con-il-valore-assoluto">6. Funzioni limitate
+con il valore assoluto</h2>
+<p><strong>Teorema</strong> (esercizio svolto in aula). Per <span
+class="math inline">f : A \to \mathbb{R}</span>:</p>
+<p><span class="math display">f \text{ è limitata} \iff \exists M &gt; 0
+: \ |f(x)| \le M \quad \forall x \in A</span></p>
+<p><strong>Dimostrazione.</strong> Per definizione <span
+class="math inline">f</span> limitata significa che <span
+class="math inline">f(A)</span> ha un minorante <strong>e</strong> un
+maggiorante:</p>
+<p><span class="math display">\begin{cases} \exists m \in \mathbb{R} : \
+m \le f(x) &amp; \forall x \in A \\ \exists L \in \mathbb{R} : \ f(x)
+\le L &amp; \forall x \in A \end{cases}</span></p>
+<p>(la parentesi graffa è una <strong>congiunzione</strong>: devono
+valere entrambe).</p>
+<ul>
+<li><strong>(<span class="math inline">\Leftarrow</span>)</strong> <span
+class="math inline">|f(x)| \le M</span> vuol dire <span
+class="math inline">-M \le f(x) \le M</span>: basta prendere <span
+class="math inline">m = -M</span> e <span class="math inline">L =
+M</span>.</li>
+<li><strong>(<span class="math inline">\Rightarrow</span>)</strong>
+Conosco <span class="math inline">m</span> e <span
+class="math inline">L</span> (non so di che segno sono). Scelgo <span
+class="math inline">M = \max\{|m|, |L|\}</span>: allora <span
+class="math inline">-M \le m \le f(x) \le L \le M</span>. (Se venisse
+<span class="math inline">M = 0</span> va bene un qualunque <span
+class="math inline">M &gt; 0</span>.) <span
+class="math inline">\blacksquare</span></li>
+</ul>
+<p><strong>Con i numeri.</strong> Se <span class="math inline">-5 \le
+f(x) \le 2</span>, allora <span class="math inline">M = \max\{5, 2\} =
+5</span> e <span class="math inline">|f(x)| \le 5</span>.</p>
+<p><strong>A cosa serve.</strong> Il prof la userà spesso: “limitata”
+diventa una sola disuguaglianza.</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>01 LEZ UNIVERSITA&#x27; – Presentazione del corso, concetti primitivi, principio del terzo escluso, proposizioni</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-presentazione-del-corso-concetti-primitivi-principio-del-terzo-escluso-proposizioni">01
+LEZ UNIVERSITA’ – Presentazione del corso, concetti primitivi, principio
+del terzo escluso, proposizioni</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 28/09/2026, videolezione ore
+8:42 (51 min) – prima parte</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Organizzazione del corso ed esame</li>
+<li>Concetti primitivi: insieme, elemento, appartenenza</li>
+<li>Assiomi e principio del terzo escluso</li>
+<li>Quando una collezione è un insieme (esempi)</li>
+<li>Valori di verità e proposizioni</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li><a
+href="https://drive.google.com/file/d/1K72wRUI-xyKGGE2JaSwpFnFshwy3CFT6/view">2026_pres_01_logica_e_insiemi.pdf</a>
+– slide del prof. Freddi</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del 28/09,
+ore 8:42)</li>
+</ul>
+<hr />
+<h2 id="come-funziona-il-corso">1. Come funziona il corso</h2>
+<ul>
+<li>96 ore totali, 8 a settimana, più 2 ore di
+<strong>esercitazione</strong> in cui gli esercizi li svolgono gli
+studenti e l’esercitatore aiuta chi si blocca.</li>
+<li>Il materiale ufficiale (slide, registrazioni, temi d’esame,
+regolamento) è su <strong>e-learning</strong>, non su Teams. Ricevimento
+su appuntamento via email.</li>
+<li>La frequenza non è obbligatoria (chiarito a fine mattinata, nella
+seconda videolezione).</li>
+<li>Chi non ha ancora superato il test di matematica di base può
+iscriversi all’esame, ma all’orale avrà domande in più su quelle
+basi.</li>
+</ul>
+<p><strong>L’esame</strong> (così come detto in aula: fa fede il
+regolamento su e-learning)</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Parte</th>
+<th>Cosa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scritto, teoria</td>
+<td>una definizione e un teorema da enunciare e dimostrare, preso da una
+lista nota (14 teoremi nella lista dell’anno scorso)</td>
+</tr>
+<tr>
+<td>Scritto, esercizi</td>
+<td>niente calcolatrice, telefono o dispositivi connessi</td>
+</tr>
+<tr>
+<td>Ammissione all’orale</td>
+<td>almeno 16/30 <strong>in entrambe</strong> le parti dello
+scritto</td>
+</tr>
+<tr>
+<td>Orale</td>
+<td>breve, soprattutto discussione dello scritto; si passa con almeno
+18</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Il consiglio del prof sugli esercizi:</strong> il risultato
+conta poco; conta riconoscere quale teorema l’esercizio ti sta facendo
+usare.</p>
+<hr />
+<h2 id="concetti-primitivi">2. Concetti primitivi</h2>
+<p><strong>L’idea.</strong> In matematica si può parlare solo di ciò che
+è già stato definito. Ma ogni definizione usa altre parole, quindi da
+qualche parte bisogna partire: alcuni concetti si accettano
+<strong>senza definizione</strong>. Si chiamano
+<strong>primitivi</strong>.</p>
+<p><strong>I simboli del prof.</strong> I primitivi da cui parte il
+corso:</p>
+<ul>
+<li><strong>insieme</strong>, indicato con lettere latine maiuscole
+<span class="math inline">A, B, X, \dots</span></li>
+<li><strong>elemento</strong> di un insieme</li>
+<li><strong>appartenenza</strong>: <span class="math inline">a \in
+A</span> (<span class="math inline">a</span> appartiene ad <span
+class="math inline">A</span>), <span class="math inline">a \notin
+A</span> (<span class="math inline">a</span> non appartiene ad <span
+class="math inline">A</span>)</li>
+<li><strong>valori di verità</strong>: vero e falso</li>
+<li><strong>proposizione</strong> (vedi sotto)</li>
+</ul>
+<hr />
+<h2 id="assiomi-e-principio-del-terzo-escluso">3. Assiomi e principio
+del terzo escluso</h2>
+<p><strong>L’idea.</strong> Come ci sono concetti che non si
+definiscono, ci sono frasi che non si dimostrano: si accettano come
+vere. Si chiamano <strong>assiomi</strong>.</p>
+<p><strong>Principio del terzo escluso.</strong> Dato un insieme <span
+class="math inline">A</span>, per ogni elemento <span
+class="math inline">a</span> si verifica <strong>una e una sola</strong>
+di queste due possibilità:</p>
+<p><span class="math display">a \in A \qquad \text{oppure} \qquad a
+\notin A</span></p>
+<p>Non c’è una terza possibilità e non possono valere entrambe.</p>
+<p><strong>A cosa serve.</strong> È il controllo per sapere se una
+descrizione individua davvero un insieme: di ogni oggetto deve poter
+valere solo “sta dentro” o “sta fuori”.</p>
+<hr />
+<h2 id="è-un-insieme-o-no">4. È un insieme o no?</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Collezione</th>
+<th style="text-align: center;">È un insieme?</th>
+<th>Perché</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>interi positivi divisibili per 2</td>
+<td style="text-align: center;">sì</td>
+<td>un numero o è divisibile per 2 o non lo è</td>
+</tr>
+<tr>
+<td>numeri primi</td>
+<td style="text-align: center;">sì</td>
+<td>vale lo stesso ragionamento</td>
+</tr>
+<tr>
+<td>numeri interi “bellissimi”</td>
+<td style="text-align: center;">no</td>
+<td>manca una definizione di “bellissimo”</td>
+</tr>
+<tr>
+<td>numeri perfetti</td>
+<td style="text-align: center;">sì, <strong>dopo</strong> averli
+definiti</td>
+<td>vedi sotto</td>
+</tr>
+<tr>
+<td>interi che compaiono nello sviluppo decimale di <span
+class="math inline">\pi</span></td>
+<td style="text-align: center;">sì</td>
+<td>o compare o non compare, anche se spesso non sappiamo dirlo</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Definizione.</strong> Un intero positivo è
+<strong>perfetto</strong> se è uguale alla somma dei suoi divisori
+positivi, escluso se stesso.</p>
+<p><strong>Con i numeri.</strong></p>
+<ul>
+<li><span class="math inline">6</span> ha divisori <span
+class="math inline">1, 2, 3</span> (oltre a <span
+class="math inline">6</span>) e <span class="math inline">1 + 2 + 3 =
+6</span>: è perfetto.</li>
+<li><span class="math inline">3</span> ha solo il divisore <span
+class="math inline">1</span> (oltre a <span
+class="math inline">3</span>) e <span class="math inline">1 \neq
+3</span>: non è perfetto.</li>
+</ul>
+<p><strong>Attenzione.</strong> Non serve <em>saper decidere</em> se un
+elemento appartiene: basta che la risposta sia una sola. L’esempio di
+<span class="math inline">\pi</span> serve proprio a questo.</p>
+<hr />
+<h2 id="proposizioni">5. Proposizioni</h2>
+<p><strong>L’idea.</strong> Nella lingua comune “proposizione” è una
+frase qualsiasi. In matematica è una frase a cui si può attribuire
+<strong>uno e un solo valore di verità</strong>: o vera o falsa, non
+entrambe.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Frase</th>
+<th style="text-align: center;">Proposizione?</th>
+<th>Perché</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“Questo numero (enorme, scritto sulla slide) è primo”</td>
+<td style="text-align: center;">sì</td>
+<td>o lo è o non lo è, anche se non so dirlo a colpo d’occhio</td>
+</tr>
+<tr>
+<td><span class="math inline">1 &lt; 2</span></td>
+<td style="text-align: center;">sì, vera</td>
+<td></td>
+</tr>
+<tr>
+<td><span class="math inline">\pi &lt; 3</span></td>
+<td style="text-align: center;">sì, <strong>falsa</strong></td>
+<td>una proposizione falsa resta una proposizione</td>
+</tr>
+<tr>
+<td>“Quali <span class="math inline">x</span> soddisfano <span
+class="math inline">x^2 = 2</span>?”</td>
+<td style="text-align: center;">no</td>
+<td>è una domanda: non è né vera né falsa</td>
+</tr>
+<tr>
+<td>“Questa frase è falsa”</td>
+<td style="text-align: center;">no</td>
+<td>se fosse vera sarebbe falsa, se fosse falsa sarebbe vera</td>
+</tr>
+</tbody>
+</table>
+<p><strong>A cosa serve.</strong> Nella seconda parte della lezione
+(cartella 02) le proposizioni si combinano con i connettivi.</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

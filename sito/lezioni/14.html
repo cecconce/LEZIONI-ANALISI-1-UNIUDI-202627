@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>14 LEZ UNIVERSITA&#x27; – Gruppi, campi, campi ordinati completi, proprietà dei reali, principio di induzione</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-gruppi-campi-campi-ordinati-completi-proprietà-dei-reali-principio-di-induzione">14
+LEZ UNIVERSITA’ – Gruppi, campi, campi ordinati completi, proprietà dei
+reali, principio di induzione</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 16/10/2026, videolezioni ore
+8:30 (58 min) e ore 9:39 (37 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Operazioni binarie</li>
+<li>Gruppo commutativo</li>
+<li>Campo (corpo commutativo)</li>
+<li>Campo ordinato</li>
+<li>Completezza: perché <span class="math inline">\mathbb{Q}</span> non
+basta</li>
+<li><span class="math inline">\mathbb{R}</span> esteso: <span
+class="math inline">+\infty</span> e <span
+class="math inline">-\infty</span></li>
+<li>Come si costruisce <span class="math inline">\mathbb{R}</span>;
+unicità a meno di isomorfismi</li>
+<li>Conseguenze degli assiomi (unicità dello zero, legge di
+annullamento, …)</li>
+<li>Perché <span class="math inline">\mathbb{C}</span> non è un campo
+ordinato; proprietà di Archimede; densità</li>
+<li>Principio di induzione (introduzione)</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (campo reale)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+16/10)</li>
+</ul>
+<hr />
+<h2 id="operazioni-binarie">1. Operazioni binarie</h2>
+<p><strong>L’idea.</strong> Un’operazione binaria prende
+<strong>due</strong> elementi di un insieme e restituisce un elemento
+<strong>dello stesso</strong> insieme.</p>
+<p><strong>I simboli del prof.</strong> È una funzione <span
+class="math inline">T : A \times A \to A</span>. Al posto di <span
+class="math inline">T(a, b)</span> si scrive il simbolo in mezzo: <span
+class="math inline">a + b</span>, <span class="math inline">a \cdot
+b</span>. Il carattere “doppio” (<span class="math inline">\mathbb{N},
+\mathbb{Z}, \mathbb{Q}, \mathbb{R}</span>) ricorda che l’insieme è
+dotato di operazioni.</p>
+<hr />
+<h2 id="gruppo-commutativo">2. Gruppo commutativo</h2>
+<p><span class="math inline">(G, +)</span> è un <strong>gruppo
+commutativo</strong> se per ogni <span class="math inline">a, b, c \in
+G</span>:</p>
+<ol type="1">
+<li><strong>commutativa:</strong> <span class="math inline">a + b = b +
+a</span></li>
+<li><strong>associativa:</strong> <span class="math inline">(a + b) + c
+= a + (b + c)</span></li>
+<li><strong>zero:</strong> esiste <span class="math inline">0 \in
+G</span> con <span class="math inline">a + 0 = a</span></li>
+<li><strong>opposto:</strong> per ogni <span
+class="math inline">a</span> esiste <span class="math inline">-a \in
+G</span> con <span class="math inline">a + (-a) = 0</span></li>
+</ol>
+<p><strong>Con i numeri.</strong> <span class="math inline">(\mathbb{Z},
++)</span> è un gruppo commutativo; <span
+class="math inline">\mathbb{N}</span> no (mancano gli opposti). Anche
+<span class="math inline">\{0\}</span> da solo lo è: è il <strong>gruppo
+banale</strong>.</p>
+<hr />
+<h2 id="campo">3. Campo</h2>
+<p><span class="math inline">(K, +, \cdot)</span> è un
+<strong>campo</strong> (o corpo commutativo) se <span
+class="math inline">(K, +)</span> è un gruppo commutativo e il prodotto
+è:</p>
+<ul>
+<li><strong>commutativo</strong> e <strong>associativo</strong></li>
+<li>con <strong>unità:</strong> esiste <span class="math inline">1 \neq
+0</span> con <span class="math inline">a \cdot 1 = a</span></li>
+<li>con <strong>reciproco:</strong> per ogni <span class="math inline">a
+\neq 0</span> esiste <span class="math inline">a^{-1}</span> (anche
+<span class="math inline">\frac1a</span>) con <span
+class="math inline">a \cdot a^{-1} = 1</span></li>
+<li><strong>distributivo:</strong> <span class="math inline">(a + b)
+\cdot c = a \cdot c + b \cdot c</span></li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Insieme</th>
+<th style="text-align: center;">Campo?</th>
+<th>Perché</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="math inline">\mathbb{Z}</span></td>
+<td style="text-align: center;">no</td>
+<td><span class="math inline">2</span> non ha reciproco in <span
+class="math inline">\mathbb{Z}</span></td>
+</tr>
+<tr>
+<td><span class="math inline">\mathbb{Q}</span>, <span
+class="math inline">\mathbb{R}</span></td>
+<td style="text-align: center;">sì</td>
+<td></td>
+</tr>
+<tr>
+<td><span class="math inline">\{0\}</span></td>
+<td style="text-align: center;">no</td>
+<td>manca un <span class="math inline">1 \neq 0</span>: per questo la
+richiesta <span class="math inline">1 \neq 0</span> è scritta</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attenzione.</strong> Qui <span
+class="math inline">a^{-1}</span> è un numero, il reciproco: non c’entra
+con la funzione inversa.</p>
+<hr />
+<h2 id="campo-ordinato">4. Campo ordinato</h2>
+<p>È un campo con una relazione d’ordine <span
+class="math inline">\le</span> <strong>compatibile</strong> con le
+operazioni:</p>
+<ul>
+<li><span class="math inline">a \le b \ \Rightarrow\ a + c \le b +
+c</span> per ogni <span class="math inline">c</span></li>
+<li><span class="math inline">a \le b</span> e <span
+class="math inline">c \ge 0 \ \Rightarrow\ a \cdot c \le b \cdot
+c</span></li>
+</ul>
+<p>Nella seconda serve <span class="math inline">c \ge 0</span>:
+moltiplicando per un numero negativo, come <span
+class="math inline">-1</span>, il verso si inverte.</p>
+<p><span class="math inline">\mathbb{Q}</span> e <span
+class="math inline">\mathbb{R}</span> sono entrambi campi ordinati: fin
+qui non si distinguono.</p>
+<hr />
+<h2 id="completezza">5. Completezza</h2>
+<p><strong>L’idea.</strong> <span class="math inline">\mathbb{Q}</span>
+ha dei “buchi”, <span class="math inline">\mathbb{R}</span> no. La
+completezza lo dice in modo preciso.</p>
+<p><strong>I simboli del prof.</strong> Un campo ordinato <span
+class="math inline">K</span> è <strong>completo</strong> se ogni
+sottoinsieme <strong>non vuoto e limitato superiormente</strong> ha
+estremo superiore <strong>in <span
+class="math inline">K</span></strong>. (È equivalente chiederlo con
+inferiormente e <span class="math inline">\inf</span>.)</p>
+<p><strong>Con i numeri.</strong> <span class="math inline">A = \{x \in
+\mathbb{Q} : x^2 \le 2\}</span>.</p>
+<ul>
+<li>Non è vuoto (<span class="math inline">0, 1 \in A</span>) ed è
+limitato superiormente (<span class="math inline">2</span> è un
+maggiorante).</li>
+<li>Il sup dovrebbe essere <span class="math inline">\sqrt2</span>, che
+<strong>non</strong> sta in <span class="math inline">\mathbb{Q}</span>.
+Quindi <span class="math inline">\mathbb{Q}</span> <strong>non è
+completo</strong>.</li>
+<li>In <span class="math inline">\mathbb{R}</span> invece <span
+class="math inline">\sup A = \sqrt2</span>, ed è anche il massimo.
+(Questo da solo <strong>non</strong> dimostra che <span
+class="math inline">\mathbb{R}</span> è completo: bisognerebbe farlo per
+ogni sottoinsieme.)</li>
+</ul>
+<hr />
+<h2 id="mathbbr-esteso">6. <span class="math inline">\mathbb{R}</span>
+esteso</h2>
+<p><span class="math inline">\mathbb{Z} \subseteq \mathbb{R}</span> non
+ha maggioranti, quindi non ha sup in <span
+class="math inline">\mathbb{R}</span>. Si conviene che</p>
+<p><span class="math display">\sup A = +\infty \ \text{ se } A \text{
+non è limitato superiormente}, \qquad \inf A = -\infty \ \text{ se } A
+\text{ non è limitato inferiormente}</span></p>
+<p><span class="math inline">+\infty</span> e <span
+class="math inline">-\infty</span> <strong>non sono numeri
+reali</strong>; aggiungendoli si ottiene <span
+class="math inline">\overline{\mathbb{R}} = \mathbb{R} \cup \{-\infty,
++\infty\}</span>. Così, in un campo completo, <span
+class="math inline">\sup</span> e <span class="math inline">\inf</span>
+(finiti o infiniti) esistono sempre.</p>
+<hr />
+<h2 id="esiste-un-campo-ordinato-completo-quanti">7. Esiste un campo
+ordinato completo? Quanti?</h2>
+<p><strong>Esiste.</strong> Per convincere si costruisce. Tre modi
+citati dal prof:</p>
+<ul>
+<li><strong>Dedekind:</strong> gli elementi sono certi
+<strong>sottoinsiemi di <span
+class="math inline">\mathbb{Q}</span></strong></li>
+<li>limiti di <strong>successioni</strong> di numeri razionali</li>
+<li><strong>allineamenti decimali</strong> infiniti (si può usare anche
+un’altra base, per esempio <span class="math inline">2</span>)</li>
+</ul>
+<p><strong>È unico “a meno di isomorfismi”.</strong> Se <span
+class="math inline">K_1</span> e <span class="math inline">K_2</span>
+sono campi ordinati completi esiste una funzione biiettiva <span
+class="math inline">f : K_1 \to K_2</span> con</p>
+<p><span class="math display">f(x + y) = f(x) + f(y), \qquad f(x \cdot
+y) = f(x) \cdot f(y), \qquad x \le y \Rightarrow f(x) \le
+f(y)</span></p>
+<p>I due campi hanno elementi diversi ma i conti corrispondono: si
+dicono <strong>isomorfi</strong>. Quest’unico campo si chiama <span
+class="math inline">\mathbb{R}</span>.</p>
+<hr />
+<h2 id="cosa-segue-dagli-assiomi">8. Cosa segue dagli assiomi</h2>
+<p><strong>Lo zero è unico</strong> (dimostrato in aula). Suppongo che
+<span class="math inline">0_1</span> e <span
+class="math inline">0_2</span> siano entrambi elementi neutri:</p>
+<p><span class="math display">0_2 \overset{(3)}{=} 0_2 + 0_1
+\overset{(1)}{=} 0_1 + 0_2 \overset{(3)}{=} 0_1</span></p>
+<p>Allo stesso modo sono unici l’opposto, l’unità e il reciproco. Altre
+conseguenze:</p>
+<ul>
+<li><span class="math inline">-x = (-1) \cdot x</span></li>
+<li>sottrazione e divisione si <strong>definiscono</strong>: <span
+class="math inline">a - b := a + (-b)</span> e <span
+class="math inline">\frac ab := a \cdot b^{-1}</span></li>
+<li>semplificazione: <span class="math inline">a + b = a + c \Rightarrow
+b = c</span>; se <span class="math inline">a \neq 0</span>, <span
+class="math inline">\ ab = ac \Rightarrow b = c</span></li>
+<li><strong>legge di annullamento del prodotto:</strong> <span
+class="math inline">ab = 0 \iff a = 0</span> oppure <span
+class="math inline">b = 0</span></li>
+<li>semplificazione nelle frazioni, prodotti notevoli</li>
+<li>in un campo <strong>ordinato</strong>: <span class="math inline">x^2
+\ge 0</span>, quindi <span class="math inline">1 &gt; 0</span> e <span
+class="math inline">x^2 + 1 &gt; 0</span></li>
+</ul>
+<hr />
+<h2 id="mathbbc-archimede-densità">9. <span
+class="math inline">\mathbb{C}</span>, Archimede, densità</h2>
+<ul>
+<li><strong><span class="math inline">\mathbb{C}</span> non è un campo
+ordinato.</strong> In <span class="math inline">\mathbb{C}</span> c’è
+<span class="math inline">i</span> con <span class="math inline">i^2 + 1
+= 0</span>, ma in un campo ordinato <span class="math inline">x^2 + 1
+&gt; 0</span> sempre. Quindi nessun ordine in <span
+class="math inline">\mathbb{C}</span> può essere compatibile con le
+operazioni.</li>
+<li><strong>Proprietà di Archimede.</strong> Per ogni <span
+class="math inline">x \in \mathbb{R}</span> esiste <span
+class="math inline">n \in \mathbb{N}</span> con <span
+class="math inline">n &gt; x</span> (cioè <span
+class="math inline">\mathbb{N}</span> non è limitato
+superiormente).</li>
+<li><strong>Densità.</strong> Dati due reali <span class="math inline">a
+&lt; b</span>, per quanto vicini, tra loro c’è sempre un numero
+<strong>razionale</strong> e anche uno <strong>irrazionale</strong>. Si
+dice che <span class="math inline">\mathbb{Q}</span> è denso in <span
+class="math inline">\mathbb{R}</span>.</li>
+</ul>
+<hr />
+<h2 id="principio-di-induzione">10. Principio di induzione</h2>
+<p><strong>L’idea.</strong> L’implicazione è transitiva: se <span
+class="math inline">P_0</span> è vera e <span class="math inline">P_0
+\Rightarrow P_1</span> e <span class="math inline">P_1 \Rightarrow
+P_2</span>, allora sono vere tutte e tre. Con un numero
+<strong>finito</strong> di proposizioni lo verifico con le tabelle di
+verità; con <strong>infinite</strong> non posso, e serve un assioma.</p>
+<p><strong>I simboli del prof.</strong> Data una proposizione <span
+class="math inline">P_n</span> per ogni <span class="math inline">n \in
+\mathbb{N}</span>: se</p>
+<ol type="1">
+<li><span class="math inline">P_0</span> è vera</li>
+<li><span class="math inline">P_n \Rightarrow P_{n+1}</span> per ogni
+<span class="math inline">n</span></li>
+</ol>
+<p>allora <span class="math inline">P_n</span> è vera <strong>per
+ogni</strong> <span class="math inline">n</span>. Si può partire anche
+da un altro numero <span class="math inline">n_0</span>.</p>
+<p>Nel corso è un <strong>assioma</strong>, perché <span
+class="math inline">\mathbb{N}</span> è preso come concetto primitivo;
+se si definisse <span class="math inline">\mathbb{N}</span> (assiomi di
+Peano) diventerebbe un teorema. Le applicazioni sono nella lezione
+15.</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

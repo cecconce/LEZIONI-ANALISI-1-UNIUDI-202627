@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>16 LEZ UNIVERSITA&#x27; – Numeri complessi: operazioni, forma algebrica, coniugato e modulo, coordinate polari, forma esponenziale</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-numeri-complessi-operazioni-forma-algebrica-coniugato-e-modulo-coordinate-polari-forma-esponenziale">16
+LEZ UNIVERSITA’ – Numeri complessi: operazioni, forma algebrica,
+coniugato e modulo, coordinate polari, forma esponenziale</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 20/10/2026, videolezioni ore
+8:35 (55 min) e ore 9:41 (39 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Perché il prodotto termine a termine non va bene</li>
+<li>Il prodotto giusto; parte reale e immaginaria, piano di Gauss</li>
+<li>Forma algebrica <span class="math inline">x + iy</span> e <span
+class="math inline">i^2 = -1</span></li>
+<li>Verifica che <span class="math inline">\mathbb{C}</span> è un campo:
+unità e inverso</li>
+<li>Coniugato e modulo</li>
+<li><span class="math inline">z^2 = |z|^2</span> solo se <span
+class="math inline">z</span> è reale</li>
+<li>Equazione <span class="math inline">z^2 + 1 = 0</span>; radice
+aritmetica e radici algebriche</li>
+<li>Coordinate polari, forma trigonometrica ed esponenziale</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (numeri
+complessi)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+20/10)</li>
+</ul>
+<hr />
+<h2 id="il-prodotto-sbagliato">1. Il prodotto sbagliato</h2>
+<p>Somma di coppie: <span class="math inline">(x_1, y_1) + (x_2, y_2) =
+(x_1 + x_2,\ y_1 + y_2)</span>. Va bene: gruppo commutativo, con zero
+<span class="math inline">(0, 0)</span>.</p>
+<p>Con il prodotto termine a termine <span class="math inline">(x_1
+x_2,\ y_1 y_2)</span>:</p>
+<ul>
+<li>commutativa e associativa: sì</li>
+<li>unità: <span class="math inline">(1, 1)</span></li>
+<li><strong>inverso: no.</strong> <span class="math inline">(1, 0) \neq
+(0, 0)</span> dovrebbe avere inverso <span
+class="math inline">\left(\frac11, \frac10\right)</span>, che non
+esiste. Ci sono infinite coppie non nulle senza inverso.</li>
+</ul>
+<hr />
+<h2 id="il-prodotto-giusto">2. Il prodotto giusto</h2>
+<p><strong>I simboli del prof.</strong> <span
+class="math inline">\mathbb{C}</span> è <span
+class="math inline">\mathbb{R} \times \mathbb{R}</span> con la somma di
+sopra e</p>
+<p><span class="math display">(x_1, y_1) \cdot (x_2, y_2) = (x_1 x_2 -
+y_1 y_2,\ \ x_1 y_2 + x_2 y_1)</span></p>
+<p>Per <span class="math inline">z = (x, y)</span>: <span
+class="math inline">x = \operatorname{Re} z</span> è la <strong>parte
+reale</strong>, <span class="math inline">y = \operatorname{Im} z</span>
+la <strong>parte immaginaria</strong>. Il piano si chiama <strong>piano
+complesso</strong> (o di Gauss), con asse reale e asse immaginario.</p>
+<hr />
+<h2 id="forma-algebrica">3. Forma algebrica</h2>
+<p><strong>L’idea.</strong> La formula del prodotto è scomoda da
+ricordare. Scrivo <span class="math inline">z = x + iy</span> al posto
+di <span class="math inline">(x, y)</span> e faccio i conti normali,
+ricordando solo che <span class="math inline">i^2 = -1</span>:</p>
+<p><span class="math display">(x_1 + iy_1)(x_2 + iy_2) = x_1x_2 + i x_1
+y_2 + i y_1 x_2 + i^2 y_1 y_2 = (x_1x_2 - y_1y_2) + i(x_1y_2 +
+x_2y_1)</span></p>
+<p>Torna proprio il prodotto definito sopra.</p>
+<p><strong>Con i numeri.</strong> <span class="math inline">i = (0,
+1)</span> e <span class="math inline">(0,1) \cdot (0,1) = (-1, 0) =
+-1</span>. Quindi <span class="math inline">i^2 = -1</span> non è un
+trucco: segue dalla definizione. I reali sono i punti <span
+class="math inline">(x, 0)</span> dell’asse reale.</p>
+<hr />
+<h2 id="mathbbc-è-un-campo">4. <span
+class="math inline">\mathbb{C}</span> è un campo</h2>
+<p><strong>Unità.</strong> <span class="math inline">(1, 1)</span>
+<strong>non</strong> funziona: <span class="math inline">(x + iy)(1 + i)
+= (x - y) + i(x + y)</span>. Funziona <span class="math inline">(1, 0) =
+1</span>.</p>
+<p><strong>Inverso.</strong> Il conto chiave:</p>
+<p><span class="math display">(x + iy)(x - iy) = x^2 + y^2</span></p>
+<p>Non viene <span class="math inline">1</span>, ma basta dividere per
+<span class="math inline">x^2 + y^2</span>, che è diverso da <span
+class="math inline">0</span> per ogni <span class="math inline">(x, y)
+\neq (0, 0)</span>:</p>
+<p><span class="math display">(x + iy)^{-1} = \frac{x - iy}{x^2 + y^2} =
+\left(\frac{x}{x^2+y^2},\ \frac{-y}{x^2+y^2}\right)</span></p>
+<hr />
+<h2 id="coniugato-e-modulo">5. Coniugato e modulo</h2>
+<p><strong>I simboli del prof.</strong> Per <span class="math inline">z
+= x + iy</span>:</p>
+<p><span class="math display">\bar z = x - iy, \qquad |z| = \sqrt{x^2 +
+y^2}</span></p>
+<ul>
+<li><span class="math inline">|z|</span> è la <strong>distanza
+dall’origine</strong> (Pitagora). Usa lo stesso simbolo del valore
+assoluto ma <span class="math inline">z</span> è un punto del
+piano.</li>
+<li><span class="math inline">z \cdot \bar z = |z|^2</span></li>
+<li><span class="math inline">z^{-1} = \dfrac1z = \dfrac{\bar z}{z \bar
+z} = \dfrac{\bar z}{|z|^2}</span></li>
+</ul>
+<hr />
+<h2 id="attenzione-in-generale-z2-neq-z2">6. Attenzione: in generale
+<span class="math inline">z^2 \neq |z|^2</span></h2>
+<p>Nei reali <span class="math inline">x^2 = |x|^2</span> sempre. Nei
+complessi no. Risolvo <span class="math inline">z^2 = |z|^2</span> con
+<span class="math inline">z = x + iy</span>:</p>
+<p><span class="math display">x^2 - y^2 + 2ixy = x^2 + y^2 \iff
+\begin{cases} x^2 - y^2 = x^2 + y^2 \\ 2xy = 0 \end{cases}</span></p>
+<p>(due complessi sono uguali se hanno uguali <strong>sia</strong> le
+parti reali <strong>sia</strong> quelle immaginarie). La prima dà <span
+class="math inline">y^2 = 0</span>, cioè <span class="math inline">y =
+0</span>, e allora la seconda è soddisfatta. Soluzioni: <strong>tutti e
+soli i numeri reali</strong>.</p>
+<p>Ricordo invece che <span class="math inline">|z|^2 = z \bar z</span>
+vale sempre. E <span class="math inline">\mathbb{C}</span> non è un
+campo ordinato, perché <span class="math inline">i^2 + 1 = 0</span>
+(lezione 14).</p>
+<hr />
+<h2 id="equazione-z2-1-0">7. Equazione <span class="math inline">z^2 + 1
+= 0</span></h2>
+<p><span class="math display">\begin{cases} x^2 - y^2 + 1 = 0 \\ 2xy = 0
+\end{cases}</span></p>
+<p>Dalla seconda (annullamento del prodotto) <span class="math inline">x
+= 0</span> <strong>oppure</strong> <span class="math inline">y =
+0</span>:</p>
+<ul>
+<li><span class="math inline">x = 0</span>: <span class="math inline">\
+y^2 = 1</span>, quindi <span class="math inline">y = \pm 1</span></li>
+<li><span class="math inline">y = 0</span>: <span class="math inline">\
+x^2 + 1 = 0</span>, impossibile con <span class="math inline">x</span>
+reale</li>
+</ul>
+<p>Soluzioni: <span class="math inline">\{i, -i\}</span>.</p>
+<p><strong>Due significati di radice.</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th></th>
+<th>Radice <strong>aritmetica</strong> (in <span
+class="math inline">\mathbb{R}</span>)</th>
+<th>Radici <strong>algebriche</strong> (in <span
+class="math inline">\mathbb{C}</span>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Che cos’è</td>
+<td>una <strong>funzione</strong>: un solo valore</td>
+<td>un <strong>insieme</strong>: le soluzioni di un’equazione</td>
+</tr>
+<tr>
+<td>Esempio</td>
+<td><span class="math inline">\sqrt1 = 1</span> (le soluzioni di <span
+class="math inline">x^2 = 1</span> sono <span
+class="math inline">\pm\sqrt1</span>)</td>
+<td><span class="math inline">\sqrt{-1} = \{i, -i\}</span></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="coordinate-polari">8. Coordinate polari</h2>
+<p><strong>L’idea.</strong> Un punto si individua anche con la
+<strong>distanza</strong> dall’origine e l’<strong>angolo</strong> col
+semiasse reale positivo.</p>
+<p><strong>I simboli del prof.</strong> <span class="math inline">\rho =
+|z|</span> (modulo) e <span class="math inline">\theta = \arg z</span>
+(angolo o argomento):</p>
+<p><span class="math display">x = \rho \cos\theta, \qquad y = \rho
+\sin\theta</span></p>
+<ul>
+<li><strong>Forma trigonometrica:</strong> <span class="math inline">z =
+\rho(\cos\theta + i \sin\theta)</span></li>
+<li><strong>Forma esponenziale:</strong> <span class="math inline">z =
+\rho\, e^{i\theta}</span>, dove per ora <span
+class="math inline">e^{i\theta}</span> è <strong>solo un
+simbolo</strong> per <span class="math inline">\cos\theta +
+i\sin\theta</span></li>
+</ul>
+<p>Scrivere <span class="math inline">x + iy</span> dice quali sono le
+coordinate <strong>cartesiane</strong>; scrivere <span
+class="math inline">\rho e^{i\theta}</span> dice quali sono quelle
+<strong>polari</strong>.</p>
+<p><strong>Con i numeri.</strong> <span
+class="math inline">e^{i\theta}</span> sta sulla circonferenza di raggio
+<span class="math inline">1</span>, all’angolo <span
+class="math inline">\theta</span>:</p>
+<p><span class="math display">e^{i0} = 1, \qquad e^{i\pi/2} = i, \qquad
+e^{i\pi} = -1</span></p>
+<p>L’ultima si scrive anche <span class="math inline">e^{i\pi} + 1 =
+0</span> (formula di Eulero): in una riga compaiono <span
+class="math inline">0</span>, <span class="math inline">1</span>, <span
+class="math inline">i</span>, <span class="math inline">\pi</span> ed
+<span class="math inline">e</span>.</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

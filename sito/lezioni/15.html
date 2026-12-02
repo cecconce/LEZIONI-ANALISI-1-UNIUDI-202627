@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>15 LEZ UNIVERSITA&#x27; – Induzione: Bernoulli, somma geometrica, fattoriale, coefficienti binomiali, binomio di Newton</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-induzione-bernoulli-somma-geometrica-fattoriale-coefficienti-binomiali-binomio-di-newton">15
+LEZ UNIVERSITA’ – Induzione: Bernoulli, somma geometrica, fattoriale,
+coefficienti binomiali, binomio di Newton</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 19/10/2026, videolezione ore
+8:31 (1 h 36 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Come si usa il principio di induzione</li>
+<li>Disuguaglianza di Bernoulli</li>
+<li><span class="math inline">2^n \ge n^2</span> per <span
+class="math inline">n \ge 4</span></li>
+<li>Somma geometrica</li>
+<li>Somma dei primi <span class="math inline">n</span> numeri;
+disuguaglianza triangolare con <span class="math inline">n</span>
+addendi</li>
+<li>Fattoriale</li>
+<li>Coefficienti binomiali e triangolo di Tartaglia</li>
+<li>Formula del binomio di Newton, con dimostrazione</li>
+<li>Anticipo sui numeri complessi</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+19/10)</li>
+</ul>
+<hr />
+<h2 id="lo-schema">1. Lo schema</h2>
+<ol type="1">
+<li><strong>Passo base:</strong> verifico la prima proposizione.</li>
+<li><strong>Passo induttivo:</strong> suppongo vera <span
+class="math inline">P_n</span> (ipotesi) e dimostro <span
+class="math inline">P_{n+1}</span> (tesi), per un <span
+class="math inline">n</span> qualunque.</li>
+</ol>
+<p>Il trucco ricorrente: far <strong>comparire l’ipotesi</strong> dentro
+la tesi.</p>
+<hr />
+<h2 id="disuguaglianza-di-bernoulli">2. Disuguaglianza di Bernoulli</h2>
+<p><span class="math display">(1 + d)^n \ge 1 + nd \qquad \text{per ogni
+} n \ge 1, \ \ d \ge -1</span></p>
+<p><strong>Con i numeri.</strong> Per <span class="math inline">n =
+2</span>: <span class="math inline">(1 + d)^2 = 1 + 2d + d^2 \ge 1 +
+2d</span>, perché <span class="math inline">d^2 \ge 0</span>.</p>
+<p><strong>Dimostrazione.</strong></p>
+<ul>
+<li><strong>Passo base</strong> (<span class="math inline">n =
+1</span>): <span class="math inline">1 + d \ge 1 + d</span>. Vera.</li>
+<li><strong>Passo induttivo.</strong> Ipotesi: <span
+class="math inline">(1 + d)^n \ge 1 + nd</span>. Allora</li>
+</ul>
+<p><span class="math display">(1+d)^{n+1} = (1+d)(1+d)^n \ge (1+d)(1+nd)
+= 1 + (n+1)d + nd^2 \ge 1 + (n+1)d</span></p>
+<p>Nel primo <span class="math inline">\ge</span> moltiplico una
+disuguaglianza per <span class="math inline">1 + d</span>: il verso si
+mantiene solo se <span class="math inline">1 + d \ge 0</span>, cioè
+<strong><span class="math inline">d \ge -1</span></strong>. Ecco a cosa
+serve l’ipotesi. Nell’ultimo tolgo <span class="math inline">nd^2 \ge
+0</span>. <span class="math inline">\blacksquare</span></p>
+<hr />
+<h2 id="n-ge-n2-per-n-ge-4">3. <span class="math inline">2^n \ge
+n^2</span> per <span class="math inline">n \ge 4</span></h2>
+<ul>
+<li><strong>Passo base</strong> (<span class="math inline">n =
+4</span>): <span class="math inline">16 \ge 16</span>. Vera.</li>
+<li><strong>Passo induttivo:</strong> <span class="math inline">2^{n+1}
+= 2 \cdot 2^n \ge 2n^2</span>. Resta da vedere se <span
+class="math inline">2n^2 \ge (n+1)^2</span>, cioè</li>
+</ul>
+<p><span class="math display">n^2 - 2n - 1 \ge 0</span></p>
+<p>Le radici sono <span class="math inline">n = 1 \pm \sqrt2</span> e la
+parabola è positiva fuori dalle radici; siccome <span
+class="math inline">1 + \sqrt2 &lt; 4</span>, per <span
+class="math inline">n \ge 4</span> è vera. <span
+class="math inline">\blacksquare</span></p>
+<hr />
+<h2 id="somma-geometrica">4. Somma geometrica</h2>
+<p><span class="math display">\sum_{k=0}^{n} a^k = \frac{1 - a^{n+1}}{1
+- a} \qquad (a \neq 1)</span></p>
+<p><strong>Con i numeri.</strong> <span class="math inline">1 + 2 + 4 +
+\dots + 2^{100} = \frac{1 - 2^{101}}{1 - 2} = 2^{101} - 1</span>.</p>
+<p><strong>Perché è vera</strong> (l’induzione la dimostra, ma non lo fa
+capire). Moltiplico la somma per <span class="math inline">1 -
+a</span>:</p>
+<p><span class="math display">(1 - a)(1 + a + a^2 + \dots + a^n) = 1 - a
++ a - a^2 + a^2 - \dots + a^n - a^{n+1} = 1 - a^{n+1}</span></p>
+<p>I termini si cancellano a due a due: restano solo il primo e
+l’ultimo. Poi divido per <span class="math inline">1 - a</span>.</p>
+<p><strong>Convenzione.</strong> In questa formula si pone <span
+class="math inline">0^0 = 1</span> (solo per non escludere <span
+class="math inline">a = 0</span>).</p>
+<hr />
+<h2 id="altre-somme">5. Altre somme</h2>
+<ul>
+<li><strong>Somma dei primi <span class="math inline">n</span>
+numeri</strong> (l’aneddoto di Gauss a scuola): <span
+class="math inline">\displaystyle\sum_{k=1}^n k =
+\frac{n(n+1)}{2}</span>. Per <span class="math inline">n = 100</span>
+viene <span class="math inline">5050</span>. Sulle slide ci sono anche
+quelle per quadrati e cubi.</li>
+<li><strong>Disuguaglianza triangolare generalizzata:</strong> <span
+class="math inline">\displaystyle\Big|\sum_{k=1}^n a_k\Big| \le
+\sum_{k=1}^n |a_k|</span>. Per <span class="math inline">n = 2</span> è
+quella già dimostrata.</li>
+</ul>
+<hr />
+<h2 id="fattoriale">6. Fattoriale</h2>
+<p><span class="math display">0! = 1, \qquad n! = (n-1)! \cdot n \quad
+(n \ge 1)</span></p>
+<p><strong>Con i numeri.</strong> <span class="math inline">1! =
+1</span>, <span class="math inline">\ 2! = 2</span>, <span
+class="math inline">\ 3! = 6</span>, <span class="math inline">\ 4! =
+24</span>. In pratica <span class="math inline">n! = 1 \cdot 2 \cdot 3
+\cdots n</span>, ma la definizione per induzione evita i puntini, che
+sono ambigui.</p>
+<hr />
+<h2 id="coefficienti-binomiali">7. Coefficienti binomiali</h2>
+<p><span class="math display">\binom nk = \frac{n!}{k!\,(n-k)!} \qquad 0
+\le k \le n</span></p>
+<p>Si legge “<span class="math inline">n</span> su <span
+class="math inline">k</span>”, ma <strong>non</strong> è una frazione.
+Serve <span class="math inline">k \le n</span> perché il fattoriale è
+definito solo da <span class="math inline">0</span> in poi.</p>
+<p><strong>Con i numeri: triangolo di Tartaglia.</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><span class="math inline">n</span></th>
+<th style="text-align: center;">coefficienti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1, 1</td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1, 2, 1</td>
+</tr>
+<tr>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">1, 3, 3, 1</td>
+</tr>
+<tr>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">1, 4, 6, 4, 1</td>
+</tr>
+<tr>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">1, 5, 10, 10, 5, 1</td>
+</tr>
+</tbody>
+</table>
+<p>Ai bordi c’è sempre <span class="math inline">1</span>; dentro, ogni
+numero è la somma dei due sopra.</p>
+<hr />
+<h2 id="binomio-di-newton">8. Binomio di Newton</h2>
+<p><span class="math display">(a + b)^n = \sum_{k=0}^n \binom nk a^k
+b^{n-k}</span></p>
+<p><strong>Con i numeri.</strong> <span class="math inline">(a+b)^4 =
+a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + b^4</span>: i coefficienti vengono dalla
+riga <span class="math inline">n = 4</span>, e la somma degli esponenti
+è sempre <span class="math inline">4</span>.</p>
+<p><strong>Dimostrazione per induzione.</strong></p>
+<ul>
+<li><strong>Passo base</strong> (<span class="math inline">n =
+1</span>): <span class="math inline">\binom10 b + \binom11 a = a +
+b</span>.</li>
+<li><strong>Passo induttivo.</strong></li>
+</ul>
+<p><span class="math display">(a+b)^{n+1} = (a+b)\sum_{k=0}^n \binom nk
+a^k b^{n-k} = \sum_{k=0}^n \binom nk a^{k+1} b^{n-k} + \sum_{k=0}^n
+\binom nk a^k b^{n-k+1}</span></p>
+<p>Nella prima somma cambio indice, <span class="math inline">h = k +
+1</span> (va da <span class="math inline">1</span> a <span
+class="math inline">n + 1</span>); nella seconda chiamo <span
+class="math inline">h</span> l’indice (il nome dell’indice non
+conta):</p>
+<p><span class="math display">= \sum_{h=1}^{n+1} \binom{n}{h-1} a^h
+b^{n+1-h} + \sum_{h=0}^{n} \binom nh a^h b^{n+1-h}</span></p>
+<p>Isolo il termine <span class="math inline">h = n+1</span> della prima
+e <span class="math inline">h = 0</span> della seconda, e raccolgo il
+resto:</p>
+<p><span class="math display">= a^{n+1} + \sum_{h=1}^n
+\left[\binom{n}{h-1} + \binom nh\right] a^h b^{n+1-h} +
+b^{n+1}</span></p>
+<p>Basta allora che</p>
+<p><span class="math display">\binom{n}{h-1} + \binom nh =
+\binom{n+1}{h}</span></p>
+<p>(è la regola “somma dei due sopra” del triangolo). Con denominatore
+comune <span class="math inline">h!\,(n-h+1)!</span>:</p>
+<p><span class="math display">\frac{h \cdot n! + (n - h + 1)\,
+n!}{h!\,(n-h+1)!} = \frac{(n+1)\, n!}{h!\,(n+1-h)!} = \binom{n+1}{h}
+\qquad \blacksquare</span></p>
+<hr />
+<h2 id="verso-i-numeri-complessi">9. Verso i numeri complessi</h2>
+<p><span class="math inline">\mathbb{R}</span> riempie già la retta: per
+avere più numeri si passa al piano <span class="math inline">\mathbb{R}
+\times \mathbb{R}</span>. La somma di coppie si fa termine a termine. Il
+prof lascia da provare il prodotto termine a termine, per vedere se
+rispetta le proprietà di campo (risposta nella lezione 16).</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

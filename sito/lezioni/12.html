@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12 LEZ UNIVERSITA&#x27; – Relazioni d&#x27;ordine, massimo e minimo, maggioranti e minoranti, estremo superiore e inferiore</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-relazioni-dordine-massimo-e-minimo-maggioranti-e-minoranti-estremo-superiore-e-inferiore">12
+LEZ UNIVERSITA’ – Relazioni d’ordine, massimo e minimo, maggioranti e
+minoranti, estremo superiore e inferiore</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 14/10/2026, videolezioni ore
+8:29 (1 h) e ore 9:40 (40 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Cerchio, circonferenza, disco: le parole in italiano e in
+inglese</li>
+<li>Relazioni tra due insiemi; le funzioni come relazioni
+particolari</li>
+<li>Relazioni d’ordine: riflessiva, transitiva, antisimmetrica</li>
+<li>Ordine totale e ordine parziale</li>
+<li>Massimo e minimo di un insieme</li>
+<li>Maggioranti e minoranti, insiemi limitati</li>
+<li>Estremo superiore ed estremo inferiore</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+14/10)</li>
+</ul>
+<hr />
+<h2 id="una-nota-sulle-parole">1. Una nota sulle parole</h2>
+<p>In italiano “cerchio” comprende l’interno e “circonferenza” è il
+bordo. In inglese <em>circle</em> è il <strong>bordo</strong>,
+<em>circumference</em> è la sua <strong>lunghezza</strong>, l’interno si
+chiama <em>disk</em> o <em>ball</em>. Nei testi di matematica si usa
+sempre più la terminologia inglese, quindi si parlerà di
+<strong>palle</strong> o dischi.</p>
+<p>Il prof accenna anche a funzioni trigonometriche costruite su insiemi
+diversi dal cerchio, utili per esempio per una barca a vela, che non fa
+la stessa velocità in tutte le direzioni.</p>
+<hr />
+<h2 id="relazioni">2. Relazioni</h2>
+<p><strong>L’idea.</strong> Una funzione associa a ogni <span
+class="math inline">x</span> <strong>un solo</strong> <span
+class="math inline">y</span>. Una relazione è più libera: un <span
+class="math inline">x</span> può essere legato a tanti <span
+class="math inline">y</span>, a uno solo o a nessuno.</p>
+<p><strong>I simboli del prof.</strong> Dati <span
+class="math inline">A, B</span> non vuoti, una
+<strong>relazione</strong> tra <span class="math inline">A</span> e
+<span class="math inline">B</span> è un qualunque sottoinsieme</p>
+<p><span class="math display">R \subseteq A \times B, \qquad (a, b) \in
+R \ \text{ si scrive anche } \ a\,R\,b \quad (\text{&quot;$a$ è in
+relazione con $b$&quot;})</span></p>
+<p>Se <span class="math inline">A = B</span> si parla di relazione
+<strong>in</strong> <span class="math inline">A</span>.</p>
+<p><strong>Con i numeri.</strong> <span class="math inline">A = \{1, 2,
+3\}</span> e <span class="math inline">M = \{(1,2), (1,3),
+(2,3)\}</span>.</p>
+<ul>
+<li><span class="math inline">M</span> è una relazione in <span
+class="math inline">A</span>: è il <strong>minore stretto</strong>, cioè
+<span class="math inline">(x, y) \in M \iff x &lt; y</span>.</li>
+<li><span class="math inline">M</span> <strong>non</strong> è una
+funzione: a <span class="math inline">1</span> corrispondono due valori
+diversi, <span class="math inline">2</span> e <span
+class="math inline">3</span>.</li>
+<li>Aggiungendo <span class="math inline">(1,1), (2,2), (3,3)</span> si
+ottiene il <strong>minore o uguale</strong>.</li>
+</ul>
+<p><strong>Altri esempi.</strong></p>
+<ul>
+<li>il cerchio e il disco nel piano sono relazioni in <span
+class="math inline">\mathbb{R}</span>, ma non funzioni</li>
+<li>una retta verticale è una relazione ma non una funzione (di <span
+class="math inline">x</span>)</li>
+<li>il parallelismo e la perpendicolarità tra rette</li>
+<li>l’<strong>inclusione</strong> <span class="math inline">X \subseteq
+Y</span> in <span class="math inline">\mathcal{P}(U)</span>, dove <span
+class="math inline">U</span> è un insieme universo fissato</li>
+<li>ogni funzione: è una relazione in cui per ogni <span
+class="math inline">x \in A</span> esiste <strong>un unico</strong>
+<span class="math inline">y \in B</span> con <span
+class="math inline">(x, y)</span> nella relazione</li>
+</ul>
+<p><strong>Nel piano.</strong> In <span
+class="math inline">\mathbb{R}</span> la relazione <span
+class="math inline">x \le y</span> è il semipiano che sta
+<strong>sopra</strong> la bisettrice <span class="math inline">y =
+x</span> (bisettrice compresa); <span class="math inline">x = y</span> è
+la bisettrice stessa.</p>
+<hr />
+<h2 id="relazioni-dordine">3. Relazioni d’ordine</h2>
+<p><strong>L’idea.</strong> Sono le relazioni che si comportano come
+“<span class="math inline">\le</span>”.</p>
+<p><strong>I simboli del prof.</strong> <span
+class="math inline">R</span> è <strong>d’ordine</strong> in <span
+class="math inline">A</span> se per ogni <span class="math inline">x, y,
+z \in A</span>:</p>
+<ol type="1">
+<li><strong>riflessiva:</strong> <span
+class="math inline">x\,R\,x</span> (nel disegno: <span
+class="math inline">R</span> contiene la diagonale)</li>
+<li><strong>transitiva:</strong> <span
+class="math inline">x\,R\,y</span> e <span class="math inline">y\,R\,z \
+\Rightarrow\ x\,R\,z</span></li>
+<li><strong>antisimmetrica:</strong> <span
+class="math inline">x\,R\,y</span> e <span class="math inline">y\,R\,x \
+\Rightarrow\ x = y</span></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Relazione</th>
+<th style="text-align: center;">D’ordine?</th>
+<th>Perché</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="math inline">\le</span> in <span
+class="math inline">\mathbb{R}</span></td>
+<td style="text-align: center;">sì</td>
+<td></td>
+</tr>
+<tr>
+<td><span class="math inline">&lt;</span> in <span
+class="math inline">\mathbb{R}</span></td>
+<td style="text-align: center;">no</td>
+<td>non è riflessiva</td>
+</tr>
+<tr>
+<td><span class="math inline">\subseteq</span> in <span
+class="math inline">\mathcal{P}(U)</span></td>
+<td style="text-align: center;">sì</td>
+<td></td>
+</tr>
+<tr>
+<td>inclusione stretta</td>
+<td style="text-align: center;">no</td>
+<td>non è riflessiva</td>
+</tr>
+<tr>
+<td>uguaglianza <span class="math inline">x = y</span></td>
+<td style="text-align: center;">sì</td>
+<td></td>
+</tr>
+<tr>
+<td><span class="math inline">\le</span> con aggiunto un “quadrato”
+sotto la bisettrice</td>
+<td style="text-align: center;">no</td>
+<td>salta l’antisimmetria</td>
+</tr>
+</tbody>
+</table>
+<p>Un insieme con una relazione d’ordine (simbolo generico <span
+class="math inline">\preceq</span>, si legge “precede”) si dice
+<strong>insieme ordinato</strong>.</p>
+<hr />
+<h2 id="ordine-totale">4. Ordine totale</h2>
+<p><strong>I simboli del prof.</strong> L’ordine è
+<strong>totale</strong> se due elementi sono sempre confrontabili: per
+ogni <span class="math inline">x, y</span> vale <span
+class="math inline">x \preceq y</span> oppure <span
+class="math inline">y \preceq x</span>.</p>
+<ul>
+<li><span class="math inline">\le</span> in <span
+class="math inline">\mathbb{R}</span>: <strong>totale</strong>.</li>
+<li>Uguaglianza: non totale (<span class="math inline">1</span> e <span
+class="math inline">2</span> non sono uguali).</li>
+<li>Inclusione: non totale. Due insiemi possono non essere contenuti
+l’uno nell’altro: non sono confrontabili.</li>
+</ul>
+<hr />
+<h2 id="massimo-e-minimo">5. Massimo e minimo</h2>
+<p><strong>I simboli del prof.</strong> <span class="math inline">\bar
+a</span> è <strong>massimo</strong> di <span
+class="math inline">A</span> se <span class="math inline">\bar a \in
+A</span> e <span class="math inline">a \preceq \bar a</span> per ogni
+<span class="math inline">a \in A</span>. È <strong>minimo</strong> se
+<span class="math inline">\bar a \in A</span> e <span
+class="math inline">\bar a \preceq a</span> per ogni <span
+class="math inline">a \in A</span>. <strong>Devono appartenere
+all’insieme.</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Insieme (in <span class="math inline">\mathbb{R}</span> con <span
+class="math inline">\le</span>)</th>
+<th style="text-align: center;">Massimo</th>
+<th style="text-align: center;">Minimo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="math inline">]a, b]</span></td>
+<td style="text-align: center;"><span class="math inline">b</span></td>
+<td style="text-align: center;">non esiste (<span
+class="math inline">a</span> è fuori)</td>
+</tr>
+<tr>
+<td><span class="math inline">\mathbb{N}</span> (parte da <span
+class="math inline">0</span>)</td>
+<td style="text-align: center;">non esiste</td>
+<td style="text-align: center;"><span class="math inline">0</span></td>
+</tr>
+<tr>
+<td><span class="math inline">\mathbb{Z}</span></td>
+<td style="text-align: center;">non esiste</td>
+<td style="text-align: center;">non esiste</td>
+</tr>
+<tr>
+<td><span class="math inline">\left\{\frac1n : n \in \mathbb{N},\ n \neq
+0\right\}</span></td>
+<td style="text-align: center;"><span class="math inline">1</span></td>
+<td style="text-align: center;">non esiste (<span
+class="math inline">0</span> non è raggiunto)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="maggioranti-e-minoranti">6. Maggioranti e minoranti</h2>
+<p><strong>L’idea.</strong> Un maggiorante è un “tetto”: sta sopra tutti
+gli elementi, ma <strong>può stare fuori</strong> dall’insieme.</p>
+<p><strong>I simboli del prof.</strong> Sia <span class="math inline">A
+\subseteq X</span>, con <span class="math inline">X</span> ordinato (di
+solito <span class="math inline">X = \mathbb{R}</span>).</p>
+<ul>
+<li><span class="math inline">x \in X</span> è
+<strong>maggiorante</strong> di <span class="math inline">A</span> se
+<span class="math inline">a \le x</span> per ogni <span
+class="math inline">a \in A</span>; se ne esiste almeno uno, <span
+class="math inline">A</span> è <strong>limitato
+superiormente</strong>.</li>
+<li><span class="math inline">x \in X</span> è
+<strong>minorante</strong> di <span class="math inline">A</span> se
+<span class="math inline">x \le a</span> per ogni <span
+class="math inline">a \in A</span>; se ne esiste almeno uno, <span
+class="math inline">A</span> è <strong>limitato
+inferiormente</strong>.</li>
+</ul>
+<p><strong>Con i numeri.</strong> <span class="math inline">A =
+\left\{1, \frac12, \frac13, \dots\right\}</span>: i maggioranti sono
+<span class="math inline">[1, +\infty[</span>, i minoranti sono <span
+class="math inline">]-\infty, 0]</span>.</p>
+<p><strong>Osservazione.</strong> <span class="math inline">x</span> è
+massimo di <span class="math inline">A</span> <span
+class="math inline">\iff</span> <span class="math inline">x</span> è
+maggiorante di <span class="math inline">A</span> e <span
+class="math inline">x \in A</span>. Lo stesso per minimo e
+minoranti.</p>
+<hr />
+<h2 id="estremo-superiore-e-inferiore">7. Estremo superiore e
+inferiore</h2>
+<p><strong>L’idea.</strong> <span class="math inline">0</span> non è il
+minimo di <span class="math inline">\{1, \frac12, \frac13,
+\dots\}</span>, ma è il <strong>più grande dei minoranti</strong>.
+Merita un nome.</p>
+<p><strong>I simboli del prof.</strong></p>
+<p><span class="math display">\sup A := \text{minimo dei maggioranti di
+} A, \qquad \inf A := \text{massimo dei minoranti di } A \qquad
+(\text{se esistono})</span></p>
+<ul>
+<li>Se <span class="math inline">M = \sup A</span>: allora <span
+class="math inline">M \in A \iff M = \max A</span>.</li>
+<li>Se <span class="math inline">m = \inf A</span>: allora <span
+class="math inline">m \in A \iff m = \min A</span>.</li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Insieme</th>
+<th style="text-align: center;"><span
+class="math inline">\inf</span></th>
+<th style="text-align: center;"><span
+class="math inline">\min</span></th>
+<th style="text-align: center;"><span
+class="math inline">\sup</span></th>
+<th style="text-align: center;"><span
+class="math inline">\max</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="math inline">[a, b]</span></td>
+<td style="text-align: center;"><span class="math inline">a</span></td>
+<td style="text-align: center;"><span class="math inline">a</span></td>
+<td style="text-align: center;"><span class="math inline">b</span></td>
+<td style="text-align: center;"><span class="math inline">b</span></td>
+</tr>
+<tr>
+<td><span class="math inline">]a, b[</span></td>
+<td style="text-align: center;"><span class="math inline">a</span></td>
+<td style="text-align: center;">no</td>
+<td style="text-align: center;"><span class="math inline">b</span></td>
+<td style="text-align: center;">no</td>
+</tr>
+<tr>
+<td><span class="math inline">]a, b]</span></td>
+<td style="text-align: center;"><span class="math inline">a</span></td>
+<td style="text-align: center;">no</td>
+<td style="text-align: center;"><span class="math inline">b</span></td>
+<td style="text-align: center;"><span class="math inline">b</span></td>
+</tr>
+<tr>
+<td><span class="math inline">\mathbb{N}</span></td>
+<td style="text-align: center;"><span class="math inline">0</span></td>
+<td style="text-align: center;"><span class="math inline">0</span></td>
+<td style="text-align: center;">nessuno in <span
+class="math inline">\mathbb{R}</span> (si può porre <span
+class="math inline">+\infty</span>)</td>
+<td style="text-align: center;">no</td>
+</tr>
+</tbody>
+</table>
+<p><strong>A cosa serve.</strong> Massimo e minimo possono mancare; in
+<span class="math inline">\mathbb{R}</span>, invece, gli estremi
+superiore e inferiore ci saranno sempre (eventualmente infiniti). In
+<span class="math inline">\mathbb{Q}</span> no: se ne parla nella
+lezione 14.</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

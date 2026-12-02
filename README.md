@@ -8,21 +8,29 @@ Si aggiorna ogni domenica alle 20:17 con l'attività «Aggiornamento Analisi 1»
 ## Lezioni
 | N. | Data | Argomento | Cartella |
 |---|---|---|---|
+| 01 | 28/09/2026 | Presentazione del corso, concetti primitivi, principio del terzo escluso, proposizioni *(dalla videolezione, non ancora studiata)* | [01 LEZ UNIVERSITA'](<01%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 02 | 28/09/2026 | Connettivi, tabelle di verità, implicazione, circuiti, contronominale *(dalla videolezione, non ancora studiata)* | [02 LEZ UNIVERSITA'](<02%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 03 | 29/09/2026 | Logica: contronominale, $n$ pari $\iff n^2$ pari, quantificatori e insiemi | [03 LEZ UNIVERSITA'](<03%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 04 | 30/09/2026 | Famiglie di insiemi, complementare e differenza, De Morgan, prodotto cartesiano, insiemi numerici | [04 LEZ UNIVERSITA'](<04%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 05 | 30/09/2026 | Irrazionalità di √2, rappresentazione decimale, intervalli *(dalla videolezione, non ancora studiata)* | [05 LEZ UNIVERSITA'](<05%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 06 | 02/10/2026 | Funzioni: grafico, immagine e controimmagine, iniettive/suriettive/biiettive, dominio naturale | [06 LEZ UNIVERSITA'](<06%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 07 | 06/10/2026 | Funzione composta, funzione inversa, unicità dell'inversa, invertibile $\iff$ biiettiva | [07 LEZ UNIVERSITA'](<07%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 08 | 07/10/2026 | Grafico dell'inversa, funzioni monotone e disequazioni, valore assoluto, disuguaglianza triangolare | [08 LEZ UNIVERSITA'](<08%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 09 | 09/10/2026 | Funzioni elementari: affini, potenze, pari/dispari, polinomi e razionali, radici, esponente razionale | [09 LEZ UNIVERSITA'](<09%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 10 | 12/10/2026 | Funzioni elementari: esponente reale, esponenziale, logaritmo, funzioni periodiche, seno e coseno | [10 LEZ UNIVERSITA'](<10%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 11 | 13/10/2026 | Seno e coseno, arcocoseno e arcoseno, tangente e arcotangente, funzioni iperboliche *(dalla videolezione, non ancora studiata)* | [11 LEZ UNIVERSITA'](<11%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 12 | 14/10/2026 | Relazioni d'ordine, massimo e minimo, maggioranti e minoranti, estremo superiore e inferiore *(dalla videolezione, non ancora studiata)* | [12 LEZ UNIVERSITA'](<12%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 13 | 15/10/2026 | Proprietà caratteristiche di sup e inf, funzioni reali limitate *(dalla videolezione, non ancora studiata)* | [13 LEZ UNIVERSITA'](<13%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 14 | 16/10/2026 | Gruppi, campi, campi ordinati completi, proprietà dei reali, principio di induzione *(dalla videolezione, non ancora studiata)* | [14 LEZ UNIVERSITA'](<14%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 15 | 19/10/2026 | Induzione: Bernoulli, somma geometrica, fattoriale, coefficienti binomiali, binomio di Newton *(dalla videolezione, non ancora studiata)* | [15 LEZ UNIVERSITA'](<15%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 16 | 20/10/2026 | Numeri complessi: operazioni, coniugato e modulo, coordinate polari, forma esponenziale *(dalla videolezione, non ancora studiata)* | [16 LEZ UNIVERSITA'](<16%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 
 ## Calendario ufficiale del corso (registro del prof. Freddi)
 Dal registro delle lezioni del 24/11/2026: 38 lezioni, 75 ore svolte su 96 previste. Gli argomenti sono riassunti dal registro. L'ultima colonna dice in quale cartella di questo repository l'ho studiata (vuota = ancora da studiare).
 
 | Reg. | Data | Ore | Argomenti | Cartella |
 |---|---|---|---|---|
-| 1 | 28/09/2026 | 2 | Presentazione del corso, linguaggio matematico, connettivi, tabelle di verità, logica dei circuiti, contronominale | — |
+| 1 | 28/09/2026 | 2 | Presentazione del corso, linguaggio matematico, connettivi, tabelle di verità, logica dei circuiti, contronominale | 01, 02 |
 | 2 | 29/09/2026 | 2 | Quantificatori, insiemi, paradosso di Russell, insieme vuoto, inclusione, insieme delle parti, unione e intersezione | 03 |
 | 3 | 30/09/2026 | 2 | Famiglie di insiemi, complementare e differenza, prodotto cartesiano, insiemi numerici, irrazionalità di √2, rappresentazione decimale, intervalli | 04, 05 |
 | 4 | 02/10/2026 | 6 | Funzioni: dominio, codominio, legge, immagine e controimmagine, iniettive/suriettive/biiettive, dominio naturale | 06 |
@@ -31,11 +39,11 @@ Dal registro delle lezioni del 24/11/2026: 38 lezioni, 75 ore svolte su 96 previ
 | 7 | 09/10/2026 | 2 | Funzioni affini, potenze a esponente naturale, polinomi e funzioni razionali, radici | 09 |
 | 8 | 12/10/2026 | 2 | Potenza a esponente razionale e reale, esponenziale, logaritmo, disuguaglianze con esponenziali e logaritmi, funzioni periodiche, seno e coseno | 10 |
 | 9 | 13/10/2026 | 2 | Seno e coseno, arcoseno e arcocoseno, tangente e arcotangente, funzioni iperboliche | 11 |
-| 10 | 14/10/2026 | 2 | Massimo e minimo, maggioranti e minoranti, estremo superiore e inferiore, insiemi limitati |  |
-| 11 | 15/10/2026 | 1 | Proprietà caratteristiche di sup e inf, funzioni reali limitate |  |
-| 12 | 16/10/2026 | 2 | Operazioni binarie, gruppi, campi, campi ordinati completi, proprietà dei reali, densità di ℚ in ℝ, principio di induzione |  |
-| 13 | 19/10/2026 | 2 | Principio di induzione, disuguaglianza di Bernoulli, somma geometrica, fattoriale e binomiali, binomio di Newton |  |
-| 14 | 20/10/2026 | 2 | Campo dei numeri complessi, forma algebrica, coordinate polari, notazione esponenziale |  |
+| 10 | 14/10/2026 | 2 | Massimo e minimo, maggioranti e minoranti, estremo superiore e inferiore, insiemi limitati | 12 |
+| 11 | 15/10/2026 | 1 | Proprietà caratteristiche di sup e inf, funzioni reali limitate | 13 |
+| 12 | 16/10/2026 | 2 | Operazioni binarie, gruppi, campi, campi ordinati completi, proprietà dei reali, densità di ℚ in ℝ, principio di induzione | 14 |
+| 13 | 19/10/2026 | 2 | Principio di induzione, disuguaglianza di Bernoulli, somma geometrica, fattoriale e binomiali, binomio di Newton | 15 |
+| 14 | 20/10/2026 | 2 | Campo dei numeri complessi, forma algebrica, coordinate polari, notazione esponenziale | 16 |
 | 15 | 21/10/2026 | 2 | Notazione esponenziale, radici n-esime di un numero complesso |  |
 | 16 | 22/10/2026 | 1 | Teorema fondamentale dell'algebra, equazioni in campo complesso |  |
 | 17 | 23/10/2026 | 2 | Disuguaglianza di Young, problema isoperimetrico, disuguaglianze tra le medie, cardinalità, equipotenza, insiemi numerabili |  |
@@ -61,4 +69,4 @@ Dal registro delle lezioni del 24/11/2026: 38 lezioni, 75 ore svolte su 96 previ
 | 37 | 23/11/2026 | 2 | Esempi di equazioni differenziali, criterio di monotonia, teoremi di de l'Hôpital, approssimazione del grafico |  |
 | 38 | 24/11/2026 | 2 | Approssimazione del grafico, teorema di Taylor, simboli di Landau, irrazionalità di e, calcolo approssimato |  |
 
-Ultimo aggiornamento: 2026-12-01
+Ultimo aggiornamento: 2026-12-02

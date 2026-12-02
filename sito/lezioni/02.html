@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 LEZ UNIVERSITA&#x27; – Connettivi, tabelle di verità, implicazione, circuiti, contronominale</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-connettivi-tabelle-di-verità-implicazione-circuiti-contronominale">02
+LEZ UNIVERSITA’ – Connettivi, tabelle di verità, implicazione, circuiti,
+contronominale</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 28/09/2026, videolezione ore
+9:39 (43 min) – seconda parte</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Tipi di proposizioni: definizioni, assiomi, teoremi, lemmi,
+corollari</li>
+<li>Connettivi “non”, “e”, “o” e tabelle di verità</li>
+<li>Implicazione: definizione e sinonimi</li>
+<li>Variabili e quantificatori (risposta a una domanda)</li>
+<li>Doppia implicazione ed equivalenza</li>
+<li>Circuiti con interruttori</li>
+<li>Proposizioni equivalenti; enunciato della contronominale</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li><a
+href="https://drive.google.com/file/d/1K72wRUI-xyKGGE2JaSwpFnFshwy3CFT6/view">2026_pres_01_logica_e_insiemi.pdf</a>
+– slide del prof. Freddi</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del 28/09,
+ore 9:39)</li>
+</ul>
+<hr />
+<h2 id="tipi-di-proposizioni">1. Tipi di proposizioni</h2>
+<table>
+<thead>
+<tr>
+<th>Nome</th>
+<th>Cosa fa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Definizione</td>
+<td>introduce un concetto nuovo</td>
+</tr>
+<tr>
+<td>Assioma (postulato, principio)</td>
+<td>si assume vero senza dimostrarlo</td>
+</tr>
+<tr>
+<td>Teorema</td>
+<td>è vero, ma va dimostrato</td>
+</tr>
+<tr>
+<td>Lemma</td>
+<td>teorema che serve a dimostrarne un altro</td>
+</tr>
+<tr>
+<td>Corollario</td>
+<td>conseguenza quasi immediata di un teorema</td>
+</tr>
+<tr>
+<td>Osservazione, esempio</td>
+<td>chiariscono o illustrano</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="non-e-o">2. “Non”, “e”, “o”</h2>
+<p><strong>L’idea.</strong> Un connettivo si definisce dicendo che
+valore di verità produce <strong>in ogni caso possibile</strong>. La
+tabella di verità <em>è</em> la definizione.</p>
+<p><strong>Con un esempio.</strong> <span class="math inline">P</span> =
+“andiamo al mare”, <span class="math inline">Q</span> = “andiamo in
+montagna”.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><span class="math inline">P</span></th>
+<th style="text-align: center;"><span class="math inline">Q</span></th>
+<th style="text-align: center;"><span class="math inline">\lnot
+P</span></th>
+<th style="text-align: center;"><span class="math inline">P \land
+Q</span></th>
+<th style="text-align: center;"><span class="math inline">P \lor
+Q</span></th>
+<th style="text-align: center;"><span class="math inline">P \Rightarrow
+Q</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">V</td>
+<td style="text-align: center;">V</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">V</td>
+<td style="text-align: center;">V</td>
+<td style="text-align: center;">V</td>
+</tr>
+<tr>
+<td style="text-align: center;">V</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">V</td>
+<td style="text-align: center;">F</td>
+</tr>
+<tr>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">V</td>
+<td style="text-align: center;">V</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">V</td>
+<td style="text-align: center;">V</td>
+</tr>
+<tr>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">V</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">V</td>
+</tr>
+</tbody>
+</table>
+<p><strong>I simboli del prof.</strong></p>
+<ul>
+<li><strong>Negazione</strong> <span class="math inline">\lnot P</span>:
+scambia vero e falso.</li>
+<li><strong>Congiunzione</strong> <span class="math inline">P \land
+Q</span> (AND): si scrive anche con la <strong>virgola</strong> o con la
+<strong>parentesi graffa</strong> di un sistema.</li>
+<li><strong>Disgiunzione debole</strong> <span class="math inline">P
+\lor Q</span> (OR): è <strong>inclusiva</strong>, cioè vera anche quando
+sono vere entrambe. L’“o” esclusivo è un’altra cosa.</li>
+</ul>
+<hr />
+<h2 id="implicazione">3. Implicazione</h2>
+<p><strong>L’idea.</strong> L’unica cosa da vietare è partire da
+un’ipotesi <strong>vera</strong> e arrivare a una conclusione
+<strong>falsa</strong>. Perciò <span class="math inline">P \Rightarrow
+Q</span> è falsa solo nel caso V, F. Se l’ipotesi è falsa,
+l’implicazione è vera comunque: non sto promettendo niente.</p>
+<p><strong>Con i numeri.</strong> “Se <span class="math inline">n</span>
+è divisibile per <span class="math inline">4</span>, allora <span
+class="math inline">n</span> è divisibile per <span
+class="math inline">2</span>” è vera.</p>
+<p><strong>Modi diversi di dire <span class="math inline">P \Rightarrow
+Q</span>:</strong></p>
+<ul>
+<li>se <span class="math inline">P</span> allora <span
+class="math inline">Q</span></li>
+<li><span class="math inline">P</span> è condizione
+<strong>sufficiente</strong> per <span class="math inline">Q</span></li>
+<li><span class="math inline">Q</span> è condizione
+<strong>necessaria</strong> per <span class="math inline">P</span></li>
+<li><span class="math inline">Q</span> se <span
+class="math inline">P</span></li>
+<li><span class="math inline">P</span> <strong>solo se</strong> <span
+class="math inline">Q</span></li>
+</ul>
+<p>Le meno intuitive sono “necessaria” e “solo se”: conviene ricordarle
+leggendo la tabella.</p>
+<hr />
+<h2 id="se-cè-una-variabile">4. Se c’è una variabile</h2>
+<p><strong>L’idea</strong> (nata da una domanda in aula). “Se <span
+class="math inline">n</span> è divisibile per <span
+class="math inline">4</span> allora è divisibile per <span
+class="math inline">3</span>” non è una proposizione sola: ce n’è una
+per ogni <span class="math inline">n</span>, alcune vere e altre false.
+Per averne <strong>una sola</strong> serve un quantificatore:</p>
+<ul>
+<li><span class="math inline">\forall n</span>: “per
+<strong>ogni</strong> <span class="math inline">n</span>, se <span
+class="math inline">4</span> divide <span class="math inline">n</span>
+allora <span class="math inline">3</span> divide <span
+class="math inline">n</span>” → <strong>falsa</strong></li>
+<li><span class="math inline">\exists n</span>: “<strong>esiste</strong>
+un <span class="math inline">n</span> divisibile per <span
+class="math inline">4</span> e anche per <span
+class="math inline">3</span>” → <strong>vera</strong> (per esempio <span
+class="math inline">n = 4 \cdot 3 = 12</span>)</li>
+</ul>
+<hr />
+<h2 id="doppia-implicazione">5. Doppia implicazione</h2>
+<p><strong>I simboli del prof.</strong></p>
+<p><span class="math display">(P \Leftrightarrow Q) \ :\ (P \Rightarrow
+Q) \land (Q \Rightarrow P)</span></p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: center;"><span class="math inline">P</span></th>
+<th style="text-align: center;"><span class="math inline">Q</span></th>
+<th style="text-align: center;"><span class="math inline">P \Rightarrow
+Q</span></th>
+<th style="text-align: center;"><span class="math inline">Q \Rightarrow
+P</span></th>
+<th style="text-align: center;"><span class="math inline">P
+\Leftrightarrow Q</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">V</td>
+<td style="text-align: center;">V</td>
+<td style="text-align: center;">V</td>
+<td style="text-align: center;">V</td>
+<td style="text-align: center;">V</td>
+</tr>
+<tr>
+<td style="text-align: center;">V</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">V</td>
+<td style="text-align: center;">F</td>
+</tr>
+<tr>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">V</td>
+<td style="text-align: center;">V</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">F</td>
+</tr>
+<tr>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">V</td>
+<td style="text-align: center;">V</td>
+<td style="text-align: center;">V</td>
+</tr>
+</tbody>
+</table>
+<p>È vera quando <span class="math inline">P</span> e <span
+class="math inline">Q</span> hanno lo <strong>stesso valore di
+verità</strong>: per questo si dice “<span class="math inline">P</span>
+<strong>equivale</strong> a <span class="math inline">Q</span>”. Altri
+modi: “<span class="math inline">P</span> se e solo se <span
+class="math inline">Q</span>”, “<span class="math inline">P</span> è
+condizione necessaria e sufficiente per <span
+class="math inline">Q</span>”.</p>
+<hr />
+<h2 id="circuiti">6. Circuiti</h2>
+<p><strong>L’idea.</strong> Interruttore chiuso e lampadina accesa =
+<span class="math inline">1</span> (vero); interruttore aperto e
+lampadina spenta = <span class="math inline">0</span> (falso).</p>
+<ul>
+<li>Due interruttori in <strong>parallelo</strong>: basta che uno sia
+chiuso → <span class="math inline">A \lor B</span>.</li>
+<li>Due interruttori in <strong>serie</strong>: devono essere chiusi
+entrambi → <span class="math inline">A \land B</span>.</li>
+</ul>
+<p><strong>Due circuiti diversi ma equivalenti</strong> (tre
+interruttori, <span class="math inline">8</span> combinazioni):</p>
+<p><span class="math display">(A \lor B) \land C \qquad \text{e} \qquad
+(A \land C) \lor (B \land C)</span></p>
+<p>Hanno la stessa tabella di verità: posso usare l’uno o l’altro, ma
+non sono lo stesso circuito.</p>
+<p><strong>A cosa serve.</strong> Anche tra proposizioni:
+<strong>equivalenti non vuol dire identiche</strong>. Se una frase è
+oscura, posso sostituirla con una equivalente più chiara.</p>
+<hr />
+<h2 id="equivalenze-importanti">7. Equivalenze importanti</h2>
+<ol type="1">
+<li><span class="math inline">(P \Rightarrow Q) \Leftrightarrow (\lnot P
+\lor Q)</span>. Esempio: “se <span class="math inline">n</span> è
+divisibile per <span class="math inline">4</span> allora lo è per <span
+class="math inline">2</span>” equivale a “<span
+class="math inline">n</span> non è divisibile per <span
+class="math inline">4</span> oppure è divisibile per <span
+class="math inline">2</span>”. La seconda dice la stessa cosa, ma si
+capisce molto peggio.</li>
+<li><span class="math inline">(P \land Q) \Leftrightarrow \lnot(\lnot P
+\lor \lnot Q)</span> e <span class="math inline">(P \lor Q)
+\Leftrightarrow \lnot(\lnot P \land \lnot Q)</span>: si potrebbe
+definire un connettivo tramite gli altri due.</li>
+<li><strong>Teorema (contronominale):</strong></li>
+</ol>
+<p><span class="math display">(P \Rightarrow Q) \Leftrightarrow (\lnot Q
+\Rightarrow \lnot P)</span></p>
+<p>Si scambiano ipotesi e tesi <strong>negandole</strong> entrambe. Il
+prof lo usa subito nella lezione successiva (cartella 03).</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

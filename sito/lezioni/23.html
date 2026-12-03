@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>23 LEZ UNIVERSITA&#x27; – Limiti che non esistono, unicità del limite, successioni, convergenti ⇒ limitate</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-limiti-che-non-esistono-unicità-del-limite-successioni-convergenti-limitate">23
+LEZ UNIVERSITA’ – Limiti che non esistono, unicità del limite,
+successioni, convergenti ⇒ limitate</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 30/10/2026, videolezioni ore
+8:31 (1 h) e ore 9:42 (33 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Ripasso dei tre limiti per <span class="math inline">x \to
++\infty</span>; quando il limite non esiste</li>
+<li><span class="math inline">\overline{\mathbb{R}} = \mathbb{R} \cup
+\{\pm\infty\}</span></li>
+<li>Teorema di unicità del limite (con dimostrazione, nella lista
+d’esame)</li>
+<li>Successioni: definizione, termine generale, notazioni, grafici</li>
+<li>Limite di una successione: successioni convergenti, divergenti,
+senza limite</li>
+<li>Successioni limitate</li>
+<li>Teorema: convergente ⇒ limitata (con dimostrazione, nella lista
+d’esame); il viceversa è falso</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (limiti,
+successioni)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+30/10)</li>
+</ul>
+<hr />
+<h2 id="quando-il-limite-non-esiste">1. Quando il limite non esiste</h2>
+<p>Per <span class="math inline">f : A \to \mathbb{R}</span>, <span
+class="math inline">A</span> non limitato superiormente, abbiamo tre
+definizioni: limite <span class="math inline">+\infty</span> (es. <span
+class="math inline">\sqrt x</span>, <span
+class="math inline">x^2</span>), <span
+class="math inline">-\infty</span> (es. <span
+class="math inline">-x^2</span>), <span class="math inline">L \in
+\mathbb{R}</span> (es. <span class="math inline">\arctan x</span>).</p>
+<p><strong>Può non succedere nessuna delle tre:</strong> allora si dice
+che il limite <strong>non esiste</strong>. Esempi:</p>
+<ul>
+<li><span class="math inline">\sin x</span> per <span
+class="math inline">x \to +\infty</span>;</li>
+<li><span class="math inline">f(x) = 0</span> se <span
+class="math inline">x \in \mathbb{Z}</span>, <span
+class="math inline">f(x) = 1</span> se <span class="math inline">x \in
+\mathbb{R} \setminus \mathbb{Z}</span> (esercizio: disegnarla e
+verificarlo).</li>
+</ul>
+<p>Verificarlo con la definizione è faticoso; più avanti ci saranno
+strumenti che lo rendono molto più semplice.</p>
+<hr />
+<h2 id="unicità-del-limite">2. Unicità del limite</h2>
+<p><strong>I simboli del prof.</strong> <span
+class="math inline">\overline{\mathbb{R}} := \mathbb{R} \cup \{+\infty,
+-\infty\}</span> (“R segnato”). Scrivere <span class="math inline">L \in
+\overline{\mathbb{R}}</span> vuol dire che <span
+class="math inline">L</span> può essere un reale oppure <span
+class="math inline">\pm\infty</span>.</p>
+<p><strong>Teorema (unicità del limite).</strong> Se <span
+class="math inline">f</span> ha limite <span class="math inline">L \in
+\overline{\mathbb{R}}</span> per <span class="math inline">x \to
++\infty</span>, questo limite è unico.</p>
+<p>È nella <strong>lista dei teoremi con dimostrazione</strong>
+richiesti all’esame.</p>
+<p><strong>Strategia.</strong> Per dimostrare un’unicità (come per
+l’inverso o l’elemento neutro) si può supporre che ce ne siano due e
+dimostrare che coincidono, oppure ragionare per assurdo. Le definizioni
+sono diverse a seconda che il limite sia finito o infinito, quindi si
+<strong>distinguono i casi</strong>.</p>
+<p><strong>Caso 1: <span class="math inline">L_1, L_2 \in
+\mathbb{R}</span>.</strong> Per ipotesi, per ogni <span
+class="math inline">\varepsilon &gt; 0</span>:</p>
+<p><span class="math display">\exists\, x_{\varepsilon,1} : |f(x) - L_1|
+&lt; \varepsilon \ \ \forall x \in A,\ x &gt; x_{\varepsilon,1}; \qquad
+\exists\, x_{\varepsilon,2} : |f(x) - L_2| &lt; \varepsilon \ \ \forall
+x \in A,\ x &gt; x_{\varepsilon,2}</span></p>
+<p>(due nomi diversi: i due punti di partenza non sono necessariamente
+uguali). Voglio dimostrare che la distanza <span
+class="math inline">|L_2 - L_1|</span> è zero. <strong>Trucco:</strong>
+aggiungo e tolgo <span class="math inline">f(x)</span> e uso la
+disuguaglianza triangolare, con <span class="math inline">x \in
+A</span>, <span class="math inline">x \ge \max\{x_{\varepsilon,1},
+x_{\varepsilon,2}\}</span> (così valgono entrambe):</p>
+<p><span class="math display">|L_2 - L_1| = |L_2 - f(x) + f(x) - L_1|
+\le |f(x) - L_2| + |f(x) - L_1| &lt; 2\varepsilon</span></p>
+<p>Quindi <span class="math inline">\frac{|L_2 - L_1|}{2} &lt;
+\varepsilon</span> per ogni <span class="math inline">\varepsilon &gt;
+0</span>. Un numero non negativo minore di ogni <span
+class="math inline">\varepsilon &gt; 0</span> è zero (esercizio di una
+delle prime lezioni): <span class="math inline">L_1 = L_2</span>.</p>
+<p><strong>Caso 2: <span class="math inline">L_1 = +\infty</span>, <span
+class="math inline">L_2 \in \mathbb{R}</span>.</strong> Qui non si può
+sperare di dimostrare che “<span class="math inline">+\infty</span> = un
+numero”: si cerca una <strong>contraddizione</strong>.</p>
+<ul>
+<li>Dalla definizione di <span class="math inline">L_2</span> con <span
+class="math inline">\varepsilon = 1</span>: <span
+class="math inline">f(x) &lt; L_2 + 1</span> per <span
+class="math inline">x &gt; x_{1,2}</span>.</li>
+<li>Dalla definizione di <span class="math inline">+\infty</span> con
+<span class="math inline">M = L_2 + 1</span>: <span
+class="math inline">f(x) &gt; L_2 + 1</span> per <span
+class="math inline">x &gt; x_M</span>.</li>
+<li>Per <span class="math inline">x \ge \max\{x_{1,2}, x_M\}</span>
+valgono entrambe: <span class="math inline">L_2 + 1 &lt; f(x) &lt; L_2 +
+1</span>, assurdo.</li>
+</ul>
+<p><strong>Caso 3: <span class="math inline">L_1 = +\infty</span>, <span
+class="math inline">L_2 = -\infty</span>:</strong> esercizio, con la
+stessa idea.</p>
+<hr />
+<h2 id="successioni">3. Successioni</h2>
+<p><strong>Definizione.</strong> Una <strong>successione di numeri
+reali</strong> è una funzione <span class="math inline">a : \mathbb{N}
+\to \mathbb{R}</span>. “Successione” si riferisce al dominio <span
+class="math inline">\mathbb{N}</span>, “di numeri reali” al
+codominio.</p>
+<p><strong>Notazioni.</strong> Invece di <span
+class="math inline">a(n)</span> si scrive <span
+class="math inline">a_n</span> (“a con n”): così i valori <span
+class="math inline">a_0, a_1, a_2, \dots</span> sono messi in
+successione. <span class="math inline">a_n</span> si chiama
+<strong>termine generale</strong> (è la legge della funzione). La
+successione si indica con <span class="math inline">a</span>, <span
+class="math inline">(a_n)_{n \in \mathbb{N}}</span>, <span
+class="math inline">(a_n)_n</span> o <span
+class="math inline">(a_n)</span>.</p>
+<p><strong>Grafici.</strong> Sull’asse <span
+class="math inline">x</span> il dominio è fatto solo dai numeri
+naturali: il grafico è un insieme di <strong>punti isolati</strong>, in
+mezzo non c’è nulla.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>termine generale</th>
+<th>grafico</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="math inline">a_n = n</span></td>
+<td>punti <span class="math inline">(0,0), (1,1), (2,2), \dots</span>
+sulla bisettrice (non una retta!)</td>
+</tr>
+<tr>
+<td><span class="math inline">a_n = -n^{1/2} = -\sqrt n</span></td>
+<td>punti sul grafico di <span class="math inline">-\sqrt x</span> in
+corrispondenza dei naturali</td>
+</tr>
+<tr>
+<td><span class="math inline">a_n = \arctan n</span></td>
+<td>punti sul grafico dell’arcotangente</td>
+</tr>
+<tr>
+<td><span class="math inline">a_n = (-1)^n</span></td>
+<td>salta tra <span class="math inline">1</span> (n pari) e <span
+class="math inline">-1</span> (n dispari); <span
+class="math inline">(-1)^x</span> non ha senso per <span
+class="math inline">x</span> reale, quindi si disegna direttamente</td>
+</tr>
+<tr>
+<td><span class="math inline">a_n = \frac{(-1)^n}{n}</span>, <span
+class="math inline">n \ge 1</span></td>
+<td><span class="math inline">-1, \frac12, -\frac13, \frac14,
+\dots</span>: sempre più vicini all’asse <span
+class="math inline">x</span></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="limite-di-una-successione">4. Limite di una successione</h2>
+<p><span class="math inline">\mathbb{N}</span> non è limitato
+superiormente, quindi le definizioni di limite per <span
+class="math inline">x \to +\infty</span> valgono già (con <span
+class="math inline">A = \mathbb{N}</span>, <span
+class="math inline">x</span> diventa <span class="math inline">n</span>,
+<span class="math inline">x_M</span> diventa <span
+class="math inline">n_M</span>). Non sono definizioni nuove.</p>
+<p><span class="math display">\lim_{n \to \infty} a_n = +\infty \iff
+\forall M\ \exists\, n_M : a_n &gt; M\ \ \forall n &gt; n_M</span></p>
+<p><span class="math display">\lim_{n \to \infty} a_n = -\infty \iff
+\forall M\ \exists\, n_M : a_n &lt; -M\ \ \forall n &gt; n_M</span></p>
+<p>(con <span class="math inline">-M</span> invece di <span
+class="math inline">M</span>: equivale alla forma con “<span
+class="math inline">a_n &lt; M</span>” perché basta verificarla per gli
+<span class="math inline">M</span> negativi)</p>
+<p><span class="math display">\lim_{n \to \infty} a_n = L \iff \forall
+\varepsilon &gt; 0\ \exists\, n_\varepsilon : |a_n - L| &lt;
+\varepsilon\ \ \forall n &gt; n_\varepsilon</span></p>
+<p>Il prof avverte: le definizioni di limite si trovano scritte in
+tantissimi modi equivalenti; conviene essere elastici e
+riconoscerle.</p>
+<p><strong>Nomi.</strong></p>
+<ul>
+<li><strong>convergente</strong>: limite finito. Es. <span
+class="math inline">\frac{(-1)^n}{n} \to 0</span>, <span
+class="math inline">\arctan n \to \frac\pi2</span>.</li>
+<li><strong>divergente</strong>: limite <span
+class="math inline">+\infty</span> o <span
+class="math inline">-\infty</span>. Es. <span class="math inline">n \to
++\infty</span>, <span class="math inline">-\sqrt n \to
+-\infty</span>.</li>
+<li><strong>senza limite</strong> (il limite non esiste): es. <span
+class="math inline">(-1)^n</span>, che oscilla tra <span
+class="math inline">1</span> e <span class="math inline">-1</span>: non
+converge e non diverge.</li>
+</ul>
+<hr />
+<h2 id="successioni-limitate">5. Successioni limitate</h2>
+<p>Una successione è <strong>limitata</strong> se la sua immagine <span
+class="math inline">\{a_n : n \in \mathbb{N}\}</span> è un insieme
+limitato, cioè ha un minorante <span class="math inline">\alpha</span> e
+un maggiorante <span class="math inline">\beta</span>: <span
+class="math inline">\alpha \le a_n \le \beta</span> per ogni <span
+class="math inline">n</span>. Come per le funzioni, equivale a</p>
+<p><span class="math display">\exists\, M : |a_n| \le M \quad \forall
+n</span></p>
+<p>(si può sempre prendere un minorante più piccolo e un maggiorante più
+grande, quindi della forma <span class="math inline">-M</span> e <span
+class="math inline">M</span>).</p>
+<p><strong>Attenzione al linguaggio.</strong> “Limitata”
+<strong>non</strong> vuol dire “che ha limite”.</p>
+<hr />
+<h2 id="convergente-limitata">6. Convergente ⇒ limitata</h2>
+<p><strong>Teorema.</strong> Se <span class="math inline">(a_n)</span> è
+convergente, allora è limitata. (Nella lista dei teoremi d’esame.)</p>
+<p><strong>Il viceversa è falso.</strong> Per smentire un’implicazione
+basta un controesempio: <span class="math inline">a_n = (-1)^n</span> ha
+<span class="math inline">|a_n| = 1</span> per ogni <span
+class="math inline">n</span>, quindi è limitata, ma non ha limite.
+Essere convergente è una proprietà <strong>più forte</strong> che essere
+limitata.</p>
+<p><strong>L’idea.</strong> I termini si avvicinano a <span
+class="math inline">L</span>: da un certo punto in poi stanno in una
+striscia attorno a <span class="math inline">L</span>. Prima di quel
+punto ce ne sono solo un numero finito, e di un insieme finito si prende
+il massimo.</p>
+<p><strong>Dimostrazione.</strong> Sia <span class="math inline">a_n \to
+L \in \mathbb{R}</span>. Con <span class="math inline">\varepsilon =
+1</span>: esiste <span class="math inline">n_1</span> tale che <span
+class="math inline">|a_n - L| &lt; 1</span> per ogni <span
+class="math inline">n &gt; n_1</span>. Aggiungendo e togliendo <span
+class="math inline">L</span>:</p>
+<p><span class="math display">|a_n| = |a_n - L + L| \le |a_n - L| + |L|
+&lt; 1 + |L| \qquad \forall n &gt; n_1</span></p>
+<p>Restano i termini <span class="math inline">a_0, \dots,
+a_{n_1}</span>, in numero finito. Prendo</p>
+<p><span class="math display">M := \max\{1 + |L|,\ |a_0|,\ |a_1|,\
+\dots,\ |a_{n_1}|\}</span></p>
+<p>Allora <span class="math inline">|a_n| \le M</span> per
+<strong>ogni</strong> <span class="math inline">n</span>. <span
+class="math inline">\square</span></p>
+<p>(Va bene anche qualunque <span class="math inline">M</span> più
+grande.)</p>
+<p><strong>Il metodo di studio secondo il prof.</strong> Studiare
+matematica vuol dire studiare teoremi, e capire un teorema vuol dire
+farsi domande: per esempio, cosa succede se la successione è
+divergente?</p>
+<p><strong>Una domanda in aula.</strong> “Divergente ⇒ non limitata” non
+è la contronominale del teorema. La contronominale di “convergente ⇒
+limitata” è “non limitata ⇒ non convergente”. Divergente implica non
+convergente, ma “non convergente” nel teorema sta nella tesi, non
+nell’ipotesi: non si può usare così.</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

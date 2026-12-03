@@ -24,6 +24,14 @@ Si aggiorna ogni domenica alle 20:17 con l'attività «Aggiornamento Analisi 1»
 | 14 | 16/10/2026 | Gruppi, campi, campi ordinati completi, proprietà dei reali, principio di induzione *(dalla videolezione, non ancora studiata)* | [14 LEZ UNIVERSITA'](<14%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 15 | 19/10/2026 | Induzione: Bernoulli, somma geometrica, fattoriale, coefficienti binomiali, binomio di Newton *(dalla videolezione, non ancora studiata)* | [15 LEZ UNIVERSITA'](<15%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 16 | 20/10/2026 | Numeri complessi: operazioni, coniugato e modulo, coordinate polari, forma esponenziale *(dalla videolezione, non ancora studiata)* | [16 LEZ UNIVERSITA'](<16%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 17 | 21/10/2026 | Forma esponenziale e prodotto, De Moivre, coniugato, radici n-esime complesse, equazione di secondo grado in $\mathbb{C}$ *(dalla videolezione, non ancora studiata)* | [17 LEZ UNIVERSITA'](<17%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 18 | 22/10/2026 | Teorema fondamentale dell'algebra, molteplicità, polinomi a coefficienti reali, equazioni in campo complesso *(dalla videolezione, non ancora studiata)* | [18 LEZ UNIVERSITA'](<18%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 19 | 23/10/2026 | Disuguaglianze, rettangolo di area massima, medie aritmetica/geometrica/armonica, cardinalità, insiemi numerabili *(dalla videolezione, non ancora studiata)* | [19 LEZ UNIVERSITA'](<19%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 20 | 26/10/2026 | ℚ numerabile, ℝ non numerabile, calcolo combinatorio, topologia: punti interni e aperti *(dalla videolezione, non ancora studiata)* | [20 LEZ UNIVERSITA'](<20%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 21 | 27/10/2026 | Insiemi chiusi, intorni, chiusura e punti aderenti, punti di accumulazione *(dalla videolezione, non ancora studiata)* | [21 LEZ UNIVERSITA'](<21%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 22 | 28/10/2026 | Parte interna e frontiera, limiti per $x \to +\infty$ *(dalla videolezione, non ancora studiata)* | [22 LEZ UNIVERSITA'](<22%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 23 | 30/10/2026 | Unicità del limite, successioni, convergenti ⇒ limitate *(dalla videolezione, non ancora studiata)* | [23 LEZ UNIVERSITA'](<23%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 24 | 02/11/2026 | Successioni monotone, limiti per $x \to -\infty$ e al finito, definizione unificata di limite *(dalla videolezione, non ancora studiata)* | [24 LEZ UNIVERSITA'](<24%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 
 ## Calendario ufficiale del corso (registro del prof. Freddi)
 Dal registro delle lezioni del 24/11/2026: 38 lezioni, 75 ore svolte su 96 previste. Gli argomenti sono riassunti dal registro. L'ultima colonna dice in quale cartella di questo repository l'ho studiata (vuota = ancora da studiare).
@@ -44,14 +52,14 @@ Dal registro delle lezioni del 24/11/2026: 38 lezioni, 75 ore svolte su 96 previ
 | 12 | 16/10/2026 | 2 | Operazioni binarie, gruppi, campi, campi ordinati completi, proprietà dei reali, densità di ℚ in ℝ, principio di induzione | 14 |
 | 13 | 19/10/2026 | 2 | Principio di induzione, disuguaglianza di Bernoulli, somma geometrica, fattoriale e binomiali, binomio di Newton | 15 |
 | 14 | 20/10/2026 | 2 | Campo dei numeri complessi, forma algebrica, coordinate polari, notazione esponenziale | 16 |
-| 15 | 21/10/2026 | 2 | Notazione esponenziale, radici n-esime di un numero complesso |  |
-| 16 | 22/10/2026 | 1 | Teorema fondamentale dell'algebra, equazioni in campo complesso |  |
-| 17 | 23/10/2026 | 2 | Disuguaglianza di Young, problema isoperimetrico, disuguaglianze tra le medie, cardinalità, equipotenza, insiemi numerabili |  |
-| 18 | 26/10/2026 | 2 | Non numerabilità di ℝ, disposizioni con e senza ripetizione, permutazioni, cardinalità dei sottoinsiemi, topologia: punti interni e aperti |  |
-| 19 | 27/10/2026 | 2 | Insiemi chiusi, intorni, punti aderenti e chiusura, punti di accumulazione |  |
-| 20 | 28/10/2026 | 2 | Parte interna, frontiera, limiti per x → +∞ |  |
-| 21 | 30/10/2026 | 2 | Unicità del limite, limite di una successione, limitatezza delle successioni convergenti |  |
-| 22 | 02/11/2026 | 2 | Limiti di successioni monotone, limiti per x → −∞, limiti al finito, definizione unificata di limite |  |
+| 15 | 21/10/2026 | 2 | Notazione esponenziale, radici n-esime di un numero complesso | 17 |
+| 16 | 22/10/2026 | 1 | Teorema fondamentale dell'algebra, equazioni in campo complesso | 18 |
+| 17 | 23/10/2026 | 2 | Disuguaglianza di Young, problema isoperimetrico, disuguaglianze tra le medie, cardinalità, equipotenza, insiemi numerabili | 19 |
+| 18 | 26/10/2026 | 2 | Non numerabilità di ℝ, disposizioni con e senza ripetizione, permutazioni, cardinalità dei sottoinsiemi, topologia: punti interni e aperti | 20 |
+| 19 | 27/10/2026 | 2 | Insiemi chiusi, intorni, punti aderenti e chiusura, punti di accumulazione | 21 |
+| 20 | 28/10/2026 | 2 | Parte interna, frontiera, limiti per x → +∞ | 22 |
+| 21 | 30/10/2026 | 2 | Unicità del limite, limite di una successione, limitatezza delle successioni convergenti | 23 |
+| 22 | 02/11/2026 | 2 | Limiti di successioni monotone, limiti per x → −∞, limiti al finito, definizione unificata di limite | 24 |
 | 23 | 03/11/2026 | 2 | Limiti destro e sinistro, limiti di funzioni monotone, permanenza del segno, calcolo dei limiti |  |
 | 24 | 04/11/2026 | 2 | Funzione continua in un punto, funzioni lipschitziane e loro continuità, continuità del seno |  |
 | 25 | 05/11/2026 | 1 | Esercizi sui limiti in forma indeterminata |  |
@@ -69,4 +77,4 @@ Dal registro delle lezioni del 24/11/2026: 38 lezioni, 75 ore svolte su 96 previ
 | 37 | 23/11/2026 | 2 | Esempi di equazioni differenziali, criterio di monotonia, teoremi di de l'Hôpital, approssimazione del grafico |  |
 | 38 | 24/11/2026 | 2 | Approssimazione del grafico, teorema di Taylor, simboli di Landau, irrazionalità di e, calcolo approssimato |  |
 
-Ultimo aggiornamento: 2026-12-02
+Ultimo aggiornamento: 2026-12-03

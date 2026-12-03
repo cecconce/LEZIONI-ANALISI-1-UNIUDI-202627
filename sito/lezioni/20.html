@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>20 LEZ UNIVERSITA&#x27; – Numerabilità di ℚ e non numerabilità di ℝ, calcolo combinatorio, inizio della topologia: punti interni e aperti</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-numerabilità-di-ℚ-e-non-numerabilità-di-ℝ-calcolo-combinatorio-inizio-della-topologia-punti-interni-e-aperti">20
+LEZ UNIVERSITA’ – Numerabilità di ℚ e non numerabilità di ℝ, calcolo
+combinatorio, inizio della topologia: punti interni e aperti</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 26/10/2026, videolezione ore
+8:33 (1 h 45 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Ripasso: insiemi finiti, equipotenti, numerabili</li>
+<li><span class="math inline">\mathbb{Q}</span> è numerabile (tabella
+delle frazioni percorsa a zig-zag)</li>
+<li><span class="math inline">(0, 1)</span> e <span
+class="math inline">\mathbb{R}</span> non sono numerabili: l’argomento
+diagonale</li>
+<li>Infinite cardinalità infinite (Cantor)</li>
+<li>Cardinalità del prodotto cartesiano; disposizioni con
+ripetizione</li>
+<li>Funzioni iniettive: disposizioni senza ripetizione <span
+class="math inline">D_{k,n}</span></li>
+<li>Funzioni biiettive: permutazioni, <span
+class="math inline">n!</span></li>
+<li>Sottoinsiemi con <span class="math inline">k</span> elementi:
+combinazioni <span class="math inline">\binom{n}{k}</span>; <span
+class="math inline">|\mathcal{P}(B)| = 2^{|B|}</span></li>
+<li>Che cos’è l’analisi matematica</li>
+<li>Topologia di <span class="math inline">\mathbb{R}</span>: <span
+class="math inline">\varepsilon</span>-intorni, punti interni, insiemi
+aperti</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (cardinalità,
+calcolo combinatorio, topologia)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+26/10)</li>
+</ul>
+<hr />
+<h2 id="ripasso-e-nuovi-insiemi-numerabili">1. Ripasso e nuovi insiemi
+numerabili</h2>
+<ul>
+<li><span class="math inline">A</span> <strong>finito</strong>: vuoto
+oppure in biiezione con <span class="math inline">\{1, \dots,
+n\}</span>; <span class="math inline">n = |A|</span> è unico.
+<strong>Infinito</strong>: non finito.</li>
+<li><span class="math inline">A</span>, <span
+class="math inline">B</span> <strong>equipotenti</strong> (<span
+class="math inline">|A| = |B|</span>): esiste una biiezione (e allora
+anche la sua inversa).</li>
+<li><span class="math inline">A</span> <strong>numerabile</strong>:
+<span class="math inline">|A| = |\mathbb{N}|</span>; la biiezione <span
+class="math inline">\varphi : \mathbb{N} \to A</span> mette gli elementi
+in successione <span class="math inline">a_0, a_1, a_2,
+\dots</span></li>
+</ul>
+<p><strong>Fatti nuovi</strong> (stessa idea di <span
+class="math inline">\mathbb{N} \times \mathbb{N}</span>):</p>
+<ul>
+<li>se <span class="math inline">X</span> e <span
+class="math inline">Y</span> sono numerabili, anche <span
+class="math inline">X \times Y</span> lo è;</li>
+<li><strong><span class="math inline">\mathbb{Q}</span> è
+numerabile.</strong> Si scrivono le frazioni in una tabella infinita
+(numeratore che cambia lungo una direzione, denominatore lungo l’altra)
+e la si percorre a zig-zag: <span class="math inline">0 \mapsto
+0</span>, <span class="math inline">1 \mapsto 1/1</span>, <span
+class="math inline">2 \mapsto 1/2</span>, <span class="math inline">3
+\mapsto 2/1</span>, <span class="math inline">4 \mapsto 3/1</span>, poi
+<span class="math inline">2/2</span> si <strong>salta</strong> (è già
+<span class="math inline">1</span>), <span class="math inline">5 \mapsto
+1/3</span>, … Si saltano tutte le frazioni non ridotte ai minimi
+termini. Ci sono infiniti altri percorsi possibili;</li>
+<li>l’unione di una famiglia (finita o numerabile) di insiemi numerabili
+è numerabile (esercizio).</li>
+</ul>
+<hr />
+<h2 id="non-è-numerabile">2. <span class="math inline">(0, 1)</span> non
+è numerabile</h2>
+<p><strong>L’idea.</strong> Viene il sospetto che ogni insieme infinito
+sia numerabile. Non è così: esistono cardinalità infinite
+<strong>diverse</strong>.</p>
+<p><strong>Lemma.</strong> Non esiste una biiezione <span
+class="math inline">\varphi : \mathbb{N} \to (0, 1)</span>.</p>
+<p><strong>Dimostrazione (per assurdo, argomento diagonale).</strong>
+Supponiamo che esista. Ogni numero di <span class="math inline">(0,
+1)</span> è una successione di cifre decimali, quindi l’elenco è:</p>
+<p><span class="math display">\begin{aligned} \varphi(0) &amp;=
+0{,}a_0^0\, a_1^0\, a_2^0 \dots \\ \varphi(1) &amp;= 0{,}a_0^1\, a_1^1\,
+a_2^1 \dots \\ &amp;\ \ \vdots \\ \varphi(n) &amp;= 0{,}a_0^n\, a_1^n
+\dots a_n^n \dots \end{aligned}</span></p>
+<p>(l’indice in alto dice di quale numero è la cifra, non è una
+potenza). Costruisco <span class="math inline">s = 0{,}b_0 b_1 b_2
+\dots</span> con</p>
+<p><span class="math display">b_n = \begin{cases} 7 &amp; \text{se }
+a_n^n \in \{0, 1, 2, 3, 4\} \\ 2 &amp; \text{se } a_n^n \in \{5, 6, 7,
+8, 9\} \end{cases}</span></p>
+<p>Così <span class="math inline">b_n \neq a_n^n</span> per ogni <span
+class="math inline">n</span>: <span class="math inline">s</span>
+differisce dal primo numero nella prima cifra, dal secondo nella
+seconda, … dall’<span class="math inline">n</span>-esimo nell’<span
+class="math inline">n</span>-esima. Quindi <span class="math inline">s
+\in (0, 1)</span> ma non è nell’elenco: <span
+class="math inline">\varphi</span> non è suriettiva. Una biiezione non
+suriettiva è una contraddizione. <span
+class="math inline">\square</span></p>
+<p><strong>Conseguenze.</strong></p>
+<ul>
+<li>Anche <span class="math inline">\mathbb{R}</span> non è numerabile
+(se lo fosse, lo sarebbe anche il suo sottoinsieme <span
+class="math inline">(0, 1)</span>).</li>
+<li><span class="math inline">|(0, 1)| = |\mathbb{R}|</span> (esercizio:
+costruire una biiezione).</li>
+<li><span class="math inline">\mathbb{C} = \mathbb{R} \times
+\mathbb{R}</span> ha la stessa cardinalità di <span
+class="math inline">\mathbb{R}</span>: non è “abbastanza grande”. Invece
+<span class="math inline">\mathcal{P}(\mathbb{R})</span> ha cardinalità
+più grande, e passando alle parti delle parti… si ottengono
+<strong>infinite cardinalità infinite</strong> (<span
+class="math inline">\aleph_0</span> per i numerabili, <span
+class="math inline">\aleph_1</span>, …). Teoria dovuta soprattutto a
+Georg Cantor; per questo corso bastano la cardinalità di <span
+class="math inline">\mathbb{N}</span> e quella di <span
+class="math inline">\mathbb{R}</span>.</li>
+</ul>
+<hr />
+<h2 id="contare-negli-insiemi-finiti">3. Contare negli insiemi
+finiti</h2>
+<p><strong>Osservazione.</strong> Se <span
+class="math inline">\Omega_1</span>, <span
+class="math inline">\Omega_2</span> sono finiti,</p>
+<p><span class="math display">|\Omega_1 \times \Omega_2| = |\Omega_1|
+\cdot |\Omega_2|</span></p>
+<p>Si “vede” disegnando gli elementi sui due assi: con 4 elementi da una
+parte e 3 dall’altra la griglia ha <span class="math inline">4 \cdot
+3</span> coppie. Allo stesso modo per più fattori, e in particolare</p>
+<p><span class="math display">|\Omega^k| = |\Omega|^k</span></p>
+<p>Gli elementi di <span class="math inline">\Omega^k</span> sono
+<strong>k-uple ordinate</strong> (coppie, terne, …) di elementi di <span
+class="math inline">\Omega</span>, anche ripetuti: in statistica si
+chiamano <strong>disposizioni con ripetizione</strong>.</p>
+<p><strong>Esempio.</strong> Lancio una moneta 7 volte. Un risultato è
+una settupla come (C, T, T, C, T, C, C): un elemento di <span
+class="math inline">\{T, C\}^7</span>. I risultati possibili sono <span
+class="math inline">2^7</span>. (Serve, per esempio, a calcolare
+probabilità.)</p>
+<hr />
+<h2 id="funzioni-iniettive-disposizioni-senza-ripetizione">4. Funzioni
+iniettive: disposizioni senza ripetizione</h2>
+<p><strong>Proposizione.</strong> Se <span class="math inline">|A| = k
+\le n = |B|</span>, le funzioni iniettive <span class="math inline">A
+\to B</span> sono</p>
+<p><span class="math display">D_{k,n} = \frac{n!}{(n - k)!} =
+n(n-1)\cdots(n-k+1)</span></p>
+<p><strong>Il ragionamento.</strong> Posso supporre <span
+class="math inline">A = \{1, \dots, k\}</span>.</p>
+<ul>
+<li><span class="math inline">f(1)</span> si sceglie in <span
+class="math inline">n</span> modi;</li>
+<li><span class="math inline">f(2) \neq f(1)</span> (iniettività): <span
+class="math inline">n - 1</span> modi;</li>
+<li><span class="math inline">f(3)</span>: <span class="math inline">n -
+2</span> modi; … <span class="math inline">f(k)</span>: <span
+class="math inline">n - k + 1</span> modi.</li>
+</ul>
+<p>Totale <span class="math inline">n(n-1)\cdots(n-k+1)</span>. Per
+vedere che è <span class="math inline">\frac{n!}{(n-k)!}</span>: <span
+class="math inline">n! = (n-k)! \cdot (n-k+1)\cdots n</span> e si
+semplifica.</p>
+<p>Una funzione iniettiva dispone <span class="math inline">k</span>
+elementi di <span class="math inline">B</span> in fila, <span
+class="math inline">f(1), \dots, f(k)</span>, <strong>senza
+ripetizioni</strong>: per questo si chiamano disposizioni senza
+ripetizione.</p>
+<p><strong>Esempio.</strong> Commissione di 10 membri: in quanti modi
+scelgo presidente e segretario (persone diverse)? Una scelta è una
+funzione iniettiva da <span class="math inline">\{P, S\}</span> ai
+membri, quindi</p>
+<p><span class="math display">\frac{10!}{8!} = 9 \cdot 10 =
+90</span></p>
+<p>Tradurre il problema in “funzioni” fa risparmiare l’elenco di tutti i
+casi.</p>
+<hr />
+<h2 id="funzioni-biiettive-permutazioni">5. Funzioni biiettive:
+permutazioni</h2>
+<p>Se <span class="math inline">k = n</span> le funzioni iniettive sono
+automaticamente biiettive (tra insiemi di cardinalità diversa invece non
+ci sono biiezioni). Il loro numero è</p>
+<p><span class="math display">\frac{n!}{0!} = n! \qquad (0! =
+1)</span></p>
+<p>Le biiezioni tra insiemi finiti si chiamano
+<strong>permutazioni</strong>: prendendo <span class="math inline">A = B
+= \{1, \dots, n\}</span>, una biiezione non fa che cambiare l’ordine
+degli elementi (ad esempio scambia 1 e 2 e lascia il resto).</p>
+<p><strong>Esempio.</strong> 5 persone in fila per una foto: <span
+class="math inline">5! = 120</span> ordini diversi.</p>
+<hr />
+<h2 id="sottoinsiemi-con-k-elementi-combinazioni">6. Sottoinsiemi con
+<span class="math inline">k</span> elementi: combinazioni</h2>
+<p><strong>Proposizione.</strong> Se <span class="math inline">|B| =
+n</span> e <span class="math inline">0 \le k \le n</span>, i
+sottoinsiemi di <span class="math inline">B</span> con <span
+class="math inline">k</span> elementi sono <span
+class="math inline">\binom{n}{k}</span>.</p>
+<p><strong>Il ragionamento.</strong> Scegliere <span
+class="math inline">k</span> elementi = una funzione iniettiva <span
+class="math inline">\{1, \dots, k\} \to B</span> (iniettiva, se no il
+sottoinsieme avrebbe meno elementi). Però <span class="math inline">1
+\mapsto a, 2 \mapsto b, 3 \mapsto c</span> e <span class="math inline">1
+\mapsto c, 2 \mapsto b, 3 \mapsto a</span> danno lo
+<strong>stesso</strong> sottoinsieme <span class="math inline">\{a, b,
+c\}</span>: differiscono per una permutazione. Quindi divido per le
+<span class="math inline">k!</span> permutazioni:</p>
+<p><span class="math display">\frac{n!}{(n-k)!} \cdot \frac{1}{k!} =
+\binom{n}{k}</span></p>
+<p>Si chiamano <strong>combinazioni senza ripetizione</strong>: l’ordine
+non conta. Attenzione al linguaggio comune: la “combinazione” di una
+cassaforte è in realtà una disposizione, perché l’ordine conta.</p>
+<p><strong>Tutti i sottoinsiemi.</strong> Sommo su <span
+class="math inline">k</span>: <span class="math inline">\binom n0 =
+1</span> (il vuoto), <span class="math inline">\binom n1 = n</span> (i
+singoletti), …, <span class="math inline">\binom nn = 1</span> (<span
+class="math inline">B</span> stesso). Per il binomio di Newton con <span
+class="math inline">a = b = 1</span>:</p>
+<p><span class="math display">|\mathcal{P}(B)| = \sum_{k=0}^{n}
+\binom{n}{k} = (1 + 1)^n = 2^{|B|}</span></p>
+<p>Per questo <span class="math inline">\mathcal{P}(B)</span> si chiama
+anche <strong>insieme potenza</strong>.</p>
+<p>Il prof dice che queste cose serviranno soprattutto in statistica e
+probabilità; per lui è un’esercitazione su funzioni iniettive e
+biiettive.</p>
+<hr />
+<h2 id="comincia-lanalisi">7. Comincia l’analisi</h2>
+<p><strong>L’idea.</strong> Finora aritmetica, algebra, calcolo
+combinatorio, nozioni generali sulle funzioni. L’analisi nasce dalla
+<strong>definizione di limite</strong>: continuità, derivate, integrali,
+serie sono tutti limiti; le equazioni differenziali (importanti in
+fisica) vengono dalle derivate. Per definire il limite serve prima la
+<strong>topologia della retta reale</strong>, cioè lo studio delle
+proprietà <strong>locali</strong> di <span
+class="math inline">\mathbb{R}</span>: cosa succede vicino a un punto
+<span class="math inline">x_0</span>. In Analisi 2 si estende a <span
+class="math inline">\mathbb{R}^n</span>.</p>
+<hr />
+<h2 id="varepsilon-intorni">8. <span
+class="math inline">\varepsilon</span>-intorni</h2>
+<p><strong>I simboli del prof.</strong> Dati <span
+class="math inline">x_0 \in \mathbb{R}</span> ed <span
+class="math inline">\varepsilon &gt; 0</span>, l’<strong><span
+class="math inline">\varepsilon</span>-intorno</strong> di <span
+class="math inline">x_0</span> è l’intervallo aperto</p>
+<p><span class="math display">(x_0 - \varepsilon,\ x_0 + \varepsilon) =
+\{x \in \mathbb{R} : x_0 - \varepsilon &lt; x &lt; x_0 +
+\varepsilon\}</span></p>
+<p><span class="math inline">x_0</span> è il <strong>centro</strong>,
+<span class="math inline">\varepsilon</span> la
+<strong>semiampiezza</strong> o <strong>raggio</strong>. Piccolo <span
+class="math inline">\varepsilon</span> = molto vicino a <span
+class="math inline">x_0</span>. Si chiama raggio perché in <span
+class="math inline">\mathbb{R}^2</span> gli intorni saranno cerchi, in
+<span class="math inline">\mathbb{R}^3</span> palle; anche in <span
+class="math inline">\mathbb{R}</span> si dice “palla di centro <span
+class="math inline">x_0</span> e raggio <span
+class="math inline">\varepsilon</span>”.</p>
+<hr />
+<h2 id="punti-interni-e-insiemi-aperti">9. Punti interni e insiemi
+aperti</h2>
+<p><strong>Definizione.</strong> Sia <span class="math inline">\emptyset
+\neq A \subseteq \mathbb{R}</span>. Un punto <span
+class="math inline">x_0 \in A</span> è <strong>interno</strong> ad <span
+class="math inline">A</span> se esiste <span
+class="math inline">\varepsilon &gt; 0</span> tale che <span
+class="math inline">(x_0 - \varepsilon, x_0 + \varepsilon) \subseteq
+A</span>.</p>
+<p><strong>Esempi con <span class="math inline">A = [a,
+b]</span>.</strong></p>
+<ul>
+<li>Un punto strettamente tra <span class="math inline">a</span> e <span
+class="math inline">b</span> è interno: con <span
+class="math inline">\varepsilon</span> piccolo l’intorno sta tutto
+dentro.</li>
+<li><span class="math inline">a</span> <strong>non</strong> è interno:
+ogni intorno <span class="math inline">(a - \varepsilon, a +
+\varepsilon)</span> contiene per esempio <span class="math inline">a -
+\varepsilon/2</span>, che non sta in <span class="math inline">A</span>.
+Lo stesso per <span class="math inline">b</span>.</li>
+</ul>
+<p><strong>Definizione.</strong> <span class="math inline">A</span> è
+<strong>aperto</strong> se è vuoto oppure se ogni suo punto è
+interno.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>insieme</th>
+<th>aperto?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="math inline">(a, b)</span></td>
+<td>sì: gli estremi non gli appartengono, tutti i punti sono
+interni</td>
+</tr>
+<tr>
+<td><span class="math inline">[a, b]</span></td>
+<td>no (<span class="math inline">a</span>, <span
+class="math inline">b</span> non interni)</td>
+</tr>
+<tr>
+<td><span class="math inline">(a, b]</span></td>
+<td>no (<span class="math inline">b</span> appartiene ma non è
+interno)</td>
+</tr>
+<tr>
+<td><span class="math inline">(0, 1) \cup (7, 13)</span></td>
+<td>sì, anche se <strong>non</strong> è un intervallo (non contiene
+tutti i numeri tra <span class="math inline">0</span> e <span
+class="math inline">13</span>)</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

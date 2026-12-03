@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17 LEZ UNIVERSITA&#x27; – Forma esponenziale e prodotto, formule di De Moivre, coniugato, radici n-esime complesse</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-forma-esponenziale-e-prodotto-formule-di-de-moivre-coniugato-radici-n-esime-complesse">17
+LEZ UNIVERSITA’ – Forma esponenziale e prodotto, formule di De Moivre,
+coniugato, radici n-esime complesse</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 21/10/2026, videolezioni ore
+8:31 (59 min) e ore 9:41 (40 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Ripasso: coordinate cartesiane e polari, notazione <span
+class="math inline">\rho e^{i\theta}</span></li>
+<li>Prodotto, potenza, quoziente e inverso in forma esponenziale</li>
+<li>Formule di De Moivre</li>
+<li>Proprietà del coniugato</li>
+<li>Coseno e seno scritti con <span
+class="math inline">e^{i\theta}</span></li>
+<li>Radice n-esima complessa: definizione come insieme di soluzioni</li>
+<li>Formula risolutiva di <span class="math inline">z^n = w</span> e
+significato geometrico (poligono regolare)</li>
+<li>Radici n-esime dell’unità; esempio: radici cubiche di <span
+class="math inline">1 + i\sqrt3</span></li>
+<li>Radici quadrate complesse di <span class="math inline">\Delta</span>
+ed equazioni di secondo grado in <span
+class="math inline">\mathbb{C}</span></li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (numeri
+complessi)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+21/10)</li>
+</ul>
+<hr />
+<h2 id="due-modi-di-scrivere-lo-stesso-punto">1. Due modi di scrivere lo
+stesso punto</h2>
+<p><strong>L’idea.</strong> Un numero complesso <span
+class="math inline">z</span> è un punto del piano. Lo posso individuare
+con le coordinate cartesiane <span class="math inline">(x, y)</span>
+oppure con quelle polari: la distanza dall’origine <span
+class="math inline">\rho</span> e l’angolo <span
+class="math inline">\theta</span> con il semiasse positivo delle <span
+class="math inline">x</span>.</p>
+<p><strong>I simboli del prof.</strong></p>
+<p><span class="math display">z = x + iy = \rho e^{i\theta}, \qquad
+e^{i\theta} := \cos\theta + i\sin\theta, \qquad x = \rho\cos\theta,\ \ y
+= \rho\sin\theta</span></p>
+<ul>
+<li>La forma algebrica <span class="math inline">x + iy</span> serve a
+ricordare il prodotto in coordinate cartesiane.</li>
+<li>La notazione esponenziale serve a ricordare il prodotto in
+coordinate polari.</li>
+</ul>
+<hr />
+<h2 id="il-prodotto-in-forma-esponenziale">2. Il prodotto in forma
+esponenziale</h2>
+<p><strong>Con i numeri.</strong> Se <span class="math inline">z_1 =
+\rho_1 e^{i\theta_1}</span> e <span class="math inline">z_2 = \rho_2
+e^{i\theta_2}</span>, “procedendo formalmente”:</p>
+<p><span class="math display">z_1 z_2 = \rho_1\rho_2\, e^{i\theta_1}
+e^{i\theta_2} = \rho_1\rho_2\, e^{i(\theta_1 + \theta_2)}</span></p>
+<p><strong>I moduli si moltiplicano, gli angoli si sommano.</strong></p>
+<p><strong>Il punto delicato.</strong> <span
+class="math inline">e^{i\theta}</span> <em>non</em> è un esponenziale: è
+solo un nome per <span class="math inline">\cos\theta +
+i\sin\theta</span>. Però gode delle stesse proprietà:</p>
+<p><span class="math display">e^{i\alpha} e^{i\beta} = e^{i(\alpha +
+\beta)}, \qquad \left(e^{i\beta}\right)^n = e^{in\beta}</span></p>
+<p>Ed è proprio per questo che lo si scrive così. La verifica: si
+sostituisce la definizione, si fa il prodotto e si usano le formule di
+addizione di seno e coseno.</p>
+<p><strong>A cosa serve.</strong> Calcolare <span
+class="math inline">z^n</span> in coordinate cartesiane richiederebbe il
+binomio di Newton su <span class="math inline">(x + iy)^n</span>. In
+polari è immediato:</p>
+<p><span class="math display">z^n = \rho^n e^{in\theta}, \qquad
+\frac{z_1}{z_2} = \frac{\rho_1}{\rho_2}\, e^{i(\theta_1 - \theta_2)},
+\qquad \frac1z = \frac1\rho\, e^{-i\theta}</span></p>
+<p>L’inverso ha modulo <span class="math inline">1/\rho</span> e angolo
+opposto. Il coniugato <span class="math inline">\bar z = \rho
+e^{-i\theta}</span> “assomiglia” all’inverso: stesso angolo cambiato di
+segno, ma modulo <span class="math inline">\rho</span>.</p>
+<hr />
+<h2 id="formule-di-de-moivre">3. Formule di De Moivre</h2>
+<p>Con <span class="math inline">\rho = 1</span>:</p>
+<p><span class="math display">(\cos\theta + i\sin\theta)^n =
+\left(e^{i\theta}\right)^n = e^{in\theta} = \cos(n\theta) +
+i\sin(n\theta)</span></p>
+<p>Si ottengono in una riga dalla definizione di <span
+class="math inline">e^{i\theta}</span>.</p>
+<hr />
+<h2 id="proprietà-del-coniugato">4. Proprietà del coniugato</h2>
+<p>Per <span class="math inline">z_1, z_2, z \in \mathbb{C}</span>,
+<span class="math inline">a \in \mathbb{R}</span>, <span
+class="math inline">n \in \mathbb{N}</span>:</p>
+<ol type="1">
+<li><span class="math inline">\overline{z_1 + z_2} = \bar z_1 + \bar
+z_2</span> e <span class="math inline">\overline{z_1 z_2} = \bar z_1\,
+\bar z_2</span></li>
+<li><span class="math inline">\overline{a z} = a\, \bar z</span></li>
+<li><span class="math inline">\overline{z^n} = \bar z^{\,n}</span></li>
+</ol>
+<ul>
+<li><strong>Somma:</strong> comoda in forma algebrica: <span
+class="math inline">\overline{(x_1 + x_2) + i(y_1 + y_2)} = (x_1 - iy_1)
++ (x_2 - iy_2)</span>.</li>
+<li><strong>Prodotto:</strong> più comoda in polari: il coniugato cambia
+solo il segno dell’angolo, <span
+class="math inline">\overline{\rho_1\rho_2 e^{i(\theta_1 + \theta_2)}} =
+\rho_1 e^{-i\theta_1} \cdot \rho_2 e^{-i\theta_2}</span>.</li>
+<li><strong>Reale per complesso:</strong> se <span
+class="math inline">a</span> è reale, <span class="math inline">a = a +
+i0</span> e quindi <span class="math inline">\bar a = a</span>; basta
+poi la proprietà del prodotto.</li>
+<li><strong>Potenza:</strong> per induzione dalla 1, oppure direttamente
+in polari.</li>
+</ul>
+<p>Il prof dice che queste proprietà serviranno a breve.</p>
+<hr />
+<h2 id="coseno-e-seno-con-eitheta">5. Coseno e seno con <span
+class="math inline">e^{i\theta}</span></h2>
+<p><span class="math display">\cos\theta = \frac{e^{i\theta} +
+e^{-i\theta}}{2}, \qquad \sin\theta = \frac{e^{i\theta} -
+e^{-i\theta}}{2i}</span></p>
+<p><strong>Verifica della prima.</strong> <span
+class="math inline">e^{-i\theta} = \cos(-\theta) + i\sin(-\theta) =
+\cos\theta - i\sin\theta</span> (coseno pari, seno dispari). Sommando a
+<span class="math inline">e^{i\theta}</span> le parti con il seno si
+cancellano e resta <span class="math inline">2\cos\theta</span>. La
+seconda si verifica allo stesso modo.</p>
+<hr />
+<h2 id="la-radice-n-esima-in-campo-complesso">6. La radice n-esima in
+campo complesso</h2>
+<p><strong>L’idea.</strong> In <span
+class="math inline">\mathbb{R}</span> la radice è una
+<strong>funzione</strong> (un solo valore, quello aritmetico). In <span
+class="math inline">\mathbb{C}</span> ha un senso
+<strong>algebrico</strong>: è l’<strong>insieme delle soluzioni</strong>
+di un’equazione.</p>
+<p><strong>I simboli del prof.</strong></p>
+<p><span class="math display">\sqrt{-1} := \{z \in \mathbb{C} : z^2 =
+-1\}, \qquad \sqrt[n]{w} := \{z \in \mathbb{C} : z^n = w\}</span></p>
+<p>Lo stesso simbolo si usa in <span
+class="math inline">\mathbb{R}</span> e in <span
+class="math inline">\mathbb{C}</span>: va capito dal contesto (un reale
+è anche un complesso con parte immaginaria nulla, quindi l’ambiguità non
+si scioglie da sola).</p>
+<hr />
+<h2 id="formula-risolutiva-di-zn-w">7. Formula risolutiva di <span
+class="math inline">z^n = w</span></h2>
+<p><strong>Il ragionamento.</strong> In cartesiane servirebbe di nuovo
+il binomio di Newton; si usano le polari. Scrivo <span
+class="math inline">z = \rho e^{i\theta}</span> e <span
+class="math inline">w = \mu e^{i\sigma}</span> (<span
+class="math inline">w</span> è dato, quindi <span
+class="math inline">\mu</span> e <span class="math inline">\sigma</span>
+sono noti):</p>
+<p><span class="math display">\rho^n e^{in\theta} = \mu
+e^{i\sigma}</span></p>
+<p>Due complessi sono uguali quando hanno lo stesso modulo e angoli che
+differiscono per un multiplo di <span class="math inline">2\pi</span>
+(girando di <span class="math inline">2\pi</span>, in un verso o
+nell’altro, torno nello stesso punto). Quindi:</p>
+<ul>
+<li><span class="math inline">\rho^n = \mu</span>: sono reali <span
+class="math inline">\ge 0</span>, quindi <span class="math inline">\rho
+= \sqrt[n]{\mu}</span> (radice aritmetica, una sola);</li>
+<li><span class="math inline">n\theta = \sigma + 2k\pi</span> con <span
+class="math inline">k \in \mathbb{Z}</span>, cioè <span
+class="math inline">\theta = \dfrac{\sigma}{n} +
+\dfrac{2k\pi}{n}</span>.</li>
+</ul>
+<p><strong>Quante sono?</strong> Ogni volta che <span
+class="math inline">k</span> aumenta di 1 ruoto di <span
+class="math inline">2\pi/n</span>. Per <span class="math inline">k =
+n</span> ottengo l’angolo <span class="math inline">\sigma/n +
+2\pi</span>: lo stesso punto di <span class="math inline">k = 0</span>.
+Da lì in poi i numeri si ripetono. Quindi bastano <span
+class="math inline">k = 0, 1, \dots, n-1</span>:</p>
+<p><span class="math display">\sqrt[n]{w} = \left\{ \sqrt[n]{|w|}\;
+e^{i\theta_k} : \ \theta_k = \frac{\arg w + 2k\pi}{n},\ k = 0, 1, \dots,
+n-1 \right\}</span></p>
+<p><strong>Geometria.</strong> Se <span class="math inline">w \neq
+0</span> le radici n-esime sono esattamente <span
+class="math inline">n</span>, tutte sulla circonferenza di raggio <span
+class="math inline">\sqrt[n]{|w|}</span>, ai <strong>vertici di un
+n-agono regolare</strong> inscritto; il primo vertice <span
+class="math inline">z_0</span> ha angolo <span class="math inline">\arg
+w / n</span>. Con <span class="math inline">n = 4</span> un quadrato,
+con <span class="math inline">n = 5</span> un pentagono. Se <span
+class="math inline">w = 0</span> c’è solo <span class="math inline">z =
+0</span>.</p>
+<p>Come per l’equazione di secondo grado in <span
+class="math inline">\mathbb{R}</span>, non si rifanno i conti ogni
+volta: si applica la formula (è sui formulari).</p>
+<hr />
+<h2 id="esempi">8. Esempi</h2>
+<p><strong>Radici n-esime dell’unità.</strong> <span
+class="math inline">w = 1</span> ha modulo 1 e angolo 0, quindi</p>
+<p><span class="math display">\sqrt[n]{1} = \left\{ e^{i\,2k\pi/n} : k =
+0, \dots, n-1 \right\}</span></p>
+<p>Stanno sulla circonferenza unitaria e una di loro è <span
+class="math inline">1</span> stesso. Due radici quadrate (<span
+class="math inline">\pm 1</span>), tre ai vertici di un triangolo
+equilatero, quattro di un quadrato, otto di un ottagono (esercizio delle
+radici ottave: fatto disegnandole).</p>
+<p><strong>Radici cubiche di <span class="math inline">w = 1 +
+i\sqrt3</span>.</strong></p>
+<ul>
+<li>Modulo: <span class="math inline">|w| = \sqrt{1 + 3} =
+2</span>.</li>
+<li>Angolo: dalle relazioni <span class="math inline">x =
+\rho\cos\theta</span>, <span class="math inline">y =
+\rho\sin\theta</span> si può usare l’arcoseno, l’arcocoseno (<span
+class="math inline">\cos\theta = 1/2</span>) oppure, dividendo, <span
+class="math inline">\tan\theta = y/x</span>, che non richiede il modulo:
+<span class="math inline">\theta = \arctan\sqrt3 = \pi/3</span>.</li>
+<li>Formula: <span class="math inline">\sqrt[3]{w} = \left\{
+\sqrt[3]{2}\, e^{i\theta_k} : \theta_k = \frac{\pi}{9} +
+\frac{2k\pi}{3},\ k = 0, 1, 2 \right\}</span>.</li>
+</ul>
+<p><strong>Consiglio del prof.</strong> Per trovare l’angolo basta
+ricordare <span class="math inline">x = \rho\cos\theta</span>, <span
+class="math inline">y = \rho\sin\theta</span>: lì dentro ci sono tutti i
+teoremi sui triangoli rettangoli. Lui stesso le tabelle dei valori
+notevoli non le ricorda a memoria.</p>
+<hr />
+<h2
+id="radici-quadrate-complesse-di-delta-ed-equazione-di-secondo-grado">9.
+Radici quadrate complesse di <span class="math inline">\Delta</span> ed
+equazione di secondo grado</h2>
+<p><strong>Caso generale</strong> (<span class="math inline">n =
+2</span>, quindi <span class="math inline">k = 0, 1</span> e l’angolo
+aumenta di <span class="math inline">\pi</span>):</p>
+<p><span class="math display">\sqrt{\Delta} = \left\{ \sqrt{|\Delta|}\,
+e^{i\frac{\arg\Delta}{2}},\ \ \sqrt{|\Delta|}\,
+e^{i\left(\frac{\arg\Delta}{2} + \pi\right)} \right\}</span></p>
+<p>Due punti simmetrici rispetto all’origine.</p>
+<p><strong>Caso <span class="math inline">\Delta</span> reale.</strong>
+L’angolo è <span class="math inline">0</span> se <span
+class="math inline">\Delta &gt; 0</span> e <span
+class="math inline">\pi</span> se <span class="math inline">\Delta &lt;
+0</span>. Usando <span class="math inline">e^{i\pi} = -1</span>
+(identità di Eulero) e <span class="math inline">e^{i\pi/2} =
+i</span>:</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th><span class="math inline">\Delta</span></th>
+<th>radici quadrate complesse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="math inline">\Delta &gt; 0</span></td>
+<td><span class="math inline">\pm\sqrt{\lvert\Delta\rvert}</span></td>
+</tr>
+<tr>
+<td><span class="math inline">\Delta = 0</span></td>
+<td>solo <span class="math inline">0</span></td>
+</tr>
+<tr>
+<td><span class="math inline">\Delta &lt; 0</span></td>
+<td><span class="math inline">\pm i\sqrt{\lvert\Delta\rvert}</span>
+(numeri immaginari puri)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Equazione di secondo grado in <span
+class="math inline">\mathbb{C}</span>.</strong> Con <span
+class="math inline">a, b, c</span> complessi e incognita <span
+class="math inline">z</span>, rifacendo gli stessi passaggi del caso
+reale si ottiene</p>
+<p><span class="math display">z = \frac{-b + \sqrt{\Delta}}{2a}, \qquad
+\Delta = b^2 - 4ac</span></p>
+<p>dove <span class="math inline">\sqrt{\Delta}</span> è la radice
+complessa, cioè un insieme di due valori: il “<span
+class="math inline">\pm</span>” della formula reale è già dentro. Se
+<span class="math inline">\Delta &gt; 0</span> ritrovo la formula nota;
+se <span class="math inline">\Delta &lt; 0</span>, invece di dire
+“nessuna soluzione”, basta mettere una <span
+class="math inline">i</span> davanti a <span
+class="math inline">\sqrt{|\Delta|}</span>.</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

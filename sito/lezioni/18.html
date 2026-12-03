@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>18 LEZ UNIVERSITA&#x27; – Teorema fondamentale dell&#x27;algebra, molteplicità, polinomi a coefficienti reali, equazioni in campo complesso</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-teorema-fondamentale-dellalgebra-molteplicità-polinomi-a-coefficienti-reali-equazioni-in-campo-complesso">18
+LEZ UNIVERSITA’ – Teorema fondamentale dell’algebra, molteplicità,
+polinomi a coefficienti reali, equazioni in campo complesso</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 22/10/2026, videolezione ore
+13:31 (44 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Ripasso: equazione di secondo grado in <span
+class="math inline">\mathbb{C}</span></li>
+<li>Polinomi di grado <span class="math inline">n</span> a coefficienti
+complessi</li>
+<li>Teorema fondamentale dell’algebra: fattorizzazione in fattori di
+grado 1</li>
+<li>Confronto con <span class="math inline">\mathbb{R}</span>: <span
+class="math inline">ax^2 + bx + c = a(x - x_1)(x - x_2)</span> solo se
+<span class="math inline">\Delta \ge 0</span></li>
+<li>Molteplicità delle soluzioni</li>
+<li>Coefficienti reali: se <span class="math inline">z</span> è
+soluzione lo è anche <span class="math inline">\bar z</span> (con
+dimostrazione)</li>
+<li>Esercizi: <span class="math inline">z^6 - z^3 + 1 = 0</span>,
+coniugato di un quoziente, equazioni con modulo e parte reale</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (numeri
+complessi)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+22/10)</li>
+</ul>
+<hr />
+<h2 id="ripasso-il-secondo-grado-in-mathbbc">1. Ripasso: il secondo
+grado in <span class="math inline">\mathbb{C}</span></h2>
+<p>Un’equazione si dice <strong>algebrica</strong> quando è “polinomio
+<span class="math inline">= 0</span>”. Per <span
+class="math inline">az^2 + bz + c = 0</span> con <span
+class="math inline">a, b, c \in \mathbb{C}</span> anche <span
+class="math inline">\Delta = b^2 - 4ac</span> è complesso, e vale la
+formula <span class="math inline">z = \frac{-b +
+\sqrt{\Delta}}{2a}</span> con la radice quadrata complessa (due valori).
+Se <span class="math inline">\Delta</span> è reale negativo: <span
+class="math inline">z = \frac{-b \pm i\sqrt{|\Delta|}}{2a}</span>.</p>
+<hr />
+<h2 id="teorema-fondamentale-dellalgebra">2. Teorema fondamentale
+dell’algebra</h2>
+<p><strong>I simboli del prof.</strong> Un polinomio di grado <span
+class="math inline">n</span> nella variabile complessa <span
+class="math inline">z</span>:</p>
+<p><span class="math display">P_n(z) = a_n z^n + a_{n-1} z^{n-1} + \dots
++ a_1 z + a_0, \qquad a_0, \dots, a_n \in \mathbb{C},\ a_n \neq
+0</span></p>
+<p><strong>Teorema.</strong> Esistono <span class="math inline">n</span>
+numeri complessi <span class="math inline">z_1, \dots, z_n</span> tali
+che</p>
+<p><span class="math display">P_n(z) = a_n (z - z_1)(z - z_2)\cdots(z -
+z_n)</span></p>
+<p>Cioè ogni polinomio complesso si scrive come prodotto di fattori di
+grado 1. Non si dimostra in questo corso, ma verrà usato.</p>
+<p><strong>L’idea.</strong> Scrivere il polinomio così vuol dire dire
+chi sono le soluzioni: se metto <span class="math inline">z = z_j</span>
+un fattore si annulla e quindi <span class="math inline">P_n(z_j) =
+0</span>.</p>
+<hr />
+<h2 id="in-mathbbr-non-sempre-si-può">3. In <span
+class="math inline">\mathbb{R}</span> non sempre si può</h2>
+<p><strong>Con i numeri.</strong> Se <span class="math inline">ax^2 + bx
++ c = 0</span> (tutto reale) ha due soluzioni <span
+class="math inline">x_1, x_2</span> (cioè <span
+class="math inline">\Delta \ge 0</span>), allora</p>
+<p><span class="math display">ax^2 + bx + c = a(x - x_1)(x -
+x_2)</span></p>
+<p>Si verifica sostituendo <span class="math inline">x_{1,2} = \frac{-b
+\mp \sqrt\Delta}{2a}</span> e svolgendo i prodotti.</p>
+<p><strong>Controesempio.</strong> <span class="math inline">x^2 +
+1</span> ha <span class="math inline">\Delta = -4 &lt; 0</span>: non ci
+sono soluzioni reali, quindi non si può scrivere come <span
+class="math inline">(x - x_1)(x - x_2)</span> con <span
+class="math inline">x_1, x_2</span> reali (sarebbero soluzioni). Si dice
+<strong>irriducibile</strong> in <span
+class="math inline">\mathbb{R}</span>.</p>
+<p><strong>La differenza.</strong> In <span
+class="math inline">\mathbb{C}</span> la fattorizzazione esiste
+<strong>sempre</strong>: questa è l’importanza del teorema. Per <span
+class="math inline">n = 2</span> gli <span class="math inline">z_1,
+z_2</span> sono proprio le due soluzioni date dalla formula.</p>
+<hr />
+<h2 id="molteplicità">4. Molteplicità</h2>
+<p>Gli <span class="math inline">z_1, \dots, z_n</span> non devono
+essere distinti.</p>
+<ul>
+<li><span class="math inline">(z - i)^{13}</span>: polinomio di grado 13
+con <span class="math inline">z_1 = z_2 = \dots = z_{13} =
+i</span>.</li>
+<li><span class="math inline">(z - 3)^2 (z + 2) (z + 1)^3</span>: grado
+<span class="math inline">2 + 1 + 3 = 6</span>. Soluzioni: <span
+class="math inline">3</span> con <strong>molteplicità</strong> 2, <span
+class="math inline">-2</span> con molteplicità 1, <span
+class="math inline">-1</span> con molteplicità 3.</li>
+</ul>
+<p>La molteplicità è il numero di volte in cui una soluzione compare
+nella fattorizzazione.</p>
+<p><strong>Riassunto.</strong> In <span
+class="math inline">\mathbb{C}</span> ogni equazione algebrica di grado
+<span class="math inline">n</span> ha esattamente <span
+class="math inline">n</span> soluzioni, <strong>contate con la loro
+molteplicità</strong> (quindi almeno una e al massimo <span
+class="math inline">n</span> distinte).</p>
+<hr />
+<h2 id="polinomi-a-coefficienti-reali-soluzioni-coniugate">5. Polinomi a
+coefficienti reali: soluzioni coniugate</h2>
+<p><strong>Proposizione.</strong> Se <span class="math inline">a_0,
+\dots, a_n \in \mathbb{R}</span> e <span class="math inline">P(z) =
+0</span>, allora anche <span class="math inline">P(\bar z) =
+0</span>.</p>
+<p><strong>L’idea.</strong> Nel secondo grado si vedeva già: con <span
+class="math inline">\Delta &lt; 0</span> le due soluzioni <span
+class="math inline">\frac{-b \pm i\sqrt{|\Delta|}}{2a}</span> sono una
+la coniugata dell’altra. La proposizione dice che succede per ogni
+grado.</p>
+<p><strong>Dimostrazione</strong> (con le proprietà del coniugio della
+lezione 17). Ipotesi: <span class="math inline">P(z) = 0</span>. Tesi:
+<span class="math inline">P(\bar z) = 0</span>.</p>
+<p><span class="math display">P(\bar z) = \sum_{k=0}^{n} a_k \bar
+z^{\,k} \overset{(3)}{=} \sum_{k=0}^{n} a_k \overline{z^k}
+\overset{(2)}{=} \sum_{k=0}^{n} \overline{a_k z^k} \overset{(1)}{=}
+\overline{\sum_{k=0}^{n} a_k z^k} = \overline{P(z)} = \bar 0 =
+0</span></p>
+<ul>
+<li>(3): <span class="math inline">\bar z^{\,k} =
+\overline{z^k}</span>;</li>
+<li>(2): <span class="math inline">a_k</span> è <strong>reale</strong>,
+quindi <span class="math inline">a_k \overline{w} = \overline{a_k
+w}</span> (qui serve l’ipotesi sui coefficienti);</li>
+<li>(1): somma dei coniugati = coniugato della somma.</li>
+</ul>
+<p>Il prof la chiama “un giochetto di logica”: la dimostrazione è una
+riga.</p>
+<hr />
+<h2 id="esercizi-visti-in-aula-con-le-idee-del-prof">6. Esercizi visti
+in aula (con le idee del prof)</h2>
+<p><strong><span class="math inline">z^6 - z^3 + 1 = 0</span>.</strong>
+Ci aspettiamo 6 soluzioni contate con molteplicità. Non c’è una formula
+per il grado 6, e non è un problema di radici n-esime (lo sarebbe <span
+class="math inline">z^6 + 1 = 0</span>, cioè le radici seste complesse
+di <span class="math inline">-1</span>). <strong>Idea:</strong> porre
+<span class="math inline">w = z^3</span>:</p>
+<p><span class="math display">w^2 - w + 1 = 0, \qquad z^3 = w</span></p>
+<p>Si risolve prima l’equazione di secondo grado in <span
+class="math inline">w</span>, poi si prendono le radici cubiche di
+ciascuna soluzione. Alla fine si può verificare sostituendo.</p>
+<p><strong>Coniugato di <span class="math inline">z = \dfrac{2 - 3i}{1 -
+i}</span>.</strong> Non è scritto in forma algebrica, quindi non si può
+“cambiare segno” a caso al numeratore e al denominatore. Prima si scrive
+<span class="math inline">z = x + iy</span>, poi <span
+class="math inline">\bar z = x - iy</span>.</p>
+<p><strong>Un’equazione con il modulo</strong> (testo sulle slide,
+trascrizione incerta). Non è un polinomio, perché contiene <span
+class="math inline">|z|</span>. Si può usare la forma algebrica (<span
+class="math inline">|z|^2 = x^2 + y^2</span>, poi parti reali e
+immaginarie uguali) oppure le coordinate polari.</p>
+<p><strong><span class="math inline">\operatorname{Re}\!\left(z^5 \bar z
+- z^4\right) = 0</span>.</strong> Anche questa non è un polinomio. Il
+prof imposta così:</p>
+<ul>
+<li>raccolgo <span class="math inline">z^4</span>: <span
+class="math inline">\operatorname{Re}\!\big(z^4 (z\bar z - 1)\big) =
+0</span>;</li>
+<li><span class="math inline">z\bar z = |z|^2</span> è
+<strong>reale</strong>, quindi <span class="math inline">|z|^2 -
+1</span> esce dalla parte reale: <span class="math inline">(|z|^2 -
+1)\operatorname{Re}(z^4) = 0</span>;</li>
+<li>prodotto nullo: <span class="math inline">|z| = 1</span> (tutta la
+circonferenza unitaria è soluzione) <strong>oppure</strong> <span
+class="math inline">\operatorname{Re}(z^4) = 0</span>.</li>
+</ul>
+<p><strong>Un esercizio con <span class="math inline">z^n</span>
+generico</strong> (testo sulle slide): il suggerimento è usare le
+coordinate polari.</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

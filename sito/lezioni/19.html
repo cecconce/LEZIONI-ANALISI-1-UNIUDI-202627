@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>19 LEZ UNIVERSITA&#x27; – Disuguaglianze, problema isoperimetrico per i rettangoli, medie, cardinalità e insiemi numerabili</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-disuguaglianze-problema-isoperimetrico-per-i-rettangoli-medie-cardinalità-e-insiemi-numerabili">19
+LEZ UNIVERSITA’ – Disuguaglianze, problema isoperimetrico per i
+rettangoli, medie, cardinalità e insiemi numerabili</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 23/10/2026, videolezioni ore
+8:33 (54 min) e ore 9:38 (40 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Uguaglianza/equazione, disuguaglianza/disequazione</li>
+<li><span class="math inline">(a - b)^2 \ge 0</span> e <span
+class="math inline">2ab \le a^2 + b^2</span>, con il caso di
+uguaglianza</li>
+<li>Tra i rettangoli di perimetro fissato, quello di area massima (e il
+problema duale)</li>
+<li>Media aritmetica, geometrica, armonica: da dove vengono i nomi</li>
+<li>La media armonica e le note musicali</li>
+<li>Disuguaglianze tra le medie e come dimostrarle</li>
+<li>Cardinalità: insiemi finiti, equipotenza</li>
+<li>Insiemi numerabili: <span class="math inline">\mathbb{N}</span>, i
+numeri pari, <span class="math inline">\mathbb{N} \times
+\mathbb{N}</span>; successioni</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (disuguaglianze,
+cardinalità)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+23/10)</li>
+</ul>
+<hr />
+<h2 id="disuguaglianza-non-è-disequazione">1. Disuguaglianza non è
+disequazione</h2>
+<ul>
+<li>Un’<strong>uguaglianza</strong> (o <strong>disuguaglianza</strong>)
+è una <strong>proposizione</strong>: è vera o falsa.</li>
+<li>Un’<strong>equazione</strong> (o <strong>disequazione</strong>) è un
+<strong>problema</strong>: ci sono <span class="math inline">x</span>
+per cui è vera e <span class="math inline">x</span> per cui è falsa, e
+bisogna trovare i primi.</li>
+</ul>
+<p>Oggi si parla di disuguaglianze.</p>
+<hr />
+<h2 id="una-disuguaglianza-semplice-e-utile">2. Una disuguaglianza
+semplice e utile</h2>
+<p><span class="math display">(a - b)^2 \ge 0 \quad \forall a, b \in
+\mathbb{R}, \qquad \text{con uguaglianza} \iff a = b</span></p>
+<ul>
+<li>Se <span class="math inline">a = b</span> viene <span
+class="math inline">0 \ge 0</span>: vale l’uguaglianza.</li>
+<li>Se vale l’uguaglianza, il prodotto <span class="math inline">(a -
+b)(a - b)</span> è nullo, quindi <span class="math inline">a - b =
+0</span>.</li>
+</ul>
+<p>Sviluppando il quadrato si ottiene la forma equivalente</p>
+<p><span class="math display">2ab \le a^2 + b^2 \quad \forall a, b \in
+\mathbb{R}, \qquad \text{uguaglianza} \iff a = b</span></p>
+<hr />
+<h2 id="il-rettangolo-di-area-massima">3. Il rettangolo di area
+massima</h2>
+<p><strong>Il problema.</strong> Fissato il perimetro <span
+class="math inline">P</span> (uno spago di lunghezza data), con
+rettangoli diversi si racchiudono aree diverse. Quale ha l’area massima?
+Con lati <span class="math inline">a, b &gt; 0</span>: <span
+class="math inline">P = 2(a + b)</span>, area <span
+class="math inline">A = ab</span>.</p>
+<p><strong>Un po’ di storia.</strong> Il prof racconta il problema di
+Didone (dall’<em>Eneide</em>): con una pelle di bue tagliata a strisce
+sottilissime recintare la terra più grande possibile, con uno sbocco sul
+mare. Senza il vincolo del rettangolo la soluzione è un semicerchio (un
+cerchio intero se non c’è il mare), ma è molto più difficile da
+dimostrare.</p>
+<p><strong>L’idea.</strong> Perimetro e area non compaiono nella stessa
+formula; ma nel <strong>quadrato del perimetro</strong> compare
+l’area.</p>
+<p><strong>Con i numeri.</strong></p>
+<p><span class="math display">P^2 = 4(a + b)^2 = 4(a^2 + b^2) + 8ab \
+\ge\ 4 \cdot 2ab + 8ab = 16A</span></p>
+<p>L’unico passaggio con “<span class="math inline">\ge</span>” usa
+<span class="math inline">a^2 + b^2 \ge 2ab</span>, che è un’uguaglianza
+solo se <span class="math inline">a = b</span>. Quindi</p>
+<p><span class="math display">A \le \frac{P^2}{16}, \qquad A =
+\frac{P^2}{16} \iff a = b</span></p>
+<p>Ogni rettangolo di perimetro <span class="math inline">P</span> ha
+area al massimo <span class="math inline">P^2/16</span>, e la raggiunge
+solo il <strong>quadrato</strong>.</p>
+<p><strong>Problema duale.</strong> Fissata l’area, quale rettangolo ha
+perimetro minimo? La stessa disuguaglianza <span class="math inline">P^2
+\ge 16A</span> dice che il perimetro è minimo (uguale a <span
+class="math inline">4\sqrt A</span>) solo per il quadrato.</p>
+<hr />
+<h2 id="tre-medie-e-i-loro-nomi">4. Tre medie e i loro nomi</h2>
+<p>Per <span class="math inline">a, b &gt; 0</span>:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>media</th>
+<th>formula</th>
+<th>problema che risolve</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>aritmetica</td>
+<td><span class="math inline">\dfrac{a + b}{2}</span></td>
+<td>trovare il punto <span class="math inline">x</span> della retta
+equidistante da <span class="math inline">a</span> e <span
+class="math inline">b</span>: <span class="math inline">x - a = b -
+x</span></td>
+</tr>
+<tr>
+<td>geometrica</td>
+<td><span class="math inline">\sqrt{ab}</span></td>
+<td>trovare il lato <span class="math inline">x &gt; 0</span> del
+quadrato con la stessa area del rettangolo di lati <span
+class="math inline">a, b</span>: <span class="math inline">x^2 =
+ab</span></td>
+</tr>
+<tr>
+<td>armonica</td>
+<td><span class="math inline">\left(\dfrac{a^{-1} +
+b^{-1}}{2}\right)^{-1} = \dfrac{2ab}{a + b}</span></td>
+<td>“media tra le note” (sotto)</td>
+</tr>
+</tbody>
+</table>
+<p>L’aritmetica si chiama così perché il problema è tutto sulla retta,
+tra numeri; la geometrica perché viene da un problema di aree.</p>
+<hr />
+<h2 id="la-media-armonica-e-la-musica">5. La media armonica e la
+musica</h2>
+<p><strong>L’idea.</strong> La frequenza di una corda vibrante è
+inversamente proporzionale alla sua lunghezza: <span
+class="math inline">\nu = \alpha / L</span>. Dimezzando la corda la
+frequenza raddoppia: da un Do si ottiene il Do dell’ottava sopra.</p>
+<p><strong>Con i numeri.</strong></p>
+<ul>
+<li>Media armonica tra <span class="math inline">L</span> e <span
+class="math inline">L/2</span>: <span class="math inline">\dfrac{2 \cdot
+L \cdot L/2}{L + L/2} = \dfrac{2}{3}L</span>. La corda lunga <span
+class="math inline">\frac23 L</span> ha frequenza <span
+class="math inline">\frac32</span> di quella del Do: è il
+<strong>Sol</strong>, a metà tra i due Do.</li>
+<li>Media armonica tra <span class="math inline">L</span> e <span
+class="math inline">\frac23 L</span>: <span class="math inline">\dfrac45
+L</span>, che dà il <strong>Mi</strong>, a metà tra Do e Sol.</li>
+</ul>
+<p>La media armonica delle lunghezze è una media tra le note.</p>
+<hr />
+<h2 id="disuguaglianze-tra-le-medie">6. Disuguaglianze tra le medie</h2>
+<p>Per <span class="math inline">a, b &gt; 0</span>, con <span
+class="math inline">a \le b</span>:</p>
+<p><span class="math display">a \ \le\ \frac{2ab}{a + b} \ \le\
+\sqrt{ab} \ \le\ \frac{a + b}{2} \ \le\ b</span></p>
+<p>e le disuguaglianze diventano uguaglianze se e solo se <span
+class="math inline">a = b</span>. Tutte le medie stanno tra il minimo e
+il massimo (per questo si chiamano medie); l’aritmetica è la più grande.
+Quindi la media aritmetica dei voti conviene allo studente.</p>
+<p><strong>Come si dimostra <span class="math inline">\sqrt{ab} \le
+\frac{a + b}{2}</span>.</strong> Si scrivono disuguaglianze equivalenti
+(elevare al quadrato va bene perché i due membri sono positivi):</p>
+<p><span class="math display">ab \le \frac{(a + b)^2}{4} \iff 4ab \le
+a^2 + 2ab + b^2 \iff 0 \le (a - b)^2</span></p>
+<p>L’ultima è vera per ogni <span class="math inline">a, b</span>,
+quindi lo è anche la prima.</p>
+<p><strong>E se si sospetta che una disuguaglianza sia falsa?</strong>
+Per smentire un “per ogni” basta <strong>un controesempio</strong>. Ad
+esempio <span class="math inline">\sqrt{ab} &gt; \frac{a+b}{2}</span>
+per ogni <span class="math inline">a, b &gt; 0</span> è equivalente a
+<span class="math inline">0 &gt; (a - b)^2</span>: con <span
+class="math inline">a = 2</span>, <span class="math inline">b = 1</span>
+viene <span class="math inline">0 &gt; 1</span>, falso.</p>
+<hr />
+<h2 id="cardinalità-contare-è-costruire-una-biiezione">7. Cardinalità:
+contare è costruire una biiezione</h2>
+<p><strong>L’idea.</strong> I numeri naturali misurano la numerosità
+degli insiemi (<strong>numeri cardinali</strong>). Contare gli studenti
+in aula vuol dire associare a ciascuno un numero: <span
+class="math inline">1 \mapsto S_1</span>, <span class="math inline">2
+\mapsto S_2</span>, … Se il dominio fosse tutto <span
+class="math inline">\mathbb{N}</span>, a un certo punto gli studenti
+finirebbero e dovrei riusarli: la funzione non sarebbe iniettiva. Il
+dominio giusto sono i <strong>primi <span class="math inline">n</span>
+naturali</strong> <span class="math inline">N_n = \{1, \dots,
+n\}</span>.</p>
+<p><strong>I simboli del prof.</strong></p>
+<ul>
+<li><span class="math inline">A</span> è <strong>finito</strong> se
+<span class="math inline">A = \emptyset</span> oppure esiste una
+<strong>biiezione</strong> (funzione biiettiva) tra <span
+class="math inline">A</span> e <span class="math inline">N_n</span> per
+qualche <span class="math inline">n</span>; in tal caso <span
+class="math inline">|A| = n</span> (o <span
+class="math inline">\operatorname{card} A = n</span>).</li>
+<li><span class="math inline">A</span> è <strong>infinito</strong> se
+non è finito.</li>
+<li><span class="math inline">A</span> e <span
+class="math inline">B</span> sono <strong>equipotenti</strong> (hanno la
+stessa cardinalità, <span class="math inline">|A| = |B|</span>) se
+esiste una biiezione tra loro.</li>
+</ul>
+<p><strong>Esempi.</strong> Se in aula ci sono 96 studenti, c’è una
+biiezione con <span class="math inline">N_{96}</span>, e non con <span
+class="math inline">N_{103}</span> (sarebbe impossibile l’iniettività).
+<span class="math inline">\{1, 2, 3, 4, 5\}</span> e <span
+class="math inline">\{a, b, c, d, e\}</span> sono equipotenti; <span
+class="math inline">\{a\}</span> e <span class="math inline">\{b,
+c\}</span> no.</p>
+<hr />
+<h2 id="insiemi-numerabili">8. Insiemi numerabili</h2>
+<p><strong>Definizione.</strong> <span class="math inline">A</span> è
+<strong>numerabile</strong> se <span class="math inline">|A| =
+|\mathbb{N}|</span>, cioè se esiste una biiezione tra <span
+class="math inline">\mathbb{N}</span> e <span
+class="math inline">A</span>.</p>
+<p><strong>Esempi.</strong></p>
+<ul>
+<li><span class="math inline">\mathbb{N}</span> stesso (con
+l’identità).</li>
+<li><strong>I numeri pari</strong> <span class="math inline">P = \{n \in
+\mathbb{N} : \exists k \in \mathbb{N},\ n = 2k\}</span>. Sono un
+sottoinsieme proprio di <span class="math inline">\mathbb{N}</span>,
+eppure <span class="math inline">k \mapsto 2k</span> è iniettiva (<span
+class="math inline">k_1 \neq k_2 \Rightarrow 2k_1 \neq 2k_2</span>) e
+suriettiva (ogni pari viene da qualcuno). Quindi <span
+class="math inline">P</span> è numerabile; lo stesso per i dispari.</li>
+<li><strong><span class="math inline">\mathbb{N} \times
+\mathbb{N}</span>.</strong> Le coppie <span class="math inline">(m,
+n)</span> formano una griglia infinita, “molto più grande” di <span
+class="math inline">\mathbb{N}</span> (una dimensione in più). Però le
+posso percorrere una dopo l’altra con un cammino a zig-zag lungo le
+diagonali: <span class="math inline">0 \mapsto (0,0)</span>, poi le
+coppie della diagonale successiva, e così via. Ogni coppia prima o poi
+viene raggiunta (suriettiva) e non si passa mai due volte dallo stesso
+punto (iniettiva). Quindi <span class="math inline">\mathbb{N} \times
+\mathbb{N}</span> è numerabile.</li>
+</ul>
+<p><strong>Numerare = mettere in successione.</strong> Una biiezione
+<span class="math inline">a : \mathbb{N} \to A</span> dà un elenco <span
+class="math inline">a_0, a_1, a_2, \dots</span> (si scrive <span
+class="math inline">a_n</span> invece di <span
+class="math inline">a(n)</span>): c’è un primo elemento, un secondo, un
+terzo… Le funzioni con dominio <span
+class="math inline">\mathbb{N}</span> si chiamano
+<strong>successioni</strong>. Con dominio <span
+class="math inline">\mathbb{R}</span> non avrebbe senso: in <span
+class="math inline">\mathbb{R}</span> non esiste “il successivo”.</p>
+<p><strong>Anticipazione.</strong> <span
+class="math inline">\mathbb{R}</span> invece <strong>non</strong> è
+numerabile: non esiste una biiezione con <span
+class="math inline">\mathbb{N}</span>, cioè non si può numerare (si
+vedrà la prossima volta).</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

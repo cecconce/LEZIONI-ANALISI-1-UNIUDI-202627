@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>21 LEZ UNIVERSITA&#x27; – Unioni e intersezioni di aperti, insiemi chiusi, intorni, chiusura e punti aderenti, punti di accumulazione</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-unioni-e-intersezioni-di-aperti-insiemi-chiusi-intorni-chiusura-e-punti-aderenti-punti-di-accumulazione">21
+LEZ UNIVERSITA’ – Unioni e intersezioni di aperti, insiemi chiusi,
+intorni, chiusura e punti aderenti, punti di accumulazione</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 27/10/2026, videolezioni ore
+8:31 (1 h 10 min) e ore 9:51 (27 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Ripasso: punti interni e insiemi aperti</li>
+<li>Lemma: l’unione di una famiglia qualunque di aperti è aperta (con
+dimostrazione)</li>
+<li>Intersezioni: un controesempio infinito; le intersezioni finite sono
+aperte</li>
+<li>Insiemi chiusi: definizione tramite il complementare, esempi</li>
+<li>Unioni e intersezioni di chiusi (leggi di De Morgan)</li>
+<li>Intorni di un punto e famiglia degli intorni <span
+class="math inline">\mathcal{U}(x_0)</span></li>
+<li>Chiusura di un insieme e punti aderenti</li>
+<li>Esempio: la chiusura di <span class="math inline">\mathbb{Q}</span>
+è <span class="math inline">\mathbb{R}</span>; insiemi densi</li>
+<li>Punti di accumulazione e punti isolati; esempio <span
+class="math inline">\{1/n\}</span></li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (topologia della
+retta reale)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+27/10)</li>
+</ul>
+<hr />
+<h2 id="ripasso">1. Ripasso</h2>
+<ul>
+<li><span class="math inline">(x_0 - \varepsilon, x_0 +
+\varepsilon)</span> con <span class="math inline">\varepsilon &gt;
+0</span> è l’<strong><span
+class="math inline">\varepsilon</span>-intorno</strong> di <span
+class="math inline">x_0</span>.</li>
+<li><span class="math inline">x_0 \in A</span> è
+<strong>interno</strong> se c’è un <span
+class="math inline">\varepsilon</span>-intorno di <span
+class="math inline">x_0</span> tutto contenuto in <span
+class="math inline">A</span>.</li>
+<li><span class="math inline">A</span> è <strong>aperto</strong> se è
+vuoto o se ogni suo punto è interno. Esempi: <span
+class="math inline">\emptyset</span>, <span
+class="math inline">\mathbb{R}</span>, gli intervalli aperti. <span
+class="math inline">[a, b]</span> non è aperto (<span
+class="math inline">b</span> non è interno); togliendo gli estremi lo
+diventa.</li>
+</ul>
+<hr />
+<h2 id="lunione-di-aperti-è-aperta">2. L’unione di aperti è aperta</h2>
+<p><strong>Lemma.</strong> Se <span class="math inline">\{A_i\}_{i \in
+I}</span> è una famiglia qualunque di aperti (<span
+class="math inline">I</span> insieme di indici qualsiasi, anche
+infinito), allora <span class="math inline">\bigcup_{i \in I} A_i</span>
+è aperto.</p>
+<p><strong>Dimostrazione</strong> (usa solo le definizioni).</p>
+<ul>
+<li>Se tutti gli <span class="math inline">A_i</span> sono vuoti,
+l’unione è vuota, quindi aperta.</li>
+<li>Altrimenti prendo <span class="math inline">x_0 \in \bigcup
+A_i</span>. Allora esiste un indice <span class="math inline">i_0</span>
+con <span class="math inline">x_0 \in A_{i_0}</span>.</li>
+<li><span class="math inline">A_{i_0}</span> è aperto per ipotesi,
+quindi <span class="math inline">x_0</span> è interno ad <span
+class="math inline">A_{i_0}</span>: esiste <span
+class="math inline">\varepsilon &gt; 0</span> con <span
+class="math inline">(x_0 - \varepsilon, x_0 + \varepsilon) \subseteq
+A_{i_0}</span>.</li>
+<li>Ma <span class="math inline">A_{i_0} \subseteq \bigcup A_i</span>,
+quindi lo stesso intorno sta nell’unione: <span
+class="math inline">x_0</span> è interno all’unione.</li>
+</ul>
+<p>Ogni punto dell’unione è interno, quindi l’unione è aperta. <span
+class="math inline">\square</span></p>
+<p><strong>Esempio di famiglia infinita.</strong> <span
+class="math inline">A_i = (-i, i^2)</span>, <span class="math inline">i
+\in \mathbb{N} \setminus \{0\}</span>: <span class="math inline">A_1 =
+(-1, 1)</span>, <span class="math inline">A_2 = (-2, 4)</span>, …
+L’unione è tutto <span class="math inline">\mathbb{R}</span>.</p>
+<hr />
+<h2 id="le-intersezioni-solo-finite">3. Le intersezioni: solo
+finite</h2>
+<p><strong>Controesempio.</strong> <span class="math inline">A_i =
+\left(-\frac1i, \frac1i\right)</span>, <span class="math inline">i \ge
+1</span>: intervalli aperti centrati in <span
+class="math inline">0</span> sempre più stretti.</p>
+<ul>
+<li>L’unione è <span class="math inline">A_1 = (-1, 1)</span> (il più
+grande li contiene tutti): aperta, ma non tutto <span
+class="math inline">\mathbb{R}</span>.</li>
+<li>L’intersezione contiene i punti che stanno in <strong>tutti</strong>
+gli <span class="math inline">A_i</span>. Se <span
+class="math inline">x_0 \neq 0</span>, per <span
+class="math inline">i</span> abbastanza grande <span
+class="math inline">\frac1i &lt; |x_0|</span> e <span
+class="math inline">x_0 \notin A_i</span>. Resta solo lo <span
+class="math inline">0</span>:</li>
+</ul>
+<p><span class="math display">\bigcap_{i \ge 1} \left(-\tfrac1i,
+\tfrac1i\right) = \{0\}</span></p>
+<p><span class="math inline">\{0\}</span> non è aperto: nessun intorno
+<span class="math inline">(-\varepsilon, \varepsilon)</span> sta dentro
+un insieme fatto da un solo punto.</p>
+<p><strong>Proposizione.</strong> L’intersezione di un numero
+<strong>finito</strong> di aperti è aperta. (Esercizio: adattare la
+dimostrazione del lemma; con un numero finito di insiemi non “ci si
+stringe” attorno a un punto.)</p>
+<hr />
+<h2 id="insiemi-chiusi">4. Insiemi chiusi</h2>
+<p><strong>Definizione.</strong> <span class="math inline">C \subseteq
+\mathbb{R}</span> è <strong>chiuso</strong> se il suo complementare
+<span class="math inline">\mathbb{R} \setminus C</span> è aperto.</p>
+<p>Attenzione: la definizione non dice “chiuso = non aperto”.</p>
+<p><strong>Conseguenza</strong> (il prof la fa emergere da una domanda
+in aula): <span class="math inline">A</span> è aperto <span
+class="math inline">\iff</span> <span class="math inline">\mathbb{R}
+\setminus A</span> è chiuso, perché il complementare del complementare è
+l’insieme di partenza.</p>
+<p><strong>Esempi.</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>insieme</th>
+<th>complementare</th>
+<th>conclusione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="math inline">\mathbb{R}</span></td>
+<td><span class="math inline">\emptyset</span> (aperto)</td>
+<td><span class="math inline">\mathbb{R}</span> è chiuso</td>
+</tr>
+<tr>
+<td><span class="math inline">\emptyset</span></td>
+<td><span class="math inline">\mathbb{R}</span> (aperto)</td>
+<td><span class="math inline">\emptyset</span> è chiuso</td>
+</tr>
+<tr>
+<td><span class="math inline">\mathbb{R} \setminus (a, b) = (-\infty, a]
+\cup [b, +\infty)</span></td>
+<td><span class="math inline">(a, b)</span> (aperto)</td>
+<td>chiuso</td>
+</tr>
+<tr>
+<td><span class="math inline">[a, b]</span></td>
+<td><span class="math inline">(-\infty, a) \cup (b, +\infty)</span>:
+unione di aperti</td>
+<td><span class="math inline">[a, b]</span> è chiuso</td>
+</tr>
+<tr>
+<td><span class="math inline">(0, 1]</span></td>
+<td><span class="math inline">(-\infty, 0] \cup (1, +\infty)</span>:
+<span class="math inline">0</span> non è interno, non aperto</td>
+<td><span class="math inline">(0, 1]</span> non è chiuso</td>
+</tr>
+</tbody>
+</table>
+<p>Quindi <span class="math inline">\emptyset</span> ed <span
+class="math inline">\mathbb{R}</span> sono <strong>sia aperti sia
+chiusi</strong>; gli intervalli aperti sono aperti, quelli chiusi sono
+chiusi, <span class="math inline">(0, 1]</span> non è né aperto né
+chiuso: la terminologia è coerente.</p>
+<hr />
+<h2 id="unioni-e-intersezioni-di-chiusi">5. Unioni e intersezioni di
+chiusi</h2>
+<p>Per i chiusi le proprietà si scambiano:</p>
+<ul>
+<li>l’intersezione di una famiglia <strong>qualunque</strong> di chiusi
+è chiusa;</li>
+<li>l’unione di un numero <strong>finito</strong> di chiusi è chiusa (le
+unioni infinite possono non esserlo).</li>
+</ul>
+<p><strong>Perché.</strong> Passando al complementare unione e
+intersezione si scambiano (leggi di De Morgan):</p>
+<p><span class="math display">\mathbb{R} \setminus \bigcup_i A_i =
+\bigcap_i (\mathbb{R} \setminus A_i), \qquad \mathbb{R} \setminus
+\bigcap_i A_i = \bigcup_i (\mathbb{R} \setminus A_i)</span></p>
+<p><strong>Consiglio del prof.</strong> A lezione si dicono le idee e le
+cose più importanti; molte proprietà si scoprono studiando, e fare
+domande aiuta a scoprirle già in aula.</p>
+<hr />
+<h2 id="intorni">6. Intorni</h2>
+<p><strong>Definizione.</strong> Dato <span class="math inline">x_0 \in
+\mathbb{R}</span>, un insieme <span class="math inline">U \subseteq
+\mathbb{R}</span> è un <strong>intorno</strong> di <span
+class="math inline">x_0</span> se esiste un aperto <span
+class="math inline">A</span> con</p>
+<p><span class="math display">x_0 \in A \subseteq U</span></p>
+<p>(l’inclusione non è stretta: si può avere <span class="math inline">A
+= U</span>).</p>
+<p><strong>Esempi di intorni di <span
+class="math inline">x_0</span>.</strong></p>
+<ul>
+<li>Gli <span class="math inline">\varepsilon</span>-intorni (si prende
+<span class="math inline">A = U</span>): la terminologia è
+coerente.</li>
+<li>Ogni aperto che contiene <span class="math inline">x_0</span>, anche
+non simmetrico e non intervallo.</li>
+<li>Ogni insieme che contiene un intorno di <span
+class="math inline">x_0</span> (anche un chiuso): se <span
+class="math inline">U</span> è intorno e <span class="math inline">V
+\supseteq U</span>, l’aperto che sta in <span
+class="math inline">U</span> sta anche in <span
+class="math inline">V</span>.</li>
+<li>Unioni di intorni e intersezioni <strong>finite</strong> di intorni
+(le intersezioni infinite possono non esserlo).</li>
+</ul>
+<p><strong>I simboli del prof.</strong> <span
+class="math inline">\mathcal{U}(x_0)</span> (U corsivo) è la
+<strong>famiglia di tutti gli intorni</strong> di <span
+class="math inline">x_0</span>: i suoi elementi sono sottoinsiemi di
+<span class="math inline">\mathbb{R}</span>. “<span
+class="math inline">U \in \mathcal{U}(x_0)</span>” si legge “<span
+class="math inline">U</span> è un intorno di <span
+class="math inline">x_0</span>”.</p>
+<hr />
+<h2 id="chiusura-e-punti-aderenti">7. Chiusura e punti aderenti</h2>
+<p><strong>L’idea.</strong> <span class="math inline">(a, b]</span> non
+è chiuso; “chiuderlo” vuol dire passare a <span class="math inline">[a,
+b]</span>, che è il <strong>più piccolo chiuso che lo contiene</strong>,
+oppure l’intersezione di tutti i chiusi che lo contengono.</p>
+<p><strong>Definizione.</strong> La <strong>chiusura</strong> di <span
+class="math inline">A \subseteq \mathbb{R}</span> è</p>
+<p><span class="math display">\bar A := \bigcap \{C : C \text{ chiuso},\
+C \supseteq A\} = \min\{C : C \text{ chiuso},\ C \supseteq
+A\}</span></p>
+<p>(il minimo rispetto all’inclusione, che è una relazione
+d’ordine).</p>
+<p><strong>Definizione.</strong> <span class="math inline">x \in
+\mathbb{R}</span> è <strong>aderente</strong> ad <span
+class="math inline">A</span> se</p>
+<p><span class="math display">U \cap A \neq \emptyset \qquad \forall\, U
+\in \mathcal{U}(x)</span></p>
+<p>cioè ogni intorno di <span class="math inline">x</span> contiene
+punti di <span class="math inline">A</span>. I punti “lontani” da <span
+class="math inline">A</span> non sono aderenti (c’è un intorno che non
+tocca <span class="math inline">A</span>); i punti di <span
+class="math inline">A</span> lo sono sempre (<span
+class="math inline">x</span> stesso sta in <span class="math inline">U
+\cap A</span>); anche gli estremi di un intervallo lo sono.</p>
+<p><strong>Teorema.</strong> <span class="math inline">x \in \bar A \iff
+x</span> è aderente ad <span class="math inline">A</span>. Cioè la
+chiusura è l’insieme dei punti aderenti.</p>
+<p>La dimostrazione è sulle slide; il prof la salta.
+<strong>Sull’esame:</strong> nella parte di teoria chiede le
+dimostrazioni solo di una <strong>lista di 14 teoremi</strong>. Le cose
+più importanti sono le <strong>definizioni</strong> (senza, non si
+capisce di cosa si parla) e gli <strong>enunciati</strong> (sono gli
+attrezzi per risolvere i problemi); le dimostrazioni servono a
+convincersi e fanno da esercizio.</p>
+<hr />
+<h2 id="la-chiusura-di-mathbbq">8. La chiusura di <span
+class="math inline">\mathbb{Q}</span></h2>
+<p><span class="math inline">\mathbb{R}</span> è un chiuso che contiene
+<span class="math inline">\mathbb{Q}</span>, ma è il più piccolo? Più
+facile usare il teorema: quali <span class="math inline">x \in
+\mathbb{R}</span> sono aderenti a <span
+class="math inline">\mathbb{Q}</span>?</p>
+<p><strong>Il ragionamento.</strong> Sia <span
+class="math inline">U</span> un intorno di <span
+class="math inline">x</span>. Contiene un aperto <span
+class="math inline">A \ni x</span>, e <span class="math inline">x</span>
+è interno ad <span class="math inline">A</span>: c’è <span
+class="math inline">(x - \varepsilon, x + \varepsilon) \subseteq
+U</span>. Per la <strong>densità di <span
+class="math inline">\mathbb{Q}</span> in <span
+class="math inline">\mathbb{R}</span></strong> (tra due reali <span
+class="math inline">a &lt; b</span> c’è sempre un razionale) questo
+intervallo contiene un razionale. Quindi <span class="math inline">U
+\cap \mathbb{Q} \neq \emptyset</span> per ogni intorno: ogni reale è
+aderente.</p>
+<p><span class="math display">\bar{\mathbb{Q}} = \mathbb{R}, \qquad
+\overline{\mathbb{R} \setminus \mathbb{Q}} = \mathbb{R}</span></p>
+<p>(anche gli irrazionali sono densi, stesso ragionamento).</p>
+<p><strong>Definizione.</strong> <span class="math inline">D \subseteq
+\mathbb{R}</span> è <strong>denso</strong> in <span
+class="math inline">\mathbb{R}</span> se <span class="math inline">\bar
+D = \mathbb{R}</span>.</p>
+<hr />
+<h2 id="punti-di-accumulazione">9. Punti di accumulazione</h2>
+<p><strong>Definizione.</strong> <span class="math inline">x \in
+\mathbb{R}</span> è <strong>di accumulazione</strong> per <span
+class="math inline">A</span> se</p>
+<p><span class="math display">U \cap (A \setminus \{x\}) \neq \emptyset
+\qquad \forall\, U \in \mathcal{U}(x)</span></p>
+<p>cioè ogni intorno di <span class="math inline">x</span> contiene
+punti di <span class="math inline">A</span> <strong>diversi da <span
+class="math inline">x</span></strong>. È poco più che “aderente”, ma con
+grandi conseguenze. L’insieme dei punti di accumulazione si indica con
+<span class="math inline">A&#39;</span>. Un punto di <span
+class="math inline">A</span> che non è di accumulazione si dice
+<strong>isolato</strong>.</p>
+<p><strong>Esempio.</strong> <span class="math inline">A =
+\left\{\frac1n : n \in \mathbb{N},\ n \neq 0\right\} = \left\{1,
+\frac12, \frac13, \dots\right\}</span>.</p>
+<ul>
+<li><span class="math inline">1</span> è aderente, ma con un intorno
+abbastanza piccolo <span class="math inline">U \cap A = \{1\}</span>;
+togliendo <span class="math inline">1</span> resta il vuoto:
+<strong>isolato</strong>. Lo stesso per <span
+class="math inline">\frac12, \frac13, \dots</span>: tutti i punti di
+<span class="math inline">A</span> sono isolati.</li>
+<li><span class="math inline">0 \notin A</span>, ma ogni intorno di
+<span class="math inline">0</span> contiene un <span
+class="math inline">(-\varepsilon, \varepsilon)</span>, e per <span
+class="math inline">n</span> abbastanza grande <span
+class="math inline">\frac1n &lt; \varepsilon</span>: dentro ci sono
+punti di <span class="math inline">A</span>. Quindi <span
+class="math inline">0</span> è di accumulazione, ed è l’unico: <span
+class="math inline">A&#39; = \{0\}</span>.</li>
+</ul>
+<p>Un punto di accumulazione <strong>non deve per forza
+appartenere</strong> ad <span class="math inline">A</span>. Il nome è
+coerente: i punti di <span class="math inline">A</span> si accumulano
+verso <span class="math inline">0</span>.</p>
+<p><strong>Perché conta.</strong> Nella definizione di limite il punto
+verso cui si fa il limite dovrà essere di accumulazione: devono esserci
+punti dell’insieme che gli si avvicinano sempre di più.</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>32 LEZ UNIVERSITA&#x27; – Limite inferiore e superiore di una successione, criterio della radice</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-limite-inferiore-e-superiore-di-una-successione-criterio-della-radice">32
+LEZ UNIVERSITA’ – Limite inferiore e superiore di una successione,
+criterio della radice</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 12/11/2026, videolezione ore
+13:31 (circa 52 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Dalle successioni senza limite alle successioni degli inf e dei sup
+“dalla coda”</li>
+<li>Definizione di <span class="math inline">\liminf</span> e <span
+class="math inline">\limsup</span></li>
+<li>Esempi: <span class="math inline">(-1)^n</span> e <span
+class="math inline">\sin n</span></li>
+<li>Proprietà: esistono sempre, <span class="math inline">\liminf \le
+\limsup</span>, scrittura come <span class="math inline">\sup\inf</span>
+e <span class="math inline">\inf\sup</span></li>
+<li>Il limite esiste <span class="math inline">\iff</span> <span
+class="math inline">\liminf = \limsup</span>; confronto; esercizi su
+somme</li>
+<li>Criterio della radice</li>
+<li>Limite fondamentale <span class="math inline">\frac{n^p}{a^n} \to
+0</span>: l’esponenziale batte ogni potenza</li>
+<li>Dimostrazione del criterio della radice</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (limite inferiore e
+superiore, criterio della radice)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+12/11)</li>
+</ul>
+<hr />
+<h2 id="lidea">1. L’idea</h2>
+<p>Ci sono successioni limitate senza limite: <span
+class="math inline">(-1)^n</span>, <span class="math inline">\sin
+n</span>, <span class="math inline">\cos n</span>. Da una qualunque
+successione <strong>limitata</strong> <span
+class="math inline">(a_n)</span> si costruiscono due nuove successioni
+guardando solo la “coda” da <span class="math inline">k</span> in
+poi:</p>
+<p><span class="math display">b_k := \inf_{n \ge k} a_n, \qquad c_k :=
+\sup_{n \ge k} a_n</span></p>
+<p>Esistono e sono finiti perché <span class="math inline">(a_n)</span>
+è limitata.</p>
+<ul>
+<li><span class="math inline">b_1</span> è l’inf su tutti i termini;
+<span class="math inline">b_2</span> è l’inf dal secondo termine in poi:
+un insieme <strong>più piccolo</strong>, quindi l’inf è <strong>più
+grande</strong>. Dunque <span class="math inline">(b_k)</span> è
+<strong>crescente</strong> (facile confondersi: togliendo elementi l’inf
+sale).</li>
+<li>Allo stesso modo <span class="math inline">(c_k)</span> è
+<strong>decrescente</strong>.</li>
+</ul>
+<p>Essendo monotone (e limitate), hanno limite finito, anche quando
+<span class="math inline">(a_n)</span> non ce l’ha.</p>
+<hr />
+<h2 id="definizione">2. Definizione</h2>
+<p><span class="math display">\liminf_{n\to\infty} a_n :=
+\lim_{k\to\infty} \inf_{n \ge k} a_n \qquad \text{(limite
+inferiore)}</span></p>
+<p><span class="math display">\limsup_{n\to\infty} a_n :=
+\lim_{k\to\infty} \sup_{n \ge k} a_n \qquad \text{(limite
+superiore)}</span></p>
+<p>I nomi ricordano come sono fatti: limite di estremi inferiori, limite
+di estremi superiori. Da non confondere con estremo inferiore/superiore
+né con limite destro/sinistro.</p>
+<hr />
+<h2 id="esempi">3. Esempi</h2>
+<p><strong><span class="math inline">a_n = (-1)^n</span>.</strong> I
+valori sono solo <span class="math inline">1</span> e <span
+class="math inline">-1</span>, e da qualunque <span
+class="math inline">k</span> in poi compaiono entrambi. Quindi <span
+class="math inline">\inf_{n\ge k} a_n = -1</span> e <span
+class="math inline">\sup_{n\ge k} a_n = 1</span> per ogni <span
+class="math inline">k</span>:</p>
+<p><span class="math display">\liminf (-1)^n = -1, \qquad \limsup (-1)^n
+= 1</span></p>
+<p>Sono diversi: vedremo che questo implica che il limite non
+esiste.</p>
+<p><strong><span class="math inline">a_n = \sin n</span>.</strong> Si
+può dimostrare (ma non è facile) che <span class="math inline">\liminf
+\sin n = -1</span> e <span class="math inline">\limsup \sin n =
+1</span>. La difficoltà: <span class="math inline">\sin x = -1</span>
+solo in <span class="math inline">x = \frac{3\pi}{2} + 2k\pi</span>, mai
+in un numero naturale, quindi non è immediato che l’inf della coda sia
+proprio <span class="math inline">-1</span>.</p>
+<hr />
+<h2 id="proprietà">4. Proprietà</h2>
+<ul>
+<li><strong>Esistono sempre</strong> (a differenza del limite): sup e
+inf esistono, e i loro limiti pure perché sono limiti di successioni
+monotone.</li>
+<li>Per il teorema sulle successioni monotone, il limite di una
+crescente è il suo sup, quello di una decrescente il suo inf:</li>
+</ul>
+<p><span class="math display">\liminf a_n = \sup_{k} \inf_{n \ge k} a_n,
+\qquad \limsup a_n = \inf_{k} \sup_{n \ge k} a_n</span></p>
+<p>(definizione equivalente, che si trova anche nei libri).</p>
+<ul>
+<li><span class="math inline">\liminf a_n \le \limsup a_n</span>, perché
+<span class="math inline">b_k \le c_k</span> per ogni <span
+class="math inline">k</span> e la disuguaglianza passa al limite.</li>
+</ul>
+<p><strong>Teorema.</strong> <span class="math inline">\lim a_n = L \iff
+\liminf a_n = \limsup a_n = L</span>. È l’analogo del teorema su limite
+destro e sinistro. Dimostrazione per esercizio (“assolutamente alla
+vostra portata”).</p>
+<p><strong>Confronto (esercizio).</strong> Se <span
+class="math inline">a_n \le b_n</span>, allora <span
+class="math inline">\liminf a_n \le \liminf b_n</span> e <span
+class="math inline">\limsup a_n \le \limsup b_n</span>.</p>
+<p><strong>Altri esercizi (meno importanti).</strong></p>
+<ul>
+<li><span class="math inline">\limsup a_n = -\liminf(-a_n)</span>: si
+potrebbe definire il <span class="math inline">\limsup</span> a partire
+dal <span class="math inline">\liminf</span>.</li>
+<li><span class="math inline">\limsup (a_n + b_n) \le \limsup a_n +
+\limsup b_n</span> e <span class="math inline">\liminf (a_n + b_n) \ge
+\liminf a_n + \liminf b_n</span> (come una disuguaglianza triangolare),
+e in generale <strong>non</strong> vale l’uguaglianza: trovare esempi
+con disuguaglianza stretta. È una differenza rispetto ai limiti usuali e
+ai limiti destro/sinistro.</li>
+<li>Se <span class="math inline">a_n \to L</span>, allora <span
+class="math inline">\limsup (a_n + b_n) = L + \limsup b_n</span> (la
+difficoltà è che <span class="math inline">b_n</span> può non avere
+limite). Il prof dice che in questo corso probabilmente non
+servirà.</li>
+</ul>
+<hr />
+<h2 id="criterio-della-radice">5. Criterio della radice</h2>
+<p><strong>Enunciato.</strong> Sia <span
+class="math inline">(a_n)</span> una successione reale. Se</p>
+<p><span class="math display">\limsup_{n\to\infty} \sqrt[n]{|a_n|} &lt;
+1 \quad \text{allora} \quad \lim_{n\to\infty} a_n = 0</span></p>
+<p>Vale anche per successioni complesse (con il modulo): in Analisi 2 si
+userà tantissimo, soprattutto in quel caso. Non serve sapere che <span
+class="math inline">\sqrt[n]{|a_n|}</span> abbia limite: basta il <span
+class="math inline">\limsup</span>.</p>
+<p><strong>Se il <span class="math inline">\limsup</span> è <span
+class="math inline">1</span> non si può dire nulla.</strong></p>
+<ul>
+<li><span class="math inline">a_n = (-1)^n</span>: <span
+class="math inline">\sqrt[n]{|a_n|} = 1</span>, ma <span
+class="math inline">a_n</span> non ha limite.</li>
+<li><span class="math inline">a_n = n</span>: <span
+class="math inline">\sqrt[n]n \to 1</span>, ma <span
+class="math inline">a_n \to +\infty</span>.</li>
+</ul>
+<hr />
+<h2 id="lesponenziale-batte-ogni-potenza">6. L’esponenziale batte ogni
+potenza</h2>
+<p><span class="math display">\lim_{n\to\infty} \frac{n^p}{a^n} = 0
+\qquad (a &gt; 1,\ p &gt; 0)</span></p>
+<p>(limite fondamentale, incorniciato sulle slide). Numeratore e
+denominatore vanno a <span class="math inline">+\infty</span> (<span
+class="math inline">a^n \to +\infty</span> per <span
+class="math inline">a &gt; 1</span>, dalla lezione 29): <span
+class="math inline">\frac\infty\infty</span>. Cambiare la forma qui
+serve a poco (per esempio passando ai logaritmi si trovano sempre forme
+indeterminate). Si cambia invece <strong>successione</strong> e si
+guarda la radice <span class="math inline">n</span>-esima:</p>
+<p><span class="math display">\sqrt[n]{\frac{n^p}{a^n}} =
+\frac{\left(\sqrt[n]n\right)^p}{a} \to \frac{1^p}{a} = \frac1a &lt;
+1</span></p>
+<p>Il limite esiste, quindi coincide con il <span
+class="math inline">\limsup</span>; per il criterio della radice <span
+class="math inline">\frac{n^p}{a^n} \to 0</span>.</p>
+<p><strong>Lettura.</strong> Tra i due infiniti vince il denominatore:
+l’esponenziale con base <span class="math inline">a &gt; 1</span> va
+all’infinito <strong>più velocemente di qualsiasi potenza</strong>
+(anche con <span class="math inline">p</span> enorme). In simboli: <span
+class="math inline">n^p = o(a^n)</span>.</p>
+<p>(Un’idea proposta in aula, portare <span
+class="math inline">\frac{1}{a^n}</span> fuori dal limite, non si può
+fare: anche quel fattore dipende da <span
+class="math inline">n</span>.)</p>
+<hr />
+<h2 id="dimostrazione-del-criterio-della-radice">7. Dimostrazione del
+criterio della radice</h2>
+<p>Sia <span class="math inline">L = \limsup \sqrt[n]{|a_n|} &lt;
+1</span> (è finito). Per definizione di limite della successione <span
+class="math inline">c_k = \sup_{n\ge k} \sqrt[n]{|a_n|}</span>:</p>
+<p><span class="math display">\forall \varepsilon &gt; 0\ \exists
+k_\varepsilon : \quad L - \varepsilon &lt; \sup_{n \ge k}
+\sqrt[n]{|a_n|} &lt; L + \varepsilon \quad \forall k &gt;
+k_\varepsilon</span></p>
+<ul>
+<li>Tengo solo la disuguaglianza di destra. Ogni termine della coda è
+<span class="math inline">\le</span> del sup; in particolare, per <span
+class="math inline">n = k</span>: <span
+class="math inline">\sqrt[k]{|a_k|} &lt; L + \varepsilon</span>.</li>
+<li>Poiché <span class="math inline">L &lt; 1</span>, posso scegliere
+<span class="math inline">\varepsilon_0 &gt; 0</span> abbastanza piccolo
+da avere ancora <span class="math inline">L + \varepsilon_0 &lt;
+1</span>.</li>
+<li>Elevando alla <span class="math inline">k</span>: <span
+class="math inline">0 \le |a_k| &lt; (L + \varepsilon_0)^k</span> per
+<span class="math inline">k &gt; k_{\varepsilon_0}</span>.</li>
+<li>Siccome <span class="math inline">0 &lt; L + \varepsilon_0 &lt;
+1</span>, <span class="math inline">(L + \varepsilon_0)^k \to 0</span>
+(limite di <span class="math inline">\alpha^n</span> con <span
+class="math inline">|\alpha| &lt; 1</span>). Per i carabinieri <span
+class="math inline">|a_k| \to 0</span>, quindi <span
+class="math inline">a_k \to 0</span> (lemma: limite zero <span
+class="math inline">\iff</span> valore assoluto con limite zero).</li>
+</ul>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>29 LEZ UNIVERSITA&#x27; – Limiti di funzioni mediante successioni, sottosuccessioni, limite di $\alpha^n$</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-limiti-di-funzioni-mediante-successioni-sottosuccessioni-limite-di-alphan">29
+LEZ UNIVERSITA’ – Limiti di funzioni mediante successioni,
+sottosuccessioni, limite di <span
+class="math inline">\alpha^n</span></h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 09/11/2026, videolezioni ore
+8:31 (circa 1 h 2 min) e ore 9:43 (circa 36 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Teorema sul limite di funzioni mediante successioni (enunciato)</li>
+<li>Dimostrazione dell’implicazione “limite <span
+class="math inline">\Rightarrow</span> successioni”</li>
+<li>Dimostrazione del viceversa per assurdo (negare la definizione di
+limite)</li>
+<li>Caratterizzazione sequenziale della continuità</li>
+<li>Come dimostrare che un limite non esiste: <span
+class="math inline">\sin x</span> per <span class="math inline">x \to
++\infty</span>, <span class="math inline">\sin\frac1x</span> per <span
+class="math inline">x \to 0^+</span></li>
+<li>Sottosuccessioni: definizione con una successione di indici
+strettamente crescente</li>
+<li>Una successione ha limite <span class="math inline">L</span> <span
+class="math inline">\iff</span> ogni sottosuccessione ha limite <span
+class="math inline">L</span></li>
+<li>Esercizio: <span class="math inline">\lim_{n\to\infty}
+\alpha^n</span> al variare di <span class="math inline">\alpha \in
+\mathbb{R}</span></li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (limiti e
+successioni); il prof rimanda anche ai temi d’esame per esercizi del
+tipo “dimostrare che il limite non esiste”</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+09/11)</li>
+</ul>
+<hr />
+<h2 id="il-teorema">1. Il teorema</h2>
+<p><strong>Enunciato.</strong> Siano <span class="math inline">f : A \to
+\mathbb{R}</span>, <span class="math inline">x_0 \in
+\overline{\mathbb{R}}</span> di accumulazione per <span
+class="math inline">A</span> (quindi anche <span
+class="math inline">\pm\infty</span>), <span class="math inline">L \in
+\overline{\mathbb{R}}</span>. Allora</p>
+<p><span class="math display">\lim_{x\to x_0} f(x) = L \iff \text{per
+ogni successione } (x_n) \subseteq A,\ x_n \neq x_0,\ x_n \to x_0 \text{
+si ha } f(x_n) \to L</span></p>
+<p><strong>L’idea.</strong> Invece di guardare tutti gli <span
+class="math inline">x</span> che si avvicinano a <span
+class="math inline">x_0</span>, guardo una successione concreta di
+punti: i valori corrispondenti devono avvicinarsi a <span
+class="math inline">L</span>. Si richiede <span class="math inline">x_n
+\neq x_0</span> perché nella definizione di limite il punto <span
+class="math inline">x_0</span> è escluso. È una <strong>definizione
+equivalente</strong> di limite, fatta con le successioni.</p>
+<hr />
+<h2 id="dimostrazione-di-rightarrow-caso-x_0-l-in-mathbbr">2.
+Dimostrazione di “<span class="math inline">\Rightarrow</span>” (caso
+<span class="math inline">x_0, L \in \mathbb{R}</span>)</h2>
+<p>Si scrivono ipotesi e tesi con le definizioni:</p>
+<ol type="1">
+<li>(ipotesi) <span class="math inline">\forall \varepsilon &gt; 0\
+\exists \delta_\varepsilon &gt; 0 : 0 &lt; |x - x_0| &lt;
+\delta_\varepsilon \implies |f(x) - L| &lt; \varepsilon</span>;</li>
+<li>(ipotesi) <span class="math inline">\forall \sigma &gt; 0\ \exists
+n_\sigma : n &gt; n_\sigma \implies |x_n - x_0| &lt; \sigma</span> (si
+usa <span class="math inline">\sigma</span> e non <span
+class="math inline">\varepsilon</span> per non confondersi);</li>
+<li>(tesi) <span class="math inline">\forall \varepsilon &gt; 0\ \exists
+n_\varepsilon : n &gt; n_\varepsilon \implies |f(x_n) - L| &lt;
+\varepsilon</span>.</li>
+</ol>
+<p><strong>Il trucco.</strong> Fissato <span
+class="math inline">\varepsilon</span>, la 1 dà un <span
+class="math inline">\delta_\varepsilon</span>. La 2 vale per ogni <span
+class="math inline">\sigma</span>: la uso con <span
+class="math inline">\sigma = \delta_\varepsilon</span>. Allora esiste
+<span class="math inline">n_{\delta_\varepsilon}</span> tale che per
+<span class="math inline">n &gt; n_{\delta_\varepsilon}</span> si ha
+<span class="math inline">|x_n - x_0| &lt; \delta_\varepsilon</span> (e
+<span class="math inline">x_n \neq x_0</span>), quindi per la 1 <span
+class="math inline">|f(x_n) - L| &lt; \varepsilon</span>. È la tesi con
+<span class="math inline">n_\varepsilon =
+n_{\delta_\varepsilon}</span>.</p>
+<p>Il prof l’ha ripetuta due volte alla lavagna (“è più complicato da
+dire che da fare”). Gli altri casi (<span class="math inline">x_0</span>
+o <span class="math inline">L</span> infiniti) restano per
+esercizio.</p>
+<hr />
+<h2 id="dimostrazione-di-leftarrow-per-assurdo">3. Dimostrazione di
+“<span class="math inline">\Leftarrow</span>” (per assurdo)</h2>
+<p>Suppongo vera l’ipotesi sulle successioni e <strong>falsa</strong> la
+tesi. Per negare la definizione conviene scriverla con il quantificatore
+invece che con l’implicazione: <span class="math inline">\forall
+\varepsilon\ \exists \delta : |f(x) - L| &lt; \varepsilon</span> per
+ogni <span class="math inline">x</span> con <span class="math inline">0
+&lt; |x - x_0| &lt; \delta</span>. Negando passo per passo:</p>
+<p><span class="math display">\exists \varepsilon &gt; 0\ \forall \delta
+&gt; 0\ \exists x_\delta \in A : \quad 0 &lt; |x_\delta - x_0| &lt;
+\delta \quad \text{e} \quad |f(x_\delta) - L| \ge \varepsilon</span></p>
+<p>(<span class="math inline">x_\delta</span> dipende da <span
+class="math inline">\delta</span>, conviene scriverlo.) Prendo <span
+class="math inline">\delta = \frac1n</span> e chiamo <span
+class="math inline">x_n := x_{1/n}</span>: allora <span
+class="math inline">x_n \to x_0</span>, <span class="math inline">x_n
+\neq x_0</span>, ma <span class="math inline">f(x_n)</span> resta sempre
+a distanza almeno <span class="math inline">\varepsilon</span> da <span
+class="math inline">L</span>, quindi non tende a <span
+class="math inline">L</span>. Questo contraddice l’ipotesi. Al posto di
+<span class="math inline">\frac1n</span> va bene qualunque successione
+che tende a <span class="math inline">0</span> (es. <span
+class="math inline">\frac{1}{2^n}</span>, <span
+class="math inline">\frac{1}{n^2}</span>).</p>
+<hr />
+<h2 id="caratterizzazione-sequenziale-della-continuità">4.
+Caratterizzazione sequenziale della continuità</h2>
+<p><strong>Esercizio (fatto in aula).</strong> Se <span
+class="math inline">x_0 \in A</span>:</p>
+<p><span class="math display">f \text{ continua in } x_0 \iff \text{per
+ogni } x_n \to x_0 \ (x_n \in A),\ f(x_n) \to f(x_0)</span></p>
+<ul>
+<li>Se <span class="math inline">x_0</span> è di accumulazione: è il
+teorema con <span class="math inline">L = f(x_0)</span> (qui non serve
+<span class="math inline">x_n \neq x_0</span>, perché se <span
+class="math inline">x_n = x_0</span> si ha comunque <span
+class="math inline">f(x_n) = f(x_0)</span>).</li>
+<li>Se <span class="math inline">x_0</span> è isolato: una successione
+che tende a <span class="math inline">x_0</span> deve essere uguale a
+<span class="math inline">x_0</span> da un certo indice in poi, quindi
+<span class="math inline">f(x_n) = f(x_0)</span> da lì in poi; la
+condizione vale sempre, come la continuità.</li>
+</ul>
+<p><strong>L’idea.</strong> Continua vuol dire: ogni volta che nel
+dominio <span class="math inline">x_n \to x_0</span>, nel codominio
+<span class="math inline">f(x_n) \to f(x_0)</span>. La useremo
+spesso.</p>
+<hr />
+<h2 id="dimostrare-che-un-limite-non-esiste">5. Dimostrare che un limite
+non esiste</h2>
+<p><strong>Il problema.</strong> Negare la definizione per ogni
+possibile <span class="math inline">L</span> è molto laborioso. Con il
+teorema basta trovare <strong>due successioni</strong> che tendono a
+<span class="math inline">x_0</span> su cui <span
+class="math inline">f</span> ha <strong>limiti diversi</strong>: se il
+limite esistesse, dovrebbe venire sempre lo stesso.</p>
+<p><strong><span class="math inline">\lim_{x\to+\infty} \sin x</span>
+non esiste.</strong></p>
+<ul>
+<li><span class="math inline">x_n = n\pi \to +\infty</span>: <span
+class="math inline">\sin(n\pi) = 0 \to 0</span>;</li>
+<li><span class="math inline">y_n = \frac\pi2 + 2n\pi \to
++\infty</span>: <span class="math inline">\sin y_n = 1 \to
+1</span>.</li>
+</ul>
+<p><strong><span class="math inline">\lim_{x\to0^+} \sin\frac1x</span>
+non esiste.</strong> Il grafico, avvicinandosi a <span
+class="math inline">0</span>, fa infinite oscillazioni tra <span
+class="math inline">-1</span> e <span class="math inline">1</span>. Con
+successioni di numeri <strong>positivi</strong> che tendono a <span
+class="math inline">0</span>:</p>
+<ul>
+<li><span class="math inline">x_n = \frac{1}{n\pi}</span>: <span
+class="math inline">\sin\frac{1}{x_n} = \sin(n\pi) = 0</span>;</li>
+<li><span class="math inline">x_n = \frac{1}{\frac\pi2 + 2n\pi}</span>:
+<span class="math inline">\sin\frac{1}{x_n} = 1</span>.</li>
+</ul>
+<p>Esercizi così compaiono spesso nei temi d’esame (“calcolare il limite
+se esiste, altrimenti dimostrare che non esiste”).</p>
+<hr />
+<h2 id="sottosuccessioni">6. Sottosuccessioni</h2>
+<p><strong>L’idea.</strong> Dalla successione <span
+class="math inline">a_1, a_2, a_3, \dots</span> decido quali termini
+<strong>tenere</strong> e quali <strong>buttare</strong>, andando sempre
+avanti senza mai tornare indietro a ripescare termini scartati. Per
+esempio tenendo solo gli indici pari ottengo <span
+class="math inline">b_k = a_{2k}</span>; solo i dispari, <span
+class="math inline">b_k = a_{2k+1}</span>.</p>
+<p><strong>I simboli del prof.</strong> Sia <span
+class="math inline">(a_n)</span> una successione e <span
+class="math inline">(n_k)</span> una successione di numeri naturali
+<strong>strettamente crescente</strong> (dice quali indici tengo;
+“strettamente” = non torno indietro). La sottosuccessione è la
+composizione</p>
+<p><span class="math display">a_{n_k} = (a \circ n)(k)</span></p>
+<p>Esempi: <span class="math inline">n_k = 2k</span>, <span
+class="math inline">n_k = 2k + 1</span>. Con <span
+class="math inline">n_k = k</span> (l’identità) si ritrova la
+successione stessa.</p>
+<p><strong>Teorema.</strong> Sono equivalenti:</p>
+<ol type="1">
+<li><span class="math inline">a_n \to L</span>;</li>
+<li>ogni sottosuccessione <span class="math inline">a_{n_k} \to
+L</span>.</li>
+</ol>
+<ul>
+<li><span class="math inline">2 \Rightarrow 1</span> è ovvio: anche
+<span class="math inline">(a_n)</span> è una sua sottosuccessione (<span
+class="math inline">n_k = k</span>).</li>
+<li><span class="math inline">1 \Rightarrow 2</span>: se i termini si
+avvicinano a <span class="math inline">L</span>, anche quelli che tengo
+lo fanno. Dimostrazione lasciata per esercizio.</li>
+</ul>
+<p><strong>A cosa serve.</strong> Se due sottosuccessioni hanno limiti
+diversi, la successione non ha limite.</p>
+<hr />
+<h2 id="esercizio-lim_ntoinfty-alphan">7. Esercizio: <span
+class="math inline">\lim_{n\to\infty} \alpha^n</span></h2>
+<p>Per ogni <span class="math inline">\alpha \in \mathbb{R}</span> c’è
+una successione diversa: bisogna studiarle tutte.</p>
+<ul>
+<li><strong><span class="math inline">\alpha = 0</span>:</strong>
+successione nulla, limite <span class="math inline">0</span>.
+<strong><span class="math inline">\alpha = 1</span>:</strong> costante
+<span class="math inline">1</span>, limite <span
+class="math inline">1</span>.</li>
+<li><strong><span class="math inline">\alpha &gt; 1</span>:</strong>
+scrivo <span class="math inline">\alpha = 1 + \beta</span> con <span
+class="math inline">\beta &gt; 0</span>. Col binomio di Newton</li>
+</ul>
+<p><span class="math display">(1 + \beta)^n = \sum_{k=0}^n \binom nk
+\beta^k = 1 + n\beta + \underbrace{\sum_{k=2}^n \binom nk \beta^k}_{\ge
+0} \ge 1 + n\beta \to +\infty</span></p>
+<p>quindi per confronto <span class="math inline">\alpha^n \to
++\infty</span>. (È la disuguaglianza di Bernoulli, dimostrata per
+induzione nella lezione 15.)</p>
+<ul>
+<li><strong><span class="math inline">0 &lt; \alpha &lt;
+1</span>:</strong> <span class="math inline">\frac1\alpha &gt; 1</span>,
+quindi <span class="math inline">\alpha^n = \dfrac{1}{(1/\alpha)^n} \to
+\dfrac{1}{+\infty} = 0</span> (es. <span
+class="math inline">\left(\frac12\right)^n = \frac{1}{2^n} \to
+0</span>).</li>
+<li><strong><span class="math inline">\alpha = -1</span>:</strong> <span
+class="math inline">(-1)^n</span> vale <span
+class="math inline">1</span> per <span class="math inline">n</span> pari
+e <span class="math inline">-1</span> per <span
+class="math inline">n</span> dispari. La sottosuccessione <span
+class="math inline">a_{2k} = 1 \to 1</span>, la sottosuccessione <span
+class="math inline">a_{2k+1} = -1 \to -1</span>: <strong>il limite non
+esiste</strong>.</li>
+</ul>
+<p><strong>Riassunto:</strong></p>
+<p><span class="math display">\lim_{n\to\infty} \alpha^n = \begin{cases}
++\infty &amp; \alpha &gt; 1 \\ 1 &amp; \alpha = 1 \\ 0 &amp; |\alpha|
+&lt; 1 \\ \text{non esiste} &amp; \alpha \le -1 \end{cases}</span></p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

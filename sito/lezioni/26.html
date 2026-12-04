@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>26 LEZ UNIVERSITA&#x27; – Funzioni continue, funzioni lipschitziane, continuità del seno</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-funzioni-continue-funzioni-lipschitziane-continuità-del-seno">26
+LEZ UNIVERSITA’ – Funzioni continue, funzioni lipschitziane, continuità
+del seno</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 04/11/2026, videolezioni ore
+8:31 (circa 1 h 4 min) e ore 9:46 (circa 30 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Dal grafico “spezzato” alla definizione di funzione continua in un
+punto</li>
+<li>Punti isolati: lì la funzione è continua per definizione</li>
+<li>Continuità con <span class="math inline">\varepsilon</span> e <span
+class="math inline">\delta</span> (perché non serve escludere <span
+class="math inline">x_0</span>)</li>
+<li>Somma, prodotto e quoziente di funzioni continue; funzioni
+elementari e loro inverse</li>
+<li>Funzione continua con grafico spezzato: il ruolo degli
+intervalli</li>
+<li>Calcolare un limite usando la continuità</li>
+<li>Funzioni lipschitziane: affini sì, <span
+class="math inline">x^2</span> no</li>
+<li>Le lipschitziane sono continue</li>
+<li><span class="math inline">|\sin x| \le |x| \le |\tan x|</span> e il
+seno è lipschitziano</li>
+<li><span class="math inline">x^2</span> è lipschitziana su ogni
+intervallo limitato</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (funzioni
+continue)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+04/11)</li>
+</ul>
+<hr />
+<h2 id="verso-la-definizione-di-continuità">1. Verso la definizione di
+continuità</h2>
+<p><strong>L’idea.</strong> Se il grafico “salta” in <span
+class="math inline">x_0</span> (come per una funzione monotona con
+limiti destro e sinistro diversi), il limite non esiste. Quindi per dire
+che il grafico non si spezza bisogna almeno chiedere che il
+<strong>limite esista</strong>.</p>
+<p>Non basta però: il limite può esistere e valere <span
+class="math inline">L</span>, mentre la funzione in <span
+class="math inline">x_0</span> vale un altro numero (un punto “staccato”
+sopra o sotto). Per disegnare quel grafico devo staccare il gesso dalla
+lavagna, e per convenzione <strong>non</strong> lo si chiama continuo.
+Serve anche che il limite sia <strong>uguale al valore</strong> in <span
+class="math inline">x_0</span>:</p>
+<p><span class="math display">\lim_{x\to x_0} f(x) = f(x_0)</span></p>
+<p><strong>Punti isolati.</strong> Per scrivere il limite <span
+class="math inline">x_0</span> deve essere di accumulazione. Se il
+dominio ha punti isolati (punti “sparsi” del grafico), lì il limite non
+ha senso: per convenzione si dice che <strong>in un punto isolato la
+funzione è continua</strong>, e questo non crea problemi.</p>
+<p><strong>Definizione.</strong> Siano <span class="math inline">f : D
+\to \mathbb{R}</span>, <span class="math inline">D \subseteq
+\mathbb{R}</span>, <span class="math inline">x_0 \in D</span>. <span
+class="math inline">f</span> è <strong>continua in <span
+class="math inline">x_0</span></strong> se</p>
+<ul>
+<li><span class="math inline">x_0</span> è un punto isolato di <span
+class="math inline">D</span>, oppure</li>
+<li><span class="math inline">x_0</span> è di accumulazione per <span
+class="math inline">D</span> e <span class="math inline">\lim_{x\to x_0}
+f(x) = f(x_0)</span>.</li>
+</ul>
+<p><span class="math inline">f</span> è continua in un insieme <span
+class="math inline">C \subseteq D</span> se è continua in ogni punto di
+<span class="math inline">C</span>. La stessa funzione può essere
+continua in alcuni punti e discontinua in altri.</p>
+<hr />
+<h2 id="continuità-con-varepsilon-e-delta">2. Continuità con <span
+class="math inline">\varepsilon</span> e <span
+class="math inline">\delta</span></h2>
+<p>Qui <span class="math inline">x_0 \in D \subseteq \mathbb{R}</span> e
+<span class="math inline">f(x_0) \in \mathbb{R}</span>: nessuno dei due
+può essere <span class="math inline">\pm\infty</span>. Delle nove
+definizioni di limite si usa quella con punto e limite finiti:</p>
+<p><span class="math display">\forall \varepsilon &gt; 0\ \exists \delta
+&gt; 0 : \quad x \in D,\ |x - x_0| &lt; \delta \implies |f(x) - f(x_0)|
+&lt; \varepsilon</span></p>
+<p><strong>Perché manca “<span class="math inline">0 &lt; |x -
+x_0|</span>”.</strong> Nella definizione di limite il punto <span
+class="math inline">x_0</span> va escluso. Qui però, se <span
+class="math inline">x = x_0</span>, la conclusione <span
+class="math inline">|f(x_0) - f(x_0)| = 0 &lt; \varepsilon</span> è vera
+automaticamente: ammettere <span class="math inline">x = x_0</span> non
+cambia nulla, quindi si può non scriverlo (si risparmiano “tempo e
+gesso”). Con un generico <span class="math inline">L</span> al posto di
+<span class="math inline">f(x_0)</span> invece non sarebbe
+indifferente.</p>
+<hr />
+<h2 id="esempi-di-funzioni-continue">3. Esempi di funzioni continue</h2>
+<ul>
+<li><strong>Somma, prodotto e quoziente</strong> di funzioni continue
+sono continue: discende dall’algebra dei limiti. Non ci sono forme
+indeterminate perché <span class="math inline">f(x_0)</span> e <span
+class="math inline">g(x_0)</span> sono numeri reali.</li>
+<li><strong>Il quoziente</strong> è il caso delicato: l’unico rischio
+sarebbe <span class="math inline">\frac00</span>, cioè <span
+class="math inline">g(x_0) = 0</span>. Ma allora <span
+class="math inline">x_0</span> non sta nel dominio di <span
+class="math inline">\frac fg</span>, che è <span class="math inline">D
+\setminus \{x : g(x) = 0\}</span>, e la continuità si studia solo nei
+punti del dominio. Quindi <span class="math inline">\frac fg</span> è
+continua nel suo dominio.</li>
+<li><strong>Funzioni elementari</strong> (affini, potenze, radici,
+trigonometriche, esponenziale, logaritmo) sono continue <strong>nel loro
+dominio</strong>. La tangente non è “discontinua in <span
+class="math inline">\pi/2</span>”: <span
+class="math inline">\pi/2</span> non sta nel dominio. Da qui in poi
+“continua” vuol dire sempre “nei punti del dominio”.</li>
+<li><strong>Inverse delle funzioni elementari</strong>: continue anche
+loro. Il motivo è geometrico: il grafico dell’inversa è il riflesso
+rispetto alla bisettrice <span class="math inline">y = x</span>, e
+riflettendo un grafico non lo si spezza.</li>
+</ul>
+<p><strong>Due funzioni “a gradino”.</strong></p>
+<ul>
+<li><span class="math inline">S(x) = 1</span> se <span
+class="math inline">x \ge 0</span>, <span class="math inline">S(x) =
+-1</span> se <span class="math inline">x &lt; 0</span>: dominio <span
+class="math inline">\mathbb{R}</span>, <strong>non è continua in <span
+class="math inline">0</span></strong> (limite sinistro <span
+class="math inline">-1</span>, destro <span
+class="math inline">1</span>).</li>
+<li><span class="math inline">\operatorname{sgn} x =
+\frac{x}{|x|}</span>: dominio <span
+class="math inline">\mathbb{R}\setminus\{0\}</span>, è
+<strong>continua</strong> (nel suo dominio), anche se il grafico si
+spezza.</li>
+</ul>
+<p><strong>Morale.</strong> “Continua = si disegna senza staccare la
+penna” è falso in generale: lo diventa (sarà un teorema) quando il
+dominio <strong>non ha buchi</strong>, cioè è un
+<strong>intervallo</strong> — l’insieme di <em>tutti</em> i reali
+compresi tra due estremi, nessuno escluso.</p>
+<p><strong>Con i numeri.</strong> <span class="math inline">f(x) =
+\frac{3x - 1}{x + 1}</span>, dominio <span
+class="math inline">\mathbb{R}\setminus\{-1\}</span>, è quoziente di
+funzioni affini, quindi continua. <span class="math inline">0</span> è
+nel dominio, perciò</p>
+<p><span class="math display">\lim_{x\to0} \frac{3x - 1}{x + 1} = f(0) =
+\frac{-1}{1} = -1</span></p>
+<p>Con la continuità basta calcolare il valore nel punto.</p>
+<hr />
+<h2 id="funzioni-lipschitziane">4. Funzioni lipschitziane</h2>
+<p><strong>I simboli del prof.</strong> <span class="math inline">f : A
+\to \mathbb{R}</span> è <strong>lipschitziana</strong> (da Rudolf
+Lipschitz, matematico tedesco) se esiste una costante <span
+class="math inline">M \ge 0</span> tale che</p>
+<p><span class="math display">|f(x_1) - f(x_2)| \le M\,|x_1 - x_2|
+\qquad \forall x_1, x_2 \in A</span></p>
+<p>Il prof insiste: leggere la definizione non basta, per capirla
+servono esempi e controesempi.</p>
+<p><strong>Le funzioni affini sono lipschitziane.</strong> Con <span
+class="math inline">f(x) = ax + b</span>:</p>
+<p><span class="math display">|f(x_1) - f(x_2)| = |a x_1 - a x_2| =
+|a|\,|x_1 - x_2|</span></p>
+<p>quindi va bene <span class="math inline">M = |a|</span>.</p>
+<p><strong><span class="math inline">x^2</span> non è lipschitziana su
+<span class="math inline">\mathbb{R}</span>.</strong> Con il prodotto
+notevole</p>
+<p><span class="math display">|x_1^2 - x_2^2| = |x_1 + x_2|\,|x_1 -
+x_2|</span></p>
+<p>Se esistesse <span class="math inline">M</span>, dividendo per <span
+class="math inline">|x_1 - x_2| \neq 0</span> avrei <span
+class="math inline">|x_1 + x_2| \le M</span> per ogni <span
+class="math inline">x_1 \neq x_2</span>. Prendendo <span
+class="math inline">x_2 = x_1 + 1</span>: <span
+class="math inline">|2x_1 + 1| \le M</span> per ogni <span
+class="math inline">x_1 \in \mathbb{R}</span>, impossibile perché <span
+class="math inline">|2x_1 + 1|</span> diventa grande quanto voglio.</p>
+<p><strong>L’idea geometrica.</strong> La distanza tra le immagini deve
+essere controllata dalla distanza tra i punti. Con <span
+class="math inline">x^2</span>, se tengo fissa la distanza tra <span
+class="math inline">x_1</span> e <span class="math inline">x_2</span> e
+sposto la coppia verso destra, la distanza tra <span
+class="math inline">f(x_1)</span> e <span
+class="math inline">f(x_2)</span> cresce senza limite; con una retta
+questo non succede.</p>
+<hr />
+<h2 id="le-lipschitziane-sono-continue">5. Le lipschitziane sono
+continue</h2>
+<p><strong>Dimostrazione.</strong> Sia <span class="math inline">x_0 \in
+A</span> e <span class="math inline">\varepsilon &gt; 0</span>. Per
+ipotesi</p>
+<p><span class="math display">|f(x) - f(x_0)| \le M\,|x - x_0| &lt;
+M\delta \quad \text{se } |x - x_0| &lt; \delta</span></p>
+<p>Basta che <span class="math inline">M\delta \le \varepsilon</span>:
+per esempio <span class="math inline">\delta = \varepsilon / M</span>.
+Allora vale la definizione di continuità in <span
+class="math inline">x_0</span>.</p>
+<p><strong>Osservazioni.</strong></p>
+<ul>
+<li>Anche una condizione come <span class="math inline">|f(x_1) -
+f(x_2)| \le M\sqrt{|x_1 - x_2|}</span> garantirebbe la continuità, ma è
+una condizione diversa (con esponente <span
+class="math inline">\frac12</span>), soddisfatta da altre funzioni.</li>
+<li>Le lipschitziane saranno importanti in Analisi 2, nello studio delle
+equazioni differenziali.</li>
+<li><strong>Inclusioni:</strong> funzioni affini <span
+class="math inline">\subsetneq</span> lipschitziane <span
+class="math inline">\subsetneq</span> continue. <span
+class="math inline">x^2</span> è continua ma non lipschitziana; <span
+class="math inline">\sin x</span> è lipschitziana ma non affine.</li>
+</ul>
+<hr />
+<h2 id="il-seno-è-lipschitziano-quindi-continuo">6. Il seno è
+lipschitziano (quindi continuo)</h2>
+<p><strong>Disuguaglianze fondamentali.</strong></p>
+<p><span class="math display">|\sin x| \le |x| \le |\tan x| \qquad
+\forall x \in \left(-\tfrac\pi2, \tfrac\pi2\right)</span></p>
+<ul>
+<li><strong>Per <span class="math inline">0 \le x &lt;
+\pi/2</span></strong>, sulla circonferenza di raggio 1: il seno è il
+cateto verticale del triangolo rettangolo, <span
+class="math inline">x</span> è la lunghezza dell’arco, la tangente è il
+segmento sulla retta tangente in <span class="math inline">(1,
+0)</span>. Dal disegno: cateto <span class="math inline">\le</span> arco
+<span class="math inline">\le</span> tangente. Lì seno, <span
+class="math inline">x</span> e tangente sono positivi, quindi valgono
+anche con i valori assoluti.</li>
+<li><strong>Per <span class="math inline">-\pi/2 &lt; x &lt;
+0</span></strong>: <span class="math inline">-x</span> sta in <span
+class="math inline">(0, \pi/2)</span>, e seno e tangente sono dispari,
+quindi <span class="math inline">|\sin(-x)| = |\sin x|</span>, <span
+class="math inline">|\tan(-x)| = |\tan x|</span>: si ritrova la stessa
+disuguaglianza.</li>
+<li>In realtà <span class="math inline">|\sin x| \le |x|</span> vale
+<strong>per ogni <span class="math inline">x \in
+\mathbb{R}</span></strong>: se <span class="math inline">|x| &gt; \pi/2
+&gt; 1</span>, basta che <span class="math inline">|\sin x| \le
+1</span>.</li>
+</ul>
+<p><strong>Dimostrazione.</strong> Con la formula di prostaferesi (si
+trova su ogni formulario):</p>
+<p><span class="math display">|\sin x - \sin y| = 2\left|\sin\frac{x -
+y}{2}\right| \left|\cos\frac{x + y}{2}\right| \le 2\,\frac{|x - y|}{2}
+\cdot 1 = |x - y|</span></p>
+<p>quindi il seno è lipschitziano con <span class="math inline">M =
+1</span>. Il coseno si tratta allo stesso modo con un’altra formula.</p>
+<hr />
+<h2 id="x2-su-un-intervallo-limitato">7. <span
+class="math inline">x^2</span> su un intervallo limitato</h2>
+<p>Su tutto <span class="math inline">\mathbb{R}</span> non è
+lipschitziana, ma su un <strong>intervallo limitato</strong> sì (anche
+molto grande): il problema nasceva spostando la coppia <span
+class="math inline">x_1, x_2</span> verso destra all’infinito. Se <span
+class="math inline">|x| \le c_1</span> e <span class="math inline">|y|
+\le c_2</span>, allora</p>
+<p><span class="math display">|x^2 - y^2| = |x + y|\,|x - y| \le (c_1 +
+c_2)\,|x - y|</span></p>
+<p>e <span class="math inline">M = c_1 + c_2</span> va bene.</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

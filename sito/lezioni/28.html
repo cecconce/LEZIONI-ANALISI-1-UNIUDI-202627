@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>28 LEZ UNIVERSITA&#x27; – Teorema del confronto, limite fondamentale del seno, limiti di funzioni composte, cambio di variabile</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-teorema-del-confronto-limite-fondamentale-del-seno-limiti-di-funzioni-composte-cambio-di-variabile">28
+LEZ UNIVERSITA’ – Teorema del confronto, limite fondamentale del seno,
+limiti di funzioni composte, cambio di variabile</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 06/11/2026, videolezioni ore
+8:30 (circa 1 h 4 min) e ore 9:45 (circa 34 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica; nella seconda parte il
+microfono era spento all’inizio e la trascrizione è a tratti poco
+leggibile)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li><span class="math inline">\frac{\sin n}{n} \to 0</span> per
+confronto</li>
+<li>Limite fondamentale <span class="math inline">\lim_{x\to0}
+\frac{\sin x}{x} = 1</span></li>
+<li>Conseguenze: <span class="math inline">\frac{\tan x}{x} \to 1</span>
+e <span class="math inline">\frac{1 - \cos x}{x^2} \to
+\frac12</span></li>
+<li>Teorema del confronto (dei carabinieri)</li>
+<li>Infinitesima per limitata: <span class="math inline">x \sin\frac1x
+\to 0</span></li>
+<li>Limite di una funzione composta: quando si può “sostituire”</li>
+<li>Cambio di variabile nei limiti: <span
+class="math inline">\frac{\arcsin x}{x}</span> e <span
+class="math inline">\frac{\sin 3x}{\tan 5x}</span></li>
+<li>Anticipo: limiti e successioni</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (calcolo dei
+limiti)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+06/11)</li>
+</ul>
+<hr />
+<h2 id="fracsin-nn">1. <span class="math inline">\frac{\sin
+n}{n}</span></h2>
+<p>Il denominatore va a <span class="math inline">+\infty</span>; di
+<span class="math inline">\sin n</span> non sappiamo bene cosa faccia
+(si dimostrerà più avanti che il limite non esiste: per ora “punto
+interrogativo”). Però di sicuro <span class="math inline">-1 \le \sin n
+\le 1</span>; dividendo per <span class="math inline">n &gt; 0</span> i
+versi restano:</p>
+<p><span class="math display">-\frac1n \le \frac{\sin n}{n} \le
+\frac1n</span></p>
+<p>Gli estremi tendono a <span class="math inline">0</span>, quindi
+anche la successione in mezzo: <span class="math inline">\frac{\sin
+n}{n} \to 0</span> <strong>per confronto</strong>.</p>
+<hr />
+<h2 id="il-limite-fondamentale">2. Il limite fondamentale</h2>
+<p><span class="math display">\lim_{x\to0} \frac{\sin x}{x} =
+1</span></p>
+<ul>
+<li>Il seno è continuo (lo abbiamo dimostrato: è lipschitziano), quindi
+<span class="math inline">\sin x \to \sin 0 = 0</span>: forma <span
+class="math inline">\frac00</span>.</li>
+<li><strong>Primo tentativo, fallito.</strong> Con <span
+class="math inline">-1 \le \sin x \le 1</span> e <span
+class="math inline">x &gt; 0</span>: <span class="math inline">-\frac1x
+\le \frac{\sin x}{x} \le \frac1x</span>. Ma gli estremi vanno a <span
+class="math inline">-\infty</span> e <span
+class="math inline">+\infty</span>: la funzione in mezzo potrebbe fare
+di tutto. Disuguaglianze vere ma inutili.</li>
+<li><strong>Secondo tentativo.</strong> Si usa <span
+class="math inline">|\sin x| \le |x| \le |\tan x|</span> su <span
+class="math inline">(-\pi/2, \pi/2)</span>. Dividendo per <span
+class="math inline">|\sin x| &gt; 0</span> (si può: per il limite in
+<span class="math inline">0</span> il punto <span
+class="math inline">0</span> non conta):</li>
+</ul>
+<p><span class="math display">1 \le \frac{|x|}{|\sin x|} \le
+\frac{1}{|\cos x|}</span></p>
+<p>Per <span class="math inline">x \to 0</span>, <span
+class="math inline">|\cos x| \to |\cos 0| = 1</span> (composizione di
+funzioni continue), quindi per confronto <span
+class="math inline">\frac{|x|}{|\sin x|} \to 1</span>.</p>
+<ul>
+<li><strong>Togliere i valori assoluti.</strong> Per <span
+class="math inline">x \to 0^+</span>: <span class="math inline">x &gt;
+0</span> e <span class="math inline">\sin x &gt; 0</span>, quindi <span
+class="math inline">\frac{\sin x}{x} = \frac{|\sin x|}{|x|} \to \frac11
+= 1</span> (è il reciproco). Per <span class="math inline">x \to
+0^-</span>: <span class="math inline">x = -|x|</span> e <span
+class="math inline">\sin x = -|\sin x|</span>, i due meno si
+semplificano e si ottiene ancora <span class="math inline">1</span>.
+Limiti destro e sinistro uguali: il limite è <span
+class="math inline">1</span>.</li>
+</ul>
+<p><strong>A cosa serve.</strong> È il primo di una tabella di
+<strong>limiti fondamentali</strong>: non vanno ridimostrati ogni volta
+negli esercizi, si usano come le formule. Anche i limiti già calcolati
+si possono aggiungere alla propria tabella.</p>
+<hr />
+<h2 id="conseguenze">3. Conseguenze</h2>
+<p><strong>Tangente.</strong></p>
+<p><span class="math display">\frac{\tan x}{x} = \frac{\sin x}{x} \cdot
+\frac{1}{\cos x} \to 1 \cdot \frac{1}{\cos 0} = 1</span></p>
+<p><strong>Uno meno coseno.</strong> <span class="math inline">\frac{1 -
+\cos x}{x^2}</span> è <span class="math inline">\frac00</span>.</p>
+<ul>
+<li>Moltiplicando e dividendo per <span class="math inline">1 + \cos
+x</span> (vicino a <span class="math inline">0</span> vale circa <span
+class="math inline">2</span>, quindi non si divide per <span
+class="math inline">0</span>) il numeratore diventa <span
+class="math inline">1 - \cos^2 x</span>: ancora <span
+class="math inline">\frac00</span>.</li>
+<li>Ma <span class="math inline">1 - \cos^2 x = \sin^2 x</span>
+(identità fondamentale), quindi</li>
+</ul>
+<p><span class="math display">\frac{1 - \cos x}{x^2} = \left(\frac{\sin
+x}{x}\right)^2 \cdot \frac{1}{1 + \cos x} \to 1 \cdot \frac12 =
+\frac12</span></p>
+<p>Anche questo va nella tabella.</p>
+<hr />
+<h2 id="teorema-del-confronto-dei-carabinieri">4. Teorema del confronto
+(dei carabinieri)</h2>
+<p><strong>Enunciato.</strong> Siano <span class="math inline">f, g, h :
+A \to \mathbb{R}</span>, <span class="math inline">x_0</span> di
+accumulazione per <span class="math inline">A</span>, e sia <span
+class="math inline">U</span> un intorno di <span
+class="math inline">x_0</span> tale che</p>
+<p><span class="math display">f(x) \le g(x) \le h(x) \qquad \forall x
+\in A \cap U,\ x \neq x_0</span></p>
+<p>(basta “vicino a <span class="math inline">x_0</span>”, e in <span
+class="math inline">x_0</span> non serve). Allora:</p>
+<ol type="1">
+<li>se esistono i tre limiti, <span class="math inline">\lim f \le \lim
+g \le \lim h</span>;</li>
+<li>se <span class="math inline">\lim g = -\infty</span>, allora <span
+class="math inline">\lim f = -\infty</span>;</li>
+<li>se <span class="math inline">\lim g = +\infty</span>, allora <span
+class="math inline">\lim h = +\infty</span>;</li>
+<li>se <span class="math inline">\lim f = \lim h = L</span>, allora
+anche <span class="math inline">\lim g = L</span>.</li>
+</ol>
+<p>Nei punti 2 e 3: chi sta sotto una funzione che va a <span
+class="math inline">-\infty</span> ci va anche lui, chi sta sopra una
+che va a <span class="math inline">+\infty</span> pure.</p>
+<p>Il prof non lo dimostra (risultato intuitivo, dimostrazione lunghetta
+con le definizioni: esercizio facoltativo). Il nome: <span
+class="math inline">f</span> e <span class="math inline">h</span> sono i
+due carabinieri, <span class="math inline">g</span> il malvivente che
+deve andare dove vanno loro.</p>
+<hr />
+<h2 id="infinitesima-per-limitata">5. Infinitesima per limitata</h2>
+<p><strong>Proposizione.</strong> Se <span class="math inline">f</span>
+e <span class="math inline">g</span> sono definite vicino a <span
+class="math inline">x_0</span> (anche <span class="math inline">x_0 =
+\pm\infty</span>), <span class="math inline">\lim_{x\to x_0} f(x) =
+0</span> e <span class="math inline">g</span> è limitata, allora</p>
+<p><span class="math display">\lim_{x\to x_0} f(x)\,g(x) = 0</span></p>
+<p><strong>Dimostrazione.</strong> Se <span class="math inline">|g| \le
+M</span>: <span class="math inline">0 \le |f g| \le M |f| \to 0</span>,
+e per i carabinieri <span class="math inline">|fg| \to 0</span>, quindi
+<span class="math inline">fg \to 0</span> (lemma della lezione 25).</p>
+<p><strong>Con i numeri.</strong> <span class="math inline">\lim_{x\to0}
+x \sin\frac1x</span>: per <span class="math inline">x \to 0^+</span>,
+<span class="math inline">\frac1x \to +\infty</span> e il seno oscilla,
+quindi <span class="math inline">\sin\frac1x</span> probabilmente non ha
+limite. Non importa: <span class="math inline">x \to 0</span> e <span
+class="math inline">\left|\sin\frac1x\right| \le 1</span>, quindi il
+limite è <span class="math inline">0</span>. Il prof lo rifà anche “a
+mano” con <span class="math inline">0 \le \left|x \sin\frac1x\right| \le
+|x|</span>; con la proposizione questi conti si risparmiano. La useremo
+quasi ogni giorno.</p>
+<hr />
+<h2 id="limite-di-una-funzione-composta">6. Limite di una funzione
+composta</h2>
+<p><strong>L’idea.</strong> Finora abbiamo ragionato così: in <span
+class="math inline">\sqrt{x + \sqrt x}</span> per <span
+class="math inline">x \to 1</span>, l’argomento tende a <span
+class="math inline">2</span> e la radice è continua, quindi il limite è
+<span class="math inline">\sqrt2</span>. È il limite di una funzione
+composta <span class="math inline">f(g(x))</span>.</p>
+<p><strong>Gli ingredienti.</strong> <span class="math inline">g : A \to
+B</span>, <span class="math inline">f : C \to \mathbb{R}</span> con
+<span class="math inline">B \subseteq C</span>, <span
+class="math inline">x_0</span> di accumulazione per <span
+class="math inline">A</span>, <span class="math inline">\lim_{x\to x_0}
+g(x) = y_0</span> (non necessariamente <span
+class="math inline">g(x_0)</span>: <span class="math inline">g</span>
+può non essere continua), <span class="math inline">y_0</span> di
+accumulazione per <span class="math inline">C</span> ed esiste <span
+class="math inline">\lim_{y\to y_0} f(y)</span>. La domanda è se</p>
+<p><span class="math display">\lim_{x\to x_0} f(g(x)) \overset{?}{=}
+\lim_{y\to y_0} f(y)</span></p>
+<p><strong>Controesempio.</strong> Se <span class="math inline">g</span>
+è <strong>costante</strong> <span class="math inline">= y_0</span> e
+<span class="math inline">f</span> <strong>non è continua</strong> in
+<span class="math inline">y_0</span>: a sinistra viene <span
+class="math inline">f(y_0)</span>, a destra un limite diverso da <span
+class="math inline">f(y_0)</span> (o che non esiste). L’uguaglianza
+fallisce.</p>
+<p><strong>Teorema.</strong> Con gli ingredienti sopra, l’uguaglianza
+vale se <strong><span class="math inline">f</span> è continua</strong>
+oppure <strong><span class="math inline">g</span> è invertibile</strong>
+(una funzione invertibile non può essere costante). Basta una delle due.
+Sulle slide c’è la dimostrazione con la definizione unificata (tre
+slide), non fatta in aula.</p>
+<p><strong>Conseguenza.</strong> Se <span class="math inline">f</span> e
+<span class="math inline">g</span> sono continue, <span
+class="math inline">\lim_{x\to x_0} f(g(x)) = f(g(x_0))</span>: la
+<strong>composizione di funzioni continue è continua</strong>, e per il
+limite basta sostituire.</p>
+<hr />
+<h2 id="cambio-di-variabile">7. Cambio di variabile</h2>
+<p><strong>L’idea.</strong> Nel limite di <span
+class="math inline">h(x)</span> si sostituisce <span
+class="math inline">x = q(y)</span> con <span
+class="math inline">q</span> invertibile (vicino al punto): si passa a
+un limite in una <strong>nuova variabile</strong> <span
+class="math inline">y</span> che tende a un <strong>nuovo punto</strong>
+<span class="math inline">y_0</span>, quello a cui tende <span
+class="math inline">q^{-1}(x)</span> quando <span class="math inline">x
+\to x_0</span>. È un caso del teorema precedente (con <span
+class="math inline">g</span> invertibile). In pratica è più semplice
+della teoria.</p>
+<p><strong>Esempio 1.</strong></p>
+<p><span class="math display">\lim_{x\to0} \frac{\arcsin
+x}{x}</span></p>
+<ul>
+<li>L’arcoseno è continuo (inversa di una funzione continua), <span
+class="math inline">\arcsin 0 = 0</span>: forma <span
+class="math inline">\frac00</span>.</li>
+<li>Pongo <span class="math inline">x = \sin y</span>, con il seno
+<strong>ristretto</strong> a <span class="math inline">[-\pi/2,
+\pi/2]</span> (lì è invertibile). Se <span class="math inline">x \to
+0</span>, <span class="math inline">y = \arcsin x \to 0</span>.</li>
+<li><span class="math inline">\arcsin(\sin y) = y</span>, quindi il
+limite diventa <span class="math inline">\lim_{y\to0} \frac{y}{\sin y} =
+1</span> (reciproco del limite fondamentale). Poiché <span
+class="math inline">y \to 0</span>, la restrizione non dà fastidio:
+conta solo cosa succede vicino a <span
+class="math inline">0</span>.</li>
+<li>Allo stesso modo si tratta <span class="math inline">\frac{\arctan
+x}{x}</span> (lasciato agli studenti).</li>
+</ul>
+<p><strong>Esempio 2.</strong></p>
+<p><span class="math display">\lim_{x\to0} \frac{\sin 3x}{\tan
+5x}</span></p>
+<ul>
+<li>Forma <span class="math inline">\frac00</span>. Scrivendo <span
+class="math inline">\tan 5x = \frac{\sin 5x}{\cos 5x}</span>, il fattore
+<span class="math inline">\cos 5x \to 1</span> non dà problemi: basta
+calcolare <span class="math inline">\lim \frac{\sin 3x}{\sin
+5x}</span>.</li>
+<li>Moltiplico e divido per <span class="math inline">3x</span> e per
+<span class="math inline">5x</span>:</li>
+</ul>
+<p><span class="math display">\frac{\sin 3x}{\sin 5x} = \frac{\sin
+3x}{3x} \cdot \frac{5x}{\sin 5x} \cdot \frac35</span></p>
+<ul>
+<li><span class="math inline">\frac{\sin 3x}{3x} \to 1</span> con il
+cambio <span class="math inline">y = 3x</span> (invertibile; se <span
+class="math inline">x \to 0</span> anche <span class="math inline">y \to
+0</span>). Il limite è <span class="math inline">\frac35</span>.</li>
+</ul>
+<p><strong>Attenzione.</strong> <span class="math inline">\frac{\sin
+3x}{x}</span> non tende a <span class="math inline">1</span> ma a <span
+class="math inline">3</span>: perché venga <span
+class="math inline">1</span> serve <strong>lo stesso argomento</strong>
+sopra e sotto.</p>
+<hr />
+<h2 id="anticipo-limiti-e-successioni">8. Anticipo: limiti e
+successioni</h2>
+<p><strong>L’idea.</strong> Se <span
+class="math inline">\lim_{x\to+\infty} f(x) = L</span> e prendo una
+qualunque successione <span class="math inline">x_n \to +\infty</span>
+di punti del dominio, allora <span class="math inline">f(x_n) \to
+L</span>. Lo stesso per <span class="math inline">x \to x_0</span>
+(anche con limite <span class="math inline">+\infty</span>).</p>
+<p><strong>Il teorema (da dimostrare la settimana dopo).</strong> Vale
+anche il viceversa:</p>
+<p><span class="math display">\lim_{x\to x_0} f(x) = L \iff \text{per
+ogni successione } x_n \to x_0 \text{ (nel dominio, } x_n \neq
+x_0\text{)},\ f(x_n) \to L</span></p>
+<p>(la condizione <span class="math inline">x_n \neq x_0</span> non è
+leggibile nella trascrizione, che qui è incerta). <strong>A cosa
+servirà:</strong> a dimostrare facilmente che certi limiti <strong>non
+esistono</strong>, come quelli lasciati finora con il punto
+interrogativo.</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>31 LEZ UNIVERSITA&#x27; – Limite di $\sqrt[n]{n}$, confronto tra infiniti e o piccolo, il numero $e$ di Eulero</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-limite-di-sqrtnn-confronto-tra-infiniti-e-o-piccolo-il-numero-e-di-eulero">31
+LEZ UNIVERSITA’ – Limite di <span
+class="math inline">\sqrt[n]{n}</span>, confronto tra infiniti e o
+piccolo, il numero <span class="math inline">e</span> di Eulero</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 11/11/2026, videolezioni ore
+8:31 (circa 57 min) e ore 9:40 (circa 44 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Limite fondamentale <span class="math inline">\sqrt[n]{n} \to
+1</span> (con il binomio di Newton)</li>
+<li><span class="math inline">\frac{\log n}{n} \to 0</span> e la
+continuità del logaritmo</li>
+<li>Confrontare due infiniti con il rapporto; il simbolo <span
+class="math inline">o</span> piccolo</li>
+<li><span class="math inline">\sqrt[n]{n^p} \to 1</span></li>
+<li><span class="math inline">\infty^0</span> e <span
+class="math inline">1^\infty</span> sono forme indeterminate</li>
+<li><span class="math inline">\sqrt[n]{2^n + 3^n} \to 3</span> per
+confronto</li>
+<li>La successione <span class="math inline">\left(1 +
+\frac1n\right)^n</span>: crescente e limitata</li>
+<li>Il numero <span class="math inline">e</span> di Eulero</li>
+<li>Come si valuta lo scritto: la scelta dei teoremi conta più dei
+calcoli</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (limiti di
+successioni, numero <span class="math inline">e</span>)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+11/11)</li>
+</ul>
+<hr />
+<h2 id="sqrtnn-to-1">1. <span class="math inline">\sqrt[n]{n} \to
+1</span></h2>
+<p><strong>Primi termini.</strong> <span class="math inline">a_n =
+n^{1/n}</span> (si parte da <span class="math inline">n = 1</span>):
+<span class="math inline">a_1 = 1</span>, <span class="math inline">a_2
+= \sqrt2</span>, <span class="math inline">a_3 = \sqrt[3]3</span>. Per
+vedere che <span class="math inline">\sqrt2 &lt; \sqrt[3]3</span>: elevo
+al quadrato e poi al cubo (funzioni crescenti sui positivi, quindi
+disuguaglianze equivalenti): <span class="math inline">2^3 &lt;
+3^2</span>, cioè <span class="math inline">8 &lt; 9</span>, vero.</p>
+<p><strong>Osservazione.</strong> <span class="math inline">n^{1/n} &gt;
+1</span> per <span class="math inline">n &gt; 1</span> (elevando alla
+<span class="math inline">n</span>: <span class="math inline">n &gt;
+1</span>). Quindi scrivo</p>
+<p><span class="math display">\sqrt[n]{n} = 1 + b_n, \qquad b_n &gt;
+0</span></p>
+<p>e basta dimostrare che <span class="math inline">b_n \to
+0</span>.</p>
+<p><strong>Il binomio.</strong> Elevando alla <span
+class="math inline">n</span>: <span class="math inline">n = (1 + b_n)^n
+= \sum_{k=0}^n \binom nk b_n^k = 1 + n b_n + \binom n2 b_n^2 +
+\dots</span> (tutti termini positivi).</p>
+<ul>
+<li><strong>Primo tentativo:</strong> tengo solo <span
+class="math inline">1 + n b_n</span>: <span class="math inline">0 &lt;
+b_n \le \frac{n - 1}{n} \to 1</span>. Non basta, servirebbe un estremo
+che va a <span class="math inline">0</span>.</li>
+<li><strong>Secondo tentativo:</strong> tengo il termine con <span
+class="math inline">k = 2</span>, con <span class="math inline">\binom
+n2 = \frac{n(n-1)}{2}</span>:</li>
+</ul>
+<p><span class="math display">n \ge \frac{n(n-1)}{2}\, b_n^2 \implies 0
+\le b_n^2 \le \frac{2}{n - 1} \to 0</span></p>
+<p>Per i carabinieri <span class="math inline">b_n^2 \to 0</span>, e per
+la continuità della radice <span class="math inline">b_n = \sqrt{b_n^2}
+\to 0</span>. Quindi <span class="math inline">\sqrt[n]{n} \to
+1</span>.</p>
+<p><strong>Sul metodo.</strong> Un’idea così difficilmente viene da sola
+la prima volta: va vista e capita. All’esame non si chiedono idee nuove,
+ma idee già usate; il “bagaglio di idee” serve per il futuro.</p>
+<hr />
+<h2 id="fraclog-nn-to-0">2. <span class="math inline">\frac{\log n}{n}
+\to 0</span></h2>
+<p>Usando <span class="math inline">\log x^\alpha = \alpha \log
+x</span>:</p>
+<p><span class="math display">\frac{\log n}{n} = \frac1n \log n =
+\log\left(n^{1/n}\right) \to \log 1 = 0</span></p>
+<p>perché <span class="math inline">n^{1/n} \to 1</span> e il
+<strong>logaritmo è continuo</strong> (è l’inversa dell’esponenziale,
+che è continua; la continuità dell’esponenziale non è stata dimostrata
+in aula, “si può fare ma è un po’ più complicato”). Che <span
+class="math inline">\log n \to +\infty</span> si verifica facilmente con
+la definizione.</p>
+<hr />
+<h2 id="confronto-tra-infiniti-e-o-piccolo">3. Confronto tra infiniti e
+<span class="math inline">o</span> piccolo</h2>
+<p><strong>L’idea.</strong> <span class="math inline">n</span> e <span
+class="math inline">\log n</span> vanno entrambi a <span
+class="math inline">+\infty</span>, ma il rapporto <span
+class="math inline">\frac{\log n}{n}</span> tende a <span
+class="math inline">0</span>: <span class="math inline">\log n</span> ci
+va <strong>più lentamente</strong>. Ribaltando, <span
+class="math inline">\frac{n}{\log n} \to +\infty</span>. Due infiniti si
+confrontano calcolando il <strong>limite del rapporto</strong>:</p>
+<ul>
+<li>se viene <span class="math inline">0</span> o <span
+class="math inline">+\infty</span>, uno dei due è di <strong>ordine
+superiore</strong>;</li>
+<li>se viene un numero (es. <span class="math inline">\frac{2n}{n} \to
+2</span>), i due infiniti in qualche modo si equivalgono.</li>
+</ul>
+<p><strong>I simboli del prof.</strong></p>
+<p><span class="math display">a_n = o(b_n) \quad (n \to \infty) \iff
+\lim_{n\to\infty} \frac{a_n}{b_n} = 0</span></p>
+<p>(si legge “<span class="math inline">a_n</span> è un <span
+class="math inline">o</span> piccolo di <span
+class="math inline">b_n</span>”). Esempio: <span
+class="math inline">\log n = o(n)</span>.</p>
+<hr />
+<h2 id="sqrtnnp-con-p-in-mathbbn">4. <span
+class="math inline">\sqrt[n]{n^p}</span> con <span class="math inline">p
+\in \mathbb{N}</span></h2>
+<p><span class="math inline">p = 0</span>: costante <span
+class="math inline">1</span>; <span class="math inline">p = 1</span>: il
+limite fondamentale. In generale</p>
+<p><span class="math display">\sqrt[n]{n^p} = \left(n^{1/n}\right)^p \to
+1^p = 1</span></p>
+<p>per la continuità della potenza <span
+class="math inline">x^p</span>.</p>
+<hr />
+<h2 id="forme-infty0-e-1infty">5. Forme <span
+class="math inline">\infty^0</span> e <span
+class="math inline">1^\infty</span></h2>
+<p>Con <span class="math inline">a = 2^{\log_2 a}</span> (esponenziale e
+logaritmo sono inverse):</p>
+<p><span class="math display">n^{1/n} = 2^{\frac1n \log_2 n}</span></p>
+<p>e all’esponente c’è <span class="math inline">0 \cdot \infty</span>,
+indeterminata. Quindi anche <strong><span
+class="math inline">\infty^0</span> è indeterminata</strong>: ogni forma
+<span class="math inline">0 \cdot \infty</span> si può trasformare in
+una <span class="math inline">\infty^0</span> e viceversa. Conferma:
+<span class="math inline">(2^n)^{1/n} = 2</span> è anch’essa <span
+class="math inline">\infty^0</span>, ma vale <span
+class="math inline">2</span>, non <span
+class="math inline">1</span>.</p>
+<p>Allo stesso modo <span class="math inline">\left(1 + \frac1n\right)^n
+= 2^{n \log_2(1 + 1/n)}</span> dà all’esponente <span
+class="math inline">\infty \cdot 0</span> (perché <span
+class="math inline">\log_2(1 + \frac1n) \to \log_2 1 = 0</span> per
+continuità): anche <strong><span class="math inline">1^\infty</span> è
+indeterminata</strong>.</p>
+<hr />
+<h2 id="sqrtn2n-3n">6. <span class="math inline">\sqrt[n]{2^n +
+3^n}</span></h2>
+<p>È <span class="math inline">\infty^0</span>. Con solo <span
+class="math inline">2^n</span> verrebbe <span
+class="math inline">2</span>, con solo <span
+class="math inline">3^n</span> verrebbe <span
+class="math inline">3</span>. Si cerca un confronto.</p>
+<ul>
+<li><strong>Primo tentativo:</strong> <span class="math inline">2^n +
+3^n \le 2 \cdot 3^n</span>, quindi <span
+class="math inline">\sqrt[n]{2^n + 3^n} \le 2^{1/n} \cdot 3 \to 2^0
+\cdot 3 = 3</span> (l’esponenziale <span class="math inline">2^x</span>
+è continuo). Ma con <span class="math inline">2^n + 3^n \ge 2 \cdot
+2^n</span> dal basso si ottiene <span class="math inline">2</span>:
+estremi diversi, non basta.</li>
+<li><strong>Secondo tentativo:</strong> <span class="math inline">2^n +
+3^n \ge 3^n</span>, quindi</li>
+</ul>
+<p><span class="math display">3 = \sqrt[n]{3^n} \le \sqrt[n]{2^n + 3^n}
+\le 2^{1/n} \cdot 3 \to 3</span></p>
+<p>e per i carabinieri il limite è <strong><span
+class="math inline">3</span></strong>.</p>
+<p><strong>Domanda in aula: perché la disuguaglianza si conserva con la
+radice?</strong> Perché <span class="math inline">x \mapsto x^{1/n} =
+\sqrt[n]x</span> è crescente sui positivi (è l’inversa di <span
+class="math inline">x^n</span> ristretta ai positivi; il grafico si
+ottiene riflettendo). Il prof incoraggia a chiedersi sempre il perché di
+passaggi fatti velocemente.</p>
+<p><strong>Generalizzazione (da fare):</strong> con <span
+class="math inline">0 \le a \le b</span>, <span
+class="math inline">\sqrt[n]{a^n + b^n} \to b</span>.</p>
+<hr />
+<h2 id="la-successione-left1-frac1nrightn">7. La successione <span
+class="math inline">\left(1 + \frac1n\right)^n</span></h2>
+<p>È una forma <span class="math inline">1^\infty</span>. Primi termini:
+<span class="math inline">a_1 = 2</span>, <span class="math inline">a_2
+= \left(\frac32\right)^2 = \frac94 &gt; 2</span>: sembra
+<strong>crescente</strong>.</p>
+<p><strong>Crescente.</strong> Con il binomio:</p>
+<p><span class="math display">a_n = \sum_{k=0}^n \binom nk
+\frac{1}{n^k}, \qquad a_{n+1} = \sum_{k=0}^{n+1} \binom{n+1}k
+\frac{1}{(n+1)^k}</span></p>
+<p><span class="math inline">a_{n+1}</span> ha un addendo positivo in
+più; basta mostrare che ogni addendo di <span
+class="math inline">a_n</span> è <span class="math inline">\le</span>
+del corrispondente di <span class="math inline">a_{n+1}</span>.
+Semplificando i fattoriali e distribuendo <span
+class="math inline">n^k</span> sui <span class="math inline">k</span>
+fattori del numeratore:</p>
+<p><span class="math display">\binom nk \frac{1}{n^k} = \frac{1}{k!}
+\cdot \frac{n}{n} \cdot \frac{n - 1}{n} \cdots \frac{n - k + 1}{n} =
+\frac{1}{k!}\left(1 - \frac1n\right)\left(1 -
+\frac2n\right)\cdots\left(1 - \frac{k-1}{n}\right)</span></p>
+<p>Ogni fattore <span class="math inline">1 - \frac jn</span> (con <span
+class="math inline">j &lt; k \le n</span>) è positivo; sostituendo <span
+class="math inline">n</span> con <span class="math inline">n + 1</span>
+al denominatore si toglie da <span class="math inline">1</span> una
+quantità più piccola, quindi ogni fattore <strong>cresce</strong>. Si
+ottiene esattamente l’addendo di <span
+class="math inline">a_{n+1}</span>. (In aula il prof si è confuso con i
+segni e ha ricostruito il passaggio con l’aiuto degli studenti: “succede
+anche a me”.)</p>
+<p><strong>Limitata.</strong> Ogni fattore <span class="math inline">1 -
+\frac jn</span> è <span class="math inline">\le 1</span>, quindi</p>
+<p><span class="math display">a_n \le \sum_{k=0}^n \frac{1}{k!} \le
+\sum_{k=0}^n \frac{1}{2^{k-1}} = 2\sum_{k=0}^n \left(\frac12\right)^k =
+2 \cdot \frac{1 - (1/2)^{n+1}}{1 - 1/2} \le 4</span></p>
+<p>usando <span class="math inline">k! \ge 2^{k-1}</span> (verificata
+per <span class="math inline">k = 0, \dots, 3</span>; il passo induttivo
+è per esercizio) e la somma geometrica <span
+class="math inline">\sum_{k=0}^n a^k = \frac{1 - a^{n+1}}{1 - a}</span>.
+Isolando il termine <span class="math inline">k = 0</span> dalla somma
+(trucco sulle slide) si ottiene la stima migliore <span
+class="math inline">a_n &lt; 3</span>.</p>
+<hr />
+<h2 id="il-numero-e">8. Il numero <span
+class="math inline">e</span></h2>
+<p>Per il teorema sulle successioni monotone (va <strong>citato</strong>
+quando si usa) il limite esiste; essendo la successione crescente da
+<span class="math inline">2</span> e limitata, è finito:</p>
+<p><span class="math display">e := \lim_{n\to\infty} \left(1 +
+\frac1n\right)^n, \qquad 2 &lt; e \le 3</span></p>
+<p>(con la stima fine, <span class="math inline">e \le 3</span>; con
+quella fatta in aula, <span class="math inline">e \le 4</span>). Si
+chiama <strong>numero di Eulero</strong>. Più avanti, con strumenti
+nuovi, si dimostrerà che è <strong>irrazionale</strong>: non c’è una
+frazione che lo rappresenti, per questo si indica con una lettera.</p>
+<hr />
+<h2 id="come-si-valuta-lo-scritto">9. Come si valuta lo scritto</h2>
+<p>Il prof valuta la capacità di <strong>scegliere e usare i
+teoremi</strong> del corso (la “cassetta degli attrezzi”: capire se
+serve la pinzetta o il cacciavite), non l’abilità di calcolo: il
+risultato numerico finale non è ciò che conta, e un errore di calcolo a
+volte non toglie punti. Per questo conviene <strong>scrivere sempre
+quale teorema si sta usando</strong>.</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

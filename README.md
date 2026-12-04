@@ -32,6 +32,14 @@ Si aggiorna ogni domenica alle 20:17 con l'attività «Aggiornamento Analisi 1»
 | 22 | 28/10/2026 | Parte interna e frontiera, limiti per $x \to +\infty$ *(dalla videolezione, non ancora studiata)* | [22 LEZ UNIVERSITA'](<22%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 23 | 30/10/2026 | Unicità del limite, successioni, convergenti ⇒ limitate *(dalla videolezione, non ancora studiata)* | [23 LEZ UNIVERSITA'](<23%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 24 | 02/11/2026 | Successioni monotone, limiti per $x \to -\infty$ e al finito, definizione unificata di limite *(dalla videolezione, non ancora studiata)* | [24 LEZ UNIVERSITA'](<24%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 25 | 03/11/2026 | Limiti destro e sinistro, funzioni monotone, permanenza del segno, algebra dei limiti e forme indeterminate *(dalla videolezione, non ancora studiata)* | [25 LEZ UNIVERSITA'](<25%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 26 | 04/11/2026 | Funzioni continue, funzioni lipschitziane, continuità del seno *(dalla videolezione, non ancora studiata)* | [26 LEZ UNIVERSITA'](<26%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 27 | 05/11/2026 | Esercizi sui limiti in forma indeterminata *(dalla videolezione, non ancora studiata)* | [27 LEZ UNIVERSITA'](<27%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 28 | 06/11/2026 | Teorema del confronto, limite fondamentale $\frac{\sin x}{x}$, limiti di funzioni composte, cambio di variabile *(dalla videolezione, non ancora studiata)* | [28 LEZ UNIVERSITA'](<28%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 29 | 09/11/2026 | Limiti di funzioni mediante successioni, sottosuccessioni, limite di $\alpha^n$ *(dalla videolezione, non ancora studiata)* | [29 LEZ UNIVERSITA'](<29%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 30 | 10/11/2026 | $\sin n$ non ha limite, successioni definite per induzione *(dalla videolezione, non ancora studiata)* | [30 LEZ UNIVERSITA'](<30%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 31 | 11/11/2026 | Limite di $\sqrt[n]{n}$, confronto tra infiniti e o piccolo, il numero $e$ di Eulero *(dalla videolezione, non ancora studiata)* | [31 LEZ UNIVERSITA'](<31%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 32 | 12/11/2026 | Limite inferiore e superiore di una successione, criterio della radice *(dalla videolezione, non ancora studiata)* | [32 LEZ UNIVERSITA'](<32%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 
 ## Calendario ufficiale del corso (registro del prof. Freddi)
 Dal registro delle lezioni del 24/11/2026: 38 lezioni, 75 ore svolte su 96 previste. Gli argomenti sono riassunti dal registro. L'ultima colonna dice in quale cartella di questo repository l'ho studiata (vuota = ancora da studiare).
@@ -60,14 +68,14 @@ Dal registro delle lezioni del 24/11/2026: 38 lezioni, 75 ore svolte su 96 previ
 | 20 | 28/10/2026 | 2 | Parte interna, frontiera, limiti per x → +∞ | 22 |
 | 21 | 30/10/2026 | 2 | Unicità del limite, limite di una successione, limitatezza delle successioni convergenti | 23 |
 | 22 | 02/11/2026 | 2 | Limiti di successioni monotone, limiti per x → −∞, limiti al finito, definizione unificata di limite | 24 |
-| 23 | 03/11/2026 | 2 | Limiti destro e sinistro, limiti di funzioni monotone, permanenza del segno, calcolo dei limiti |  |
-| 24 | 04/11/2026 | 2 | Funzione continua in un punto, funzioni lipschitziane e loro continuità, continuità del seno |  |
-| 25 | 05/11/2026 | 1 | Esercizi sui limiti in forma indeterminata |  |
-| 26 | 06/11/2026 | 2 | Teorema del confronto, limiti di funzioni composte, cambio di variabile nei limiti |  |
-| 27 | 09/11/2026 | 2 | Limiti di funzioni mediante successioni, sottosuccessioni |  |
-| 28 | 10/11/2026 | 2 | Successioni definite per induzione |  |
-| 29 | 11/11/2026 | 2 | Limite di ⁿ√n, o piccolo, il numero e di Eulero |  |
-| 30 | 12/11/2026 | 1 | Limite inferiore e superiore di una successione, criterio della radice per le successioni |  |
+| 23 | 03/11/2026 | 2 | Limiti destro e sinistro, limiti di funzioni monotone, permanenza del segno, calcolo dei limiti | 25 |
+| 24 | 04/11/2026 | 2 | Funzione continua in un punto, funzioni lipschitziane e loro continuità, continuità del seno | 26 |
+| 25 | 05/11/2026 | 1 | Esercizi sui limiti in forma indeterminata | 27 |
+| 26 | 06/11/2026 | 2 | Teorema del confronto, limiti di funzioni composte, cambio di variabile nei limiti | 28 |
+| 27 | 09/11/2026 | 2 | Limiti di funzioni mediante successioni, sottosuccessioni | 29 |
+| 28 | 10/11/2026 | 2 | Successioni definite per induzione | 30 |
+| 29 | 11/11/2026 | 2 | Limite di ⁿ√n, o piccolo, il numero e di Eulero | 31 |
+| 30 | 12/11/2026 | 1 | Limite inferiore e superiore di una successione, criterio della radice per le successioni | 32 |
 | 31 | 13/11/2026 | 2 | Limiti fondamentali |  |
 | 32 | 16/11/2026 | 2 | Teorema degli zeri, teorema di Bolzano-Weierstrass |  |
 | 33 | 17/11/2026 | 2 | Teorema di Weierstrass, funzioni uniformemente continue, teorema di Heine-Cantor |  |
@@ -77,4 +85,4 @@ Dal registro delle lezioni del 24/11/2026: 38 lezioni, 75 ore svolte su 96 previ
 | 37 | 23/11/2026 | 2 | Esempi di equazioni differenziali, criterio di monotonia, teoremi di de l'Hôpital, approssimazione del grafico |  |
 | 38 | 24/11/2026 | 2 | Approssimazione del grafico, teorema di Taylor, simboli di Landau, irrazionalità di e, calcolo approssimato |  |
 
-Ultimo aggiornamento: 2026-12-03
+Ultimo aggiornamento: 2026-12-04

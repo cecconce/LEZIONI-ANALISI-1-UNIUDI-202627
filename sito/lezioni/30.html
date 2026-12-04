@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>30 LEZ UNIVERSITA&#x27; – $\sin n$ non ha limite, successioni definite per induzione</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-sin-n-non-ha-limite-successioni-definite-per-induzione">30
+LEZ UNIVERSITA’ – <span class="math inline">\sin n</span> non ha limite,
+successioni definite per induzione</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 10/11/2026, videolezione ore
+8:31 (circa 1 h 35 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Esercizio: le successioni <span class="math inline">\sin n</span> e
+<span class="math inline">\cos n</span> non hanno limite</li>
+<li>Successioni definite per induzione: <span class="math inline">a_1 =
+\alpha</span>, <span class="math inline">a_{n+1} = f(a_n)</span></li>
+<li>Esempi già visti: potenze <span class="math inline">\alpha^n</span>
+e fattoriale</li>
+<li>Quando la definizione “non è buona”: il dominio di <span
+class="math inline">f</span></li>
+<li>Esercizio guidato: <span class="math inline">a_1 = 0</span>, <span
+class="math inline">a_{n+1} = \sqrt{2 + a_n}</span> (limite <span
+class="math inline">2</span>)</li>
+<li>Schema di risoluzione per le successioni per induzione</li>
+<li>Monotonia “per via diretta”: <span class="math inline">a_{n+1} =
+\frac{a_n(2 + 3a_n)}{4(a_n + 1)}</span></li>
+<li>Trovare la formula esplicita: <span class="math inline">a_n =
+(\alpha + 1)^{n!} + \frac1n</span></li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (successioni
+definite per induzione, con altri esercizi)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+10/11)</li>
+</ul>
+<hr />
+<h2 id="sin-n-non-ha-limite">1. <span class="math inline">\sin n</span>
+non ha limite</h2>
+<p><strong>Il problema.</strong> Il grafico di <span
+class="math inline">\sin n</span> è fatto di punti sul grafico del seno
+in corrispondenza dei naturali: non sono disposti in modo periodico (il
+periodo è <span class="math inline">2\pi</span>, irrazionale), quindi
+non si trovano facilmente due sottosuccessioni con limiti diversi.</p>
+<p><strong>Le identità</strong> (da dimostrare per esercizio con le
+formule di trigonometria):</p>
+<p><span class="math display">\sin(n+1) - \sin(n-1) = 2\cos n \sin 1,
+\qquad \cos(n+1) - \cos(n-1) = -2\sin n \sin 1</span></p>
+<p><strong>Dimostrazione per assurdo.</strong> Suppongo <span
+class="math inline">\sin n \to L</span>; poiché <span
+class="math inline">-1 \le \sin n \le 1</span>, <span
+class="math inline">L \in \mathbb{R}</span>.</p>
+<ul>
+<li><span class="math inline">\sin(n+1)</span> e <span
+class="math inline">\sin(n-1)</span> tendono anche loro a <span
+class="math inline">L</span>: la prima è una sottosuccessione (salto il
+primo termine), la seconda differisce solo nei primi due termini.
+Attenzione: non basta dire “<span class="math inline">n + 1 \to
+\infty</span>” (anche <span class="math inline">n\pi \to \infty</span>,
+ma <span class="math inline">\sin(n\pi) = 0</span>).</li>
+<li>Dalla prima identità: <span class="math inline">2\cos n \sin 1 \to L
+- L = 0</span>, e siccome <span class="math inline">2\sin 1 \neq
+0</span>, <span class="math inline">\cos n \to 0</span>.</li>
+<li>Allo stesso modo dalla seconda identità: <span
+class="math inline">\sin n \to 0</span>, cioè <span
+class="math inline">L = 0</span>.</li>
+<li>Ma allora <span class="math inline">\sin^2 n + \cos^2 n \to
+0</span>, mentre vale sempre <span class="math inline">1</span>: si
+otterrebbe <span class="math inline">0 = 1</span>, vietato dagli
+assiomi.</li>
+</ul>
+<p>Allo stesso modo <span class="math inline">\cos n</span> non ha
+limite.</p>
+<hr />
+<h2 id="successioni-definite-per-induzione">2. Successioni definite per
+induzione</h2>
+<p><strong>I simboli del prof.</strong></p>
+<p><span class="math display">a_1 = \alpha, \qquad a_{n+1} =
+f(a_n)</span></p>
+<p>(si può partire da <span class="math inline">a_0</span> o da
+qualunque indice). Noto un termine, la regola dà il successivo: <span
+class="math inline">a_2 = f(\alpha)</span>, <span
+class="math inline">a_3 = f(f(\alpha))</span>, …</p>
+<p><strong>Esempi già visti.</strong></p>
+<ul>
+<li><strong>Potenze:</strong> <span class="math inline">a_0 = 1</span>,
+<span class="math inline">a_{n+1} = a_n \cdot \alpha</span> dà <span
+class="math inline">a_n = \alpha^n</span>; qui <span
+class="math inline">f(x) = \alpha x</span>, con dominio <span
+class="math inline">\mathbb{R}</span>.</li>
+<li><strong>Fattoriale:</strong> <span class="math inline">0! =
+1</span>, <span class="math inline">(n+1)! = n! \cdot (n+1)</span>. Qui
+<span class="math inline">f</span> dipende anche da <span
+class="math inline">n</span>: <span class="math inline">f(n, x) =
+(n+1)x</span>, definita su <span class="math inline">\mathbb{N} \times
+\mathbb{R}</span>.</li>
+</ul>
+<p><strong>Attenzione al dominio.</strong> Con <span
+class="math inline">a_1 = 0</span> e <span class="math inline">a_{n+1} =
+\sqrt{1 - 2a_n}</span>: <span class="math inline">a_2 = 1</span>, <span
+class="math inline">a_3 = \sqrt{-1}</span>, che non è un numero reale.
+Il dominio di <span class="math inline">f(x) = \sqrt{1 - 2x}</span> è
+<span class="math inline">(-\infty, \frac12]</span> e <span
+class="math inline">a_2 = 1</span> ne esce: ci si ferma. Con il
+logaritmo o con una divisione per <span class="math inline">0</span>
+andrebbe ancora peggio. Si dice che la definizione <strong>non è
+buona</strong>.</p>
+<p><strong>Prima cosa da fare:</strong> verificare che la successione
+sia <strong>ben definita</strong>, cioè <span class="math inline">a_n
+\in \operatorname{dom} f</span> per ogni <span
+class="math inline">n</span>.</p>
+<hr />
+<h2 id="esercizio-guidato-a_1-0-a_n1-sqrt2-a_n">3. Esercizio guidato:
+<span class="math inline">a_1 = 0</span>, <span
+class="math inline">a_{n+1} = \sqrt{2 + a_n}</span></h2>
+<p><strong>Ben definita.</strong> <span class="math inline">f(x) =
+\sqrt{2 + x}</span> ha dominio <span class="math inline">[-2,
++\infty)</span>. Per induzione <span class="math inline">a_n \ge
+-2</span> per ogni <span class="math inline">n</span>: <span
+class="math inline">a_1 = 0 \ge -2</span>; se <span
+class="math inline">a_n \ge -2</span>, allora <span
+class="math inline">a_{n+1} = \sqrt{2 + a_n} \ge \sqrt{0} = 0 \ge
+-2</span> (la radice è crescente).</p>
+<p><strong>Primi termini.</strong> <span class="math inline">a_1 =
+0</span>, <span class="math inline">a_2 = \sqrt2</span>, <span
+class="math inline">a_3 = \sqrt{2 + \sqrt2}</span>, <span
+class="math inline">a_4 = \sqrt{2 + \sqrt{2 + \sqrt2}}</span>: sembra
+<strong>crescente</strong> (“sembra”: ho guardato solo i primi
+termini).</p>
+<p><strong>Monotonia (per induzione).</strong> Tesi: <span
+class="math inline">a_n \le a_{n+1}</span> per ogni <span
+class="math inline">n</span>.</p>
+<ul>
+<li>Passo base: <span class="math inline">a_1 = 0 &lt; \sqrt2 =
+a_2</span>.</li>
+<li>Passo induttivo: se <span class="math inline">a_n \le
+a_{n+1}</span>, allora <span class="math inline">a_{n+1} = \sqrt{2 +
+a_n} \le \sqrt{2 + a_{n+1}} = a_{n+2}</span> (radice crescente).</li>
+</ul>
+<p>Funziona anche con la disuguaglianza stretta. Il consiglio: non
+cancellare le proprietà già dimostrate, possono servire dopo.</p>
+<p><strong>Esistenza del limite.</strong> È monotona, quindi per il
+teorema sulle successioni monotone esiste <span class="math inline">L =
+\sup_n a_n \in \overline{\mathbb{R}}</span>. Si può restringere: <span
+class="math inline">a_n \ge -2</span> dà <span class="math inline">L \ge
+-2</span>; partendo da <span class="math inline">a_1 = 0</span> e
+crescendo, <span class="math inline">L \ge 0</span>.</p>
+<p><strong>Passare al limite nella regola.</strong> Se <span
+class="math inline">a_n \to L</span>, anche <span
+class="math inline">a_{n+1} \to L</span> (sottosuccessione), mentre
+<span class="math inline">\sqrt{2 + a_n} \to \sqrt{2 + L}</span> per la
+<strong>continuità</strong> di <span class="math inline">f</span> (con
+la convenzione <span class="math inline">\sqrt{2 + \infty} =
++\infty</span> se <span class="math inline">L = +\infty</span>). Per
+l’unicità del limite:</p>
+<p><span class="math display">L = \sqrt{2 + L}, \qquad L \in [0,
++\infty]</span></p>
+<p>Per <span class="math inline">L \ge 0</span> equivale a <span
+class="math inline">L^2 - L - 2 = 0</span>: <span
+class="math inline">\Delta = 9</span>, soluzioni <span
+class="math inline">L = -1</span> (scartata) e <span
+class="math inline">L = 2</span>. In più <span class="math inline">L =
++\infty</span> soddisfa l’equazione. Quindi <strong><span
+class="math inline">L = 2</span> oppure <span class="math inline">L =
++\infty</span></strong>.</p>
+<p><strong>Escludere <span class="math inline">+\infty</span>.</strong>
+Se <span class="math inline">a_n \le 2</span> per ogni <span
+class="math inline">n</span>, il limite non può essere <span
+class="math inline">+\infty</span>. Per induzione: <span
+class="math inline">a_1 = 0 \le 2</span>; se <span
+class="math inline">a_n \le 2</span>, <span class="math inline">a_{n+1}
+\le \sqrt{2 + 2} = 2</span>. Quindi</p>
+<p><span class="math display">\lim_{n\to\infty} a_n = 2</span></p>
+<p>(nella trascrizione a un certo punto il prof dice “più infinito”, ma
+dal ragionamento il limite è <span class="math inline">2</span>).</p>
+<hr />
+<h2 id="schema-di-risoluzione">4. Schema di risoluzione</h2>
+<ol type="1">
+<li>Calcolare alcuni termini per farsi un’idea.</li>
+<li>Dimostrare che la successione è <strong>ben definita</strong>.</li>
+<li><strong>Congetturare</strong> l’andamento (crescente, decrescente,
+non monotona).</li>
+<li>Dimostrare la monotonia <strong>per induzione</strong> o <strong>per
+via diretta</strong>.</li>
+<li>Applicare il teorema sulle successioni monotone: il limite <span
+class="math inline">L</span> esiste.</li>
+<li><strong>Passare al limite</strong> nella regola: <span
+class="math inline">L</span> deve soddisfare un’equazione; trovare tutti
+i valori possibili (finiti e infiniti).</li>
+<li>Con altre proprietà della successione <strong>escludere</strong> i
+valori sbagliati finché ne resta uno.</li>
+</ol>
+<p><strong>Consiglio d’esame.</strong> Gli esercizi dello scritto sono
+sempre di 6-7 tipi: conviene prepararsi uno schema per ciascuno (come
+per lo studio di funzione). Secondo il prof chi non passa lo scritto
+spesso non ha fatto nemmeno questo.</p>
+<hr />
+<h2 id="monotonia-per-via-diretta">5. Monotonia per via diretta</h2>
+<p><span class="math display">a_1 = 1, \qquad a_{n+1} = \frac{a_n(2 +
+3a_n)}{4(a_n + 1)}</span></p>
+<p>(la formula è ricostruita dai calcoli fatti in aula: <span
+class="math inline">a_2 = \frac58</span> e il dominio <span
+class="math inline">\mathbb{R}\setminus\{-1\}</span>.)</p>
+<ul>
+<li><strong>Ben definita:</strong> serve <span class="math inline">a_n
+\neq -1</span>. Per induzione (il prof la fa “a mente”) <span
+class="math inline">a_n &gt; 0</span> per ogni <span
+class="math inline">n</span>: partendo da un numero positivo, la regola
+dà ancora un numero positivo.</li>
+<li><strong>Primi termini:</strong> <span class="math inline">a_1 =
+1</span>, <span class="math inline">a_2 = \frac58 &lt; a_1</span>:
+sembra <strong>decrescente</strong>.</li>
+<li><strong>Via diretta.</strong> Scrivo la tesi sostituendo la regola e
+semplifico con passaggi equivalenti (posso dividere per <span
+class="math inline">a_n &gt; 0</span> e moltiplicare per <span
+class="math inline">4(a_n + 1) &gt; 0</span>):</li>
+</ul>
+<p><span class="math display">a_n \ge a_{n+1} \iff 1 \ge \frac{2 +
+3a_n}{4(a_n + 1)} \iff 4a_n + 4 \ge 2 + 3a_n \iff a_n \ge -2</span></p>
+<p>L’ultima è vera perché <span class="math inline">a_n &gt; 0</span>.
+L’induzione è “nascosta” nella dimostrazione di <span
+class="math inline">a_n &gt; 0</span>, già fatta.</p>
+<p>Il resto (limite <span class="math inline">L</span>, equazione,
+esclusione) è lasciato agli studenti.</p>
+<hr />
+<h2 id="trovare-la-formula-esplicita">6. Trovare la formula
+esplicita</h2>
+<p><span class="math display">a_1 = \alpha + 2, \quad \alpha \ge 0,
+\qquad a_{n+1} = \left(a_n - \tfrac1n\right)^{n+1} +
+\tfrac{1}{n+1}</span></p>
+<p>(regola ricostruita dai termini calcolati in aula.)</p>
+<ul>
+<li><span class="math inline">a_2 = (\alpha + 1)^2 + \frac12</span>,
+<span class="math inline">a_3 = (\alpha + 1)^6 + \frac13</span>, <span
+class="math inline">a_4 = (\alpha + 1)^{24} + \frac14</span>: gli
+esponenti sono <span class="math inline">2!, 3!, 4!</span>.</li>
+<li><strong>Congettura:</strong> <span class="math inline">a_n = (\alpha
++ 1)^{n!} + \frac1n</span>, da dimostrare per induzione (passo base già
+fatto).</li>
+<li>Allora il limite si calcola direttamente:</li>
+</ul>
+<p><span class="math display">\lim_{n\to\infty} a_n = \begin{cases}
++\infty &amp; \alpha &gt; 0 \ \ (\text{base} &gt; 1,\ n! \to +\infty) \\
+1 &amp; \alpha = 0 \end{cases}</span></p>
+<p><strong>L’idea.</strong> A volte conviene trasformare una successione
+definita per induzione in una definita esplicitamente.</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

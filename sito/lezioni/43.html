@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>43 LEZ UNIVERSITA&#x27; – Schema dello studio di funzione, integrale di Riemann, funzione di Dirichlet, integrabilità delle funzioni monotone</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-schema-dello-studio-di-funzione-integrale-di-riemann-funzione-di-dirichlet-integrabilità-delle-funzioni-monotone">43
+LEZ UNIVERSITA’ – Schema dello studio di funzione, integrale di Riemann,
+funzione di Dirichlet, integrabilità delle funzioni monotone</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 27/11/2026, videolezioni ore
+8:34 (1 h 2 min) e ore 9:46 (33 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Schema per lo studio del grafico di una funzione</li>
+<li>Da dove nasce il calcolo integrale</li>
+<li>Sottografico (trapezoide, rettangoloide)</li>
+<li>Partizioni, somme inferiori e superiori</li>
+<li>Integrale inferiore e superiore, integrale di Riemann</li>
+<li>La funzione di Dirichlet non è integrabile</li>
+<li>Notazione: <span class="math inline">dx</span> e variabile muta</li>
+<li>Significato geometrico se <span class="math inline">f</span> cambia
+segno</li>
+<li>Condizione di integrabilità di Riemann</li>
+<li>Le funzioni monotone (e le continue) sono integrabili</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (studio del grafico,
+integrale di Riemann)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+27/11)</li>
+</ul>
+<hr />
+<h2 id="studio-del-grafico-lo-schema">1. Studio del grafico: lo
+schema</h2>
+<ol type="1">
+<li><strong>Dominio</strong> dalla legge.</li>
+<li><strong>Simmetrie e periodicità:</strong> se è pari o dispari basta
+studiarla per <span class="math inline">x \ge 0</span>; se è periodica
+basta un intervallo lungo un periodo.</li>
+<li><strong>Continuità e derivabilità.</strong></li>
+<li><strong>Limiti</strong> agli estremi di ciascun intervallo del
+dominio (anche da destra e da sinistra nei punti esclusi).</li>
+<li><strong>Derivata prima:</strong> crescenza e decrescenza.</li>
+<li><strong>Derivata seconda:</strong> convessità e concavità.</li>
+<li>Mettere tutto nello schema e disegnare il grafico.</li>
+</ol>
+<p>Esempio dalle slide: una <span class="math inline">g</span> con
+dominio <span class="math inline">\mathbb{R} \setminus \{-1\}</span>,
+derivata sempre positiva. Attenzione: è crescente <strong>su ciascuno
+dei due intervalli</strong>, non su tutto il dominio (che è spezzato).
+Altri studi di funzione il prof li farà dopo gli integrali, con funzioni
+la cui legge contiene un integrale.</p>
+<hr />
+<h2 id="da-dove-nasce">2. Da dove nasce</h2>
+<p>Dal calcolo di aree e volumi (1500-1600). Pascal (1653, <em>Sur
+l’équilibre des liqueurs</em>) voleva calcolare il volume delle botti.
+Poi Cauchy, Riemann; Lebesgue (1900) diede la definizione più moderna e
+generale. Nel corso si usa quella di <strong>Riemann</strong>, più
+semplice, che nella quasi totalità dei casi coincide con quella di
+Lebesgue (che si incontra solo in percorsi molto teorici, dal
+secondo-terzo anno). Gli integrali servono anche per le equazioni
+differenziali e per problemi di ottimizzazione e controllo.</p>
+<hr />
+<h2 id="sottografico">3. Sottografico</h2>
+<p>Sia <span class="math inline">f : [a, b] \to \mathbb{R}</span> con
+<span class="math inline">f \ge 0</span>. Il
+<strong>sottografico</strong> (o <strong>trapezoide</strong>, o
+<strong>rettangoloide</strong>) è</p>
+<p><span class="math display">T = \{(x, y) \in \mathbb{R}^2 : a \le x
+\le b,\ 0 \le y \le f(x)\}</span></p>
+<p>Attenzione: alcuni libri chiamano “sottografico” anche tutto ciò che
+sta sotto il grafico, fino a <span class="math inline">-\infty</span>;
+per questo si usano gli altri nomi. Se <span class="math inline">f(x) =
+x</span> il trapezoide è un vero trapezio; se <span
+class="math inline">f</span> è costante è un rettangolo; per <span
+class="math inline">x^2 + 1</span> l’area non si calcola con la
+geometria elementare.</p>
+<hr />
+<h2 id="partizioni-e-somme">4. Partizioni e somme</h2>
+<p><strong>L’idea.</strong> Divido <span class="math inline">[a,
+b]</span> in pezzi e su ciascuno costruisco il rettangolo più alto che
+sta dentro il sottografico: la somma delle aree approssima l’area
+<strong>per difetto</strong>. Con i rettangoli che contengono il grafico
+la approssimo <strong>per eccesso</strong>. L’altezza giusta non è <span
+class="math inline">f(x_{i-1})</span> (vale solo se <span
+class="math inline">f</span> cresce) e nemmeno il minimo (può non
+esistere): si usa l’<strong>inf</strong> (e il <strong>sup</strong>),
+che esistono sempre.</p>
+<p><strong>I simboli del prof.</strong></p>
+<ul>
+<li>Una <strong>partizione</strong> di <span class="math inline">[a,
+b]</span> è un insieme <strong>finito</strong> di punti <span
+class="math inline">P = \{x_0, x_1, \dots, x_n\}</span> con <span
+class="math inline">a = x_0 &lt; x_1 &lt; \dots &lt; x_n = b</span>.
+Allora <span class="math inline">[a, b] = \bigcup_{i=1}^{n} [x_{i-1},
+x_i]</span>.</li>
+<li><span class="math inline">\Pi([a, b])</span> = insieme di tutte le
+partizioni di <span class="math inline">[a, b]</span> (sono
+infinite).</li>
+<li>Sia <span class="math inline">f</span> <strong>limitata</strong> su
+<span class="math inline">[a, b]</span> chiuso e limitato (altrimenti il
+sottografico sarebbe illimitato: casi rimandati a dopo).</li>
+</ul>
+<p><span class="math display">s(P) = \sum_{i=1}^{n} (x_i - x_{i-1})
+\inf_{[x_{i-1}, x_i]} f \quad \text{(somme inferiori)}, \qquad S(P) =
+\sum_{i=1}^{n} (x_i - x_{i-1}) \sup_{[x_{i-1}, x_i]} f \quad
+\text{(somme superiori)}</span></p>
+<p>Plurale perché ce n’è una per ogni partizione. Aggiungendo punti, le
+somme inferiori crescono e le superiori calano.</p>
+<hr />
+<h2 id="integrale-di-riemann">5. Integrale di Riemann</h2>
+<p>La migliore approssimazione per difetto è la più grande; il massimo
+può non esistere, quindi si prende il sup:</p>
+<p><span class="math display">\underline{\int_a^b} f = \sup_{P \in
+\Pi([a,b])} s(P) \quad \text{(integrale inferiore)}, \qquad
+\overline{\int_a^b} f = \inf_{P \in \Pi([a,b])} S(P) \quad
+\text{(integrale superiore)}</span></p>
+<p><strong>Sempre:</strong> <span class="math inline">\underline{\int} f
+\le \overline{\int} f</span>.</p>
+<p><em>Perché.</em> Per ogni coppia di partizioni <span
+class="math inline">P, Q</span>: <span class="math inline">s(P) \le
+S(Q)</span> (dentro contro fuori). Fisso <span
+class="math inline">Q</span>: <span class="math inline">S(Q)</span> è un
+maggiorante delle <span class="math inline">s(P)</span>, e il sup è il
+più piccolo dei maggioranti, quindi <span class="math inline">\sup_P
+s(P) \le S(Q)</span> per ogni <span class="math inline">Q</span>. Allora
+<span class="math inline">\sup_P s(P)</span> è un minorante delle <span
+class="math inline">S(Q)</span>, e l’inf è il più grande dei minoranti:
+<span class="math inline">\sup_P s(P) \le \inf_Q S(Q)</span>.</p>
+<p><strong>Definizione.</strong> <span class="math inline">f</span>
+limitata su <span class="math inline">[a, b]</span> è
+<strong>integrabile secondo Riemann</strong> se <span
+class="math inline">\underline{\int_a^b} f = \overline{\int_a^b}
+f</span>; il valore comune è l’<strong>integrale</strong> <span
+class="math inline">\int_a^b f(x)\,dx</span>. Se invece l’inferiore è
+strettamente minore, l’area non è definita (non c’è una risposta
+univoca: non si fa “la media”).</p>
+<hr />
+<h2 id="la-funzione-di-dirichlet">6. La funzione di Dirichlet</h2>
+<p>Per avere integrale inferiore e superiore diversi la funzione deve
+essere molto “brutta”:</p>
+<p><span class="math display">D(x) = \begin{cases} 0 &amp; x \in [0, 1]
+\cap \mathbb{Q} \\ 1 &amp; x \in [0, 1] \setminus \mathbb{Q}
+\end{cases}</span></p>
+<p>È limitata, ma salta di continuo tra <span
+class="math inline">0</span> e <span class="math inline">1</span>: non è
+continua in nessun punto. Ogni intervallo <span
+class="math inline">[x_{i-1}, x_i]</span> contiene razionali e
+irrazionali (sono densi), quindi l’inf è <span
+class="math inline">0</span> e il sup è <span
+class="math inline">1</span>:</p>
+<p><span class="math display">s(P) = 0, \qquad S(P) = \sum (x_i -
+x_{i-1}) \cdot 1 = 1 \qquad \Rightarrow \qquad \underline{\int_0^1} D =
+0 &lt; 1 = \overline{\int_0^1} D</span></p>
+<p>Non è integrabile secondo Riemann. Con l’integrale di Lebesgue lo
+sarebbe (con valore 1, perché i razionali sono un insieme numerabile,
+gli irrazionali no). Sulle slide la funzione ha <span
+class="math inline">0</span> e <span class="math inline">1</span>
+scambiati: il risultato non cambia.</p>
+<hr />
+<h2 id="notazione">7. Notazione</h2>
+<ul>
+<li>Il simbolo <span class="math inline">\int</span> è una “S”
+allungata: ricorda una somma, ma non è una vera somma (è sup e inf di
+somme).</li>
+<li><span class="math inline">dx</span> chiude il simbolo e dice dove
+finisce l’integrazione: <span class="math inline">\int_a^b (x^2 +
+e^x)\,dx</span> è diverso da <span class="math inline">\int_a^b x^2\,dx
++ e^x</span>. Se non c’è ambiguità si può omettere (<span
+class="math inline">\int_a^b f</span>).</li>
+<li>La variabile è <strong>muta</strong>: <span
+class="math inline">\int_a^b f(x)\,dx = \int_a^b f(t)\,dt</span>. Ma
+<span class="math inline">\int_a^b f(x)\,dt</span> è un’altra cosa
+(integrando una costante in <span class="math inline">t</span>).</li>
+</ul>
+<hr />
+<h2 id="se-f-cambia-segno">8. Se <span class="math inline">f</span>
+cambia segno</h2>
+<p>La definizione richiede solo che <span class="math inline">f</span>
+sia limitata, quindi può assumere valori negativi. In quel caso
+l’integrale è la <strong>differenza</strong> tra l’area sopra l’asse
+<span class="math inline">x</span> e quella sotto (si vede subito con
+una funzione costante a tratti). Per avere la <strong>somma</strong>
+delle due aree si integra <span class="math inline">|f|</span>.</p>
+<hr />
+<h2 id="condizione-di-integrabilità-di-riemann">9. Condizione di
+integrabilità di Riemann</h2>
+<p><strong>Teorema.</strong> <span class="math inline">f</span> limitata
+su <span class="math inline">[a, b]</span> è integrabile se e solo
+se</p>
+<p><span class="math display">\forall \varepsilon &gt; 0 \ \exists
+P_\varepsilon \in \Pi([a, b]) : \ S(P_\varepsilon) - s(P_\varepsilon)
+&lt; \varepsilon</span></p>
+<p><strong>L’idea.</strong> La differenza tra approssimazione per
+eccesso e per difetto (l’area “in mezzo”) si può rendere piccola a
+piacere scegliendo bene la partizione. È sempre <span
+class="math inline">\ge 0</span>. Per Dirichlet invece vale sempre <span
+class="math inline">1</span>. La dimostrazione (esercizio sulle
+proprietà di sup e inf) quest’anno non viene fatta.</p>
+<hr />
+<h2 id="monotone-e-continue-sono-integrabili">10. Monotone e continue
+sono integrabili</h2>
+<p><strong>Teoremi</strong> (condizioni solo
+<strong>sufficienti</strong>): se <span class="math inline">f : [a, b]
+\to \mathbb{R}</span> è <strong>monotona</strong>, è integrabile; se è
+<strong>continua</strong>, è integrabile (dimostrazione nella lezione
+successiva).</p>
+<ul>
+<li>Il viceversa è falso: una funzione costante a tratti (tre gradini)
+non è monotona ma è integrabile (somme inferiori e superiori coincidono
+con la somma di tre rettangoli).</li>
+<li>Una funzione monotona può avere anche infiniti punti di
+discontinuità ed essere comunque integrabile: la monotonia “dribbla”
+l’esempio di Dirichlet.</li>
+</ul>
+<p><strong>Dimostrazione per <span class="math inline">f</span>
+crescente</strong> (crescente = debolmente). Per ogni <span
+class="math inline">x</span>: <span class="math inline">f(a) \le f(x)
+\le f(b)</span>, quindi <span class="math inline">f</span> è limitata.
+Su <span class="math inline">[x_{i-1}, x_i]</span> l’inf è <span
+class="math inline">f(x_{i-1})</span> e il sup è <span
+class="math inline">f(x_i)</span>:</p>
+<p><span class="math display">S(P) - s(P) = \sum_{i=1}^{n} (x_i -
+x_{i-1})\big(f(x_i) - f(x_{i-1})\big)</span></p>
+<p>Scelgo la partizione <span class="math inline">P_n</span> con <span
+class="math inline">n</span> intervalli uguali, di ampiezza <span
+class="math inline">\frac{b - a}{n}</span>. La somma diventa
+<strong>telescopica</strong> (si cancellano i termini intermedi):</p>
+<p><span class="math display">S(P_n) - s(P_n) = \frac{b -
+a}{n}\sum_{i=1}^{n}\big(f(x_i) - f(x_{i-1})\big) = \frac{b -
+a}{n}\big(f(b) - f(a)\big) \xrightarrow[n \to \infty]{} 0</span></p>
+<p>Scrivendo la definizione di limite si ottiene esattamente la
+condizione di Riemann.</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

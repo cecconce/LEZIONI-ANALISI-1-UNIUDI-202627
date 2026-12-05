@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>46 LEZ UNIVERSITA&#x27; – Esercizi di integrazione per parti, problema di Cauchy, integrazione per sostituzione, area del cerchio, funzioni pari e dispari, studio di una funzione integrale</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-esercizi-di-integrazione-per-parti-problema-di-cauchy-integrazione-per-sostituzione-area-del-cerchio-funzioni-pari-e-dispari-studio-di-una-funzione-integrale">46
+LEZ UNIVERSITA’ – Esercizi di integrazione per parti, problema di
+Cauchy, integrazione per sostituzione, area del cerchio, funzioni pari e
+dispari, studio di una funzione integrale</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 02/12/2026, videolezioni ore
+8:32 (1 h 7 min) e ore 9:50 (31 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Avvisi: niente lezioni il giovedì, lezione di venerdì 18/12
+annullata</li>
+<li>Per parti: primitive di <span class="math inline">\log x</span>,
+<span class="math inline">\int_0^1 x^2 e^x\,dx</span>, <span
+class="math inline">\int \sin^2 t\,dt</span></li>
+<li>Primitiva con un valore assegnato: problema di Cauchy</li>
+<li>Integrazione per sostituzione (cambiamento di variabile)</li>
+<li>Esempio <span class="math inline">\int_1^2 e^{\sqrt
+x}\,dx</span></li>
+<li>L’area del cerchio</li>
+<li>Integrali di funzioni pari e dispari su <span
+class="math inline">[-a, a]</span></li>
+<li>Studio di una funzione integrale: <span class="math inline">f(x) =
+\int_0^{\log(1 + 4|x|)} e^{t^2}\,dt</span> (prima parte)</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (integrazione per
+parti e per sostituzione, esercizi)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+02/12)</li>
+</ul>
+<hr />
+<h2 id="avvisi">1. Avvisi</h2>
+<p>Le lezioni del giovedì non ci sono più. A metà dicembre il prof dovrà
+annullare anche la lezione di venerdì 18 (manderà una
+comunicazione).</p>
+<p><strong>Consiglio per lo scritto:</strong> nella parte di esercizi si
+possono usare libri e formulari, quindi conviene arricchire la propria
+tabella con tutte le primitive calcolate.</p>
+<hr />
+<h2 id="esercizi-per-parti">2. Esercizi per parti</h2>
+<p><strong>Primitive di <span class="math inline">\log
+x</span>.</strong> Non sono in tabella. Vedo <span
+class="math inline">\log x = 1 \cdot \log x</span>: integro <span
+class="math inline">1</span> (<span class="math inline">f&#39; =
+1</span>, <span class="math inline">f = x</span>) e derivo il logaritmo
+(<span class="math inline">g = \log x</span>, <span
+class="math inline">g&#39; = \frac1x</span>):</p>
+<p><span class="math display">\int \log x\,dx = x\log x - \int
+x\cdot\frac1x\,dx = x\log x - x + c</span></p>
+<p>(il dominio <span class="math inline">(0, +\infty)</span> è un
+intervallo, quindi <span class="math inline">+c</span> le dà tutte;
+“<span class="math inline">-c</span>” o “<span
+class="math inline">+c</span>” è lo stesso). Stesso metodo per <span
+class="math inline">\arctan x</span>.</p>
+<p><strong><span class="math inline">\int_0^1 x^2
+e^x\,dx</span>.</strong> <span class="math inline">e^x</span> non cambia
+né derivando né integrando; <span class="math inline">x^2</span>
+derivando cala di grado: conviene <strong>derivare il
+polinomio</strong>. Due volte per parti:</p>
+<p><span class="math display">\int_0^1 x^2 e^x\,dx = \big[x^2
+e^x\big]_0^1 - 2\int_0^1 x e^x\,dx = e - 2\left(\big[x e^x\big]_0^1 -
+\int_0^1 e^x\,dx\right) = e - 2\big(e - (e - 1)\big) = e - 2</span></p>
+<p>Con <span class="math inline">t^3 e^t</span> servono tre
+passaggi.</p>
+<p><strong><span class="math inline">\int \sin^2 t\,dt</span>.</strong>
+Vedo <span class="math inline">\sin t \cdot \sin t</span> (<span
+class="math inline">f&#39; = \sin</span>, <span class="math inline">f =
+-\cos</span>):</p>
+<p><span class="math display">\int \sin^2 t\,dt = -\cos t\sin t + \int
+\cos^2 t\,dt = -\cos t\sin t + \int (1 - \sin^2 t)\,dt</span></p>
+<p>Ricompare l’integrale di partenza, ma <strong>col segno
+meno</strong>: lo porto a sinistra.</p>
+<p><span class="math display">2\int \sin^2 t\,dt = t - \sin t\cos t + c
+\qquad \Rightarrow \qquad \int \sin^2 t\,dt = \frac{t - \sin t\cos t}{2}
++ c</span></p>
+<p>Per <span class="math inline">\cos^2</span> la via veloce è <span
+class="math inline">\cos^2 = 1 - \sin^2</span>.</p>
+<hr />
+<h2 id="una-primitiva-con-un-valore-assegnato">3. Una primitiva con un
+valore assegnato</h2>
+<p><strong>Esercizio.</strong> Trovare una primitiva di <span
+class="math inline">e^x\sin x</span> che valga <span
+class="math inline">1</span> in <span class="math inline">0</span>. La
+funzione è continua, quindi per il teorema fondamentale <span
+class="math inline">\int_0^x e^t\sin t\,dt</span> è una primitiva, ma in
+<span class="math inline">0</span> vale <span
+class="math inline">0</span> (<span class="math inline">\int_0^0 =
+0</span>). Basta aggiungere 1:</p>
+<p><span class="math display">F(x) = 1 + \int_0^x e^t \sin
+t\,dt</span></p>
+<p>(poi si calcola l’integrale per parti). È un <strong>problema di
+Cauchy</strong>:</p>
+<p><span class="math display">\begin{cases} y&#39;(t) = e^t \sin t \\
+y(0) = 1 \end{cases}</span></p>
+<p>L’equazione differenziale ha infinite soluzioni; con la condizione
+iniziale spesso la soluzione è unica, come qui. Sarà uno dei temi
+principali di Analisi 2.</p>
+<hr />
+<h2 id="integrazione-per-sostituzione">4. Integrazione per
+sostituzione</h2>
+<p><strong>Le due idee.</strong> (1) Partire dalla derivata della
+funzione composta, come per le parti si partiva da quella del prodotto.
+(2) Sostituire <span class="math inline">g(x)</span> con una nuova
+variabile <span class="math inline">t</span>; come nei limiti, il cambio
+di variabile deve essere <strong>invertibile</strong>.</p>
+<p><strong>Ipotesi.</strong> (1) <span class="math inline">f : [a, b]
+\to \mathbb{R}</span> continua; (2) <span class="math inline">g : [c, d]
+\to [a, b]</span> invertibile, derivabile con derivata continua. Sia
+<span class="math inline">F</span> una primitiva di <span
+class="math inline">f</span>. Allora <span
+class="math inline">\big(F(g(x))\big)&#39; = f(g(x))\,g&#39;(x)</span>.
+Integro tra <span class="math inline">g^{-1}(a)</span> e <span
+class="math inline">g^{-1}(b)</span> (<span class="math inline">g</span>
+continua e invertibile è strettamente monotona: se cresce sono <span
+class="math inline">c</span> e <span class="math inline">d</span>, se
+decresce sono scambiati):</p>
+<p><span class="math display">\int_{g^{-1}(a)}^{g^{-1}(b)}
+f(g(x))\,g&#39;(x)\,dx = F\big(g(g^{-1}(b))\big) -
+F\big(g(g^{-1}(a))\big) = F(b) - F(a) = \int_a^b f(t)\,dt</span></p>
+<p><strong>Formula di integrazione per sostituzione:</strong></p>
+<p><span class="math display">\int_a^b f(t)\,dt =
+\int_{g^{-1}(a)}^{g^{-1}(b)} f(g(x))\,g&#39;(x)\,dx</span></p>
+<p><strong>Regola mnemonica</strong> per <span class="math inline">t =
+g(x)</span>:</p>
+<ul>
+<li>al posto di <span class="math inline">t</span> metto <span
+class="math inline">g(x)</span>;</li>
+<li>al posto di <span class="math inline">dt</span> metto <span
+class="math inline">g&#39;(x)\,dx</span> (da <span
+class="math inline">\frac{dt}{dx} = g&#39;(x)</span>);</li>
+<li>gli estremi <span class="math inline">a, b</span> diventano <span
+class="math inline">g^{-1}(a), g^{-1}(b)</span>: quando <span
+class="math inline">t = a</span>, <span class="math inline">x =
+g^{-1}(a)</span>.</li>
+</ul>
+<p>C’è una formula analoga per gli integrali indefiniti.</p>
+<hr />
+<h2 id="esempio-int_12-esqrt-xdx">5. Esempio: <span
+class="math inline">\int_1^2 e^{\sqrt x}\,dx</span></h2>
+<p>Esiste (funzione continua su un intervallo chiuso e limitato). Pongo
+<span class="math inline">t = \sqrt x</span>, cioè <span
+class="math inline">x = t^2</span> (invertibile su <span
+class="math inline">[1, 2]</span>): <span class="math inline">dx =
+2t\,dt</span>. Estremi: <span class="math inline">x = 1 \Rightarrow t =
+1</span>, <span class="math inline">x = 2 \Rightarrow t =
+\sqrt2</span>.</p>
+<p><span class="math display">\int_1^2 e^{\sqrt x}\,dx = \int_1^{\sqrt2}
+2t\,e^t\,dt</span></p>
+<p>Non c’è più la composizione ma un prodotto: si finisce per parti.
+Esercizio: riconoscere la <span class="math inline">g</span> della
+formula.</p>
+<hr />
+<h2 id="larea-del-cerchio">6. L’area del cerchio</h2>
+<p>“L’area è <span class="math inline">\pi r^2</span>”: ma l’avete mai
+calcolata? Calcolo un quarto dell’area e moltiplico per 4. Dal cerchio
+<span class="math inline">x^2 + y^2 = R^2</span>, la parte nel primo
+quadrante è <span class="math inline">y = +\sqrt{R^2 - x^2}</span> (il
+segno meno darebbe la metà sotto):</p>
+<p><span class="math display">A = 4\int_0^R \sqrt{R^2 -
+x^2}\,dx</span></p>
+<p><strong>Sostituzione</strong> <span class="math inline">x = R\cos
+t</span>: sotto radice <span class="math inline">R^2(1 - \cos^2 t) =
+R^2\sin^2 t</span>, e <span class="math inline">dx = -R\sin
+t\,dt</span>.</p>
+<ul>
+<li><strong>Invertibilità:</strong> <span
+class="math inline">\frac{x}{R} \in [0, 1]</span>; il coseno è
+invertibile su <span class="math inline">[0, \pi]</span> (l’arcocoseno è
+l’inversa del coseno <em>ristretto</em>) e i valori in <span
+class="math inline">[0, 1]</span> si ottengono per <span
+class="math inline">t \in [0, \frac\pi2]</span>, dove <span
+class="math inline">t = \arccos\frac{x}{R}</span>.</li>
+<li><strong>Estremi:</strong> <span class="math inline">x = 0
+\Rightarrow t = \frac\pi2</span>; <span class="math inline">x = R
+\Rightarrow t = 0</span>. Il segno meno di <span
+class="math inline">dx</span> serve a scambiarli.</li>
+<li><span class="math inline">\sqrt{R^2\sin^2 t} = |R\sin t| = R\sin
+t</span> perché <span class="math inline">\sin t \ge 0</span> su <span
+class="math inline">[0, \frac\pi2]</span>.</li>
+</ul>
+<p><span class="math display">A = 4R^2\int_0^{\pi/2} \sin^2
+t\,dt</span></p>
+<p><strong>Senza primitive.</strong> <span
+class="math inline">\int_0^{\pi/2}(\sin^2 t + \cos^2 t)\,dt =
+\frac\pi2</span>, e per la simmetria tra seno e coseno i due integrali
+sono uguali: ciascuno vale <span class="math inline">\frac\pi4</span>.
+Quindi <span class="math inline">A = 4R^2\cdot\frac\pi4 = \pi
+R^2</span>.</p>
+<hr />
+<h2 id="funzioni-pari-e-dispari-su--a-a">7. Funzioni pari e dispari su
+<span class="math inline">[-a, a]</span></h2>
+<p><strong>Proposizione.</strong> <span class="math inline">f</span>
+integrabile su <span class="math inline">[-a, a]</span>, <span
+class="math inline">a &gt; 0</span> finito:</p>
+<p><span class="math display">f \text{ dispari} \Rightarrow
+\int_{-a}^{a} f = 0, \qquad f \text{ pari} \Rightarrow \int_{-a}^{a} f =
+2\int_0^a f</span></p>
+<p><strong>L’idea.</strong> Per una dispari (simmetrica rispetto
+all’origine) l’area tra <span class="math inline">-a</span> e <span
+class="math inline">0</span> è quella tra <span
+class="math inline">0</span> e <span class="math inline">a</span> col
+segno cambiato.</p>
+<p><strong>Dimostrazione (dispari).</strong> <span
+class="math inline">f(x) = -f(-x)</span>. Spezzo in <span
+class="math inline">\int_{-a}^0 + \int_0^a</span> e nel primo pongo
+<span class="math inline">t = -x</span> (<span class="math inline">dx =
+-dt</span>, estremi <span class="math inline">a</span> e <span
+class="math inline">0</span>):</p>
+<p><span class="math display">\int_{-a}^{0} f(x)\,dx = -\int_{-a}^{0}
+f(-x)\,dx = \int_{a}^{0} f(t)\,dt = -\int_0^a f(t)\,dt</span></p>
+<p>e la somma con <span class="math inline">\int_0^a f</span> fa <span
+class="math inline">0</span> (la variabile è muta: <span
+class="math inline">t</span> o <span class="math inline">x</span> non
+cambia il valore). Il caso pari si fa allo stesso modo. Molto utile
+anche negli studi di funzione.</p>
+<hr />
+<h2 id="studio-di-fx-int_0log1-4x-et2dt">8. Studio di <span
+class="math inline">f(x) = \int_0^{\log(1 + 4|x|)}
+e^{t^2}\,dt</span></h2>
+<p>È il tipo di studio di funzione che capita allo scritto. <strong>Non
+conviene</strong> cercare una primitiva di <span
+class="math inline">e^{t^2}</span>: è più facile derivare la funzione
+integrale; e comunque <span class="math inline">e^{t^2}</span> una
+primitiva ce l’ha (<span class="math inline">\int_0^x e^{t^2}dt</span>),
+ma <strong>non</strong> si può scrivere con un numero finito di somme e
+prodotti di funzioni elementari (servirebbero le serie).</p>
+<p><strong>Attenzione:</strong> <span class="math inline">e^{t^2}</span>
+vuol dire <span class="math inline">e^{(t^2)}</span>, non <span
+class="math inline">(e^t)^2 = e^{2t}</span>: l’elevamento a potenza non
+è associativo, come la divisione, e servono le parentesi.</p>
+<ul>
+<li><strong>Dominio.</strong> <span class="math inline">1 + 4|x| \ge
+1</span>, quindi il logaritmo esiste per ogni <span
+class="math inline">x</span>; <span class="math inline">e^{t^2}</span> è
+continua, quindi integrabile su ogni intervallo chiuso e limitato: il
+dominio è <span class="math inline">\mathbb{R}</span>. Con la
+definizione attuale (funzioni limitate su intervalli limitati) un
+integrale che esiste è automaticamente finito.</li>
+<li><strong>Simmetria.</strong> <span class="math inline">|-x| =
+|x|</span>, quindi <span class="math inline">f(-x) = f(x)</span>: <span
+class="math inline">f</span> è <strong>pari</strong>, basta studiarla su
+<span class="math inline">[0, +\infty)</span>.</li>
+<li><span class="math inline">f(0) = \int_0^0 e^{t^2}dt = 0</span>: il
+punto <span class="math inline">(0, 0)</span> sta sul grafico.</li>
+<li><strong>Limite a <span class="math inline">+\infty</span>.</strong>
+“<span class="math inline">\int_0^{+\infty}</span>” per ora non ha senso
+(lo avrà nella prossima lezione), ma il limite si calcola lo stesso:
+<span class="math inline">e^{t^2} \ge 1</span>, quindi per
+monotonia</li>
+</ul>
+<p><span class="math display">f(x) \ge \int_0^{\log(1 + 4x)} 1\,dt =
+\log(1 + 4x) \to +\infty</span></p>
+<p>e quindi <span class="math inline">f(x) \to +\infty</span>. (Essere
+crescente da sola non basterebbe: anche l’arcotangente cresce ma ha
+limite finito.)</p>
+<p>Lo studio prosegue con la derivata nella lezione successiva.</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

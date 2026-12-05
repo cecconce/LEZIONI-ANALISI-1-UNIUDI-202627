@@ -48,6 +48,12 @@ Si aggiorna ogni domenica alle 20:17 con l'attività «Aggiornamento Analisi 1»
 | 38 | 20/11/2026 | Teorema dei punti critici, ricerca di massimi e minimi, teoremi di Rolle, Cauchy e Lagrange *(dalla videolezione, non ancora studiata)* | [38 LEZ UNIVERSITA'](<38%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 39 | 23/11/2026 | Equazione $y' = y$, derivata limitata ⇒ lipschitziana, criterio di monotonia, de l'Hôpital, approssimazione con la tangente *(dalla videolezione, non ancora studiata)* | [39 LEZ UNIVERSITA'](<39%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 40 | 24/11/2026 | Parabola osculatrice, polinomio e formula di Taylor, resto di Lagrange, o piccolo e O grande *(dalla videolezione, non ancora studiata)* | [40 LEZ UNIVERSITA'](<40%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 41 | 25/11/2026 | Uso della tabella di Taylor, limiti con Taylor, confronto tra infinitesimi *(dalla videolezione, non ancora studiata)* | [41 LEZ UNIVERSITA'](<41%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 42 | 26/11/2026 | Funzioni convesse e concave, criterio della derivata seconda, primo studio di funzione *(dalla videolezione, non ancora studiata)* | [42 LEZ UNIVERSITA'](<42%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 43 | 27/11/2026 | Schema dello studio di funzione, integrale di Riemann, funzione di Dirichlet, integrabilità delle monotone *(dalla videolezione, non ancora studiata)* | [43 LEZ UNIVERSITA'](<43%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 44 | 30/11/2026 | Integrabilità delle continue, proprietà dell'integrale, media integrale, primitive, teorema fondamentale del calcolo *(dalla videolezione, non ancora studiata)* | [44 LEZ UNIVERSITA'](<44%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 45 | 01/12/2026 | Primitive su un intervallo, formula fondamentale del calcolo integrale, tabelle di primitive, integrazione per parti *(dalla videolezione, non ancora studiata)* | [45 LEZ UNIVERSITA'](<45%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 46 | 02/12/2026 | Integrazione per parti e per sostituzione, area del cerchio, funzioni pari e dispari, studio di una funzione integrale *(dalla videolezione, non ancora studiata)* | [46 LEZ UNIVERSITA'](<46%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 
 ## Calendario ufficiale del corso (registro del prof. Freddi)
 Dal registro delle lezioni del 24/11/2026: 38 lezioni, 75 ore svolte su 96 previste. Gli argomenti sono riassunti dal registro. L'ultima colonna dice in quale cartella di questo repository l'ho studiata (vuota = ancora da studiare).

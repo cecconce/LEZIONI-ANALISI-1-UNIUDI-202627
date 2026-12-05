@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>41 LEZ UNIVERSITA&#x27; – Uso della tabella di Taylor (somma, prodotto, composizione, quoziente), limiti con Taylor, confronto tra infinitesimi</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-uso-della-tabella-di-taylor-somma-prodotto-composizione-quoziente-limiti-con-taylor-confronto-tra-infinitesimi">41
+LEZ UNIVERSITA’ – Uso della tabella di Taylor (somma, prodotto,
+composizione, quoziente), limiti con Taylor, confronto tra
+infinitesimi</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 25/11/2026, videolezioni ore
+8:31 (1 h 3 min) e ore 9:46 (35 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Ripasso: formula di Taylor con resto di Peano</li>
+<li>Se <span class="math inline">f</span> è un polinomio: il polinomio
+di Taylor è un “troncamento”</li>
+<li>Regole per usare la tabella: somma e prodotto</li>
+<li>Composizione e quoziente (divisione secondo le potenze
+crescenti)</li>
+<li>Calcolare un limite con i polinomi di Taylor</li>
+<li>Quando la regola del quoziente non vale: <span
+class="math inline">\frac{x}{\sin x}</span></li>
+<li>Confronto tra infinitesimi: stesso ordine, parte principale,
+equivalenza, ordine superiore</li>
+<li>Infinitesimo campione, infinitesimi non confrontabili, infiniti</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (tabella delle
+formule di Mac Laurin, confronto tra infinitesimi)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+25/11)</li>
+</ul>
+<hr />
+<h2 id="ripasso">1. Ripasso</h2>
+<p><span class="math display">f(x) = \underbrace{\sum_{k=0}^{n}
+\frac{f^{(k)}(x_0)}{k!}(x - x_0)^k}_{P_{n,x_0}(x)} + R_{n,x_0}(x),
+\qquad R_{n,x_0}(x) = o\big((x - x_0)^n\big) \ \ (x \to x_0)</span></p>
+<p>L’uguaglianza tra <span class="math inline">f</span> e il polinomio
+vale solo se <span class="math inline">f</span> è un polinomio; in
+generale resta un errore, e Taylor dice che vicino a <span
+class="math inline">x_0</span> è piccolo: va a zero più velocemente di
+<span class="math inline">(x - x_0)^n</span>. In tabella ci sono le
+formule di Mac Laurin (<span class="math inline">x_0 = 0</span>) di
+<span class="math inline">e^x</span>, <span
+class="math inline">\sin</span>, <span class="math inline">\cos</span>,
+<span class="math inline">\log(1+x)</span>, <span
+class="math inline">(1+x)^\alpha</span>… Nessuna di queste funzioni è un
+polinomio (<span class="math inline">(1+x)^\alpha</span> lo è solo se
+<span class="math inline">\alpha</span> è un intero positivo).</p>
+<hr />
+<h2 id="se-la-funzione-è-già-un-polinomio">2. Se la funzione è già un
+polinomio</h2>
+<p><strong>Con i numeri.</strong> <span class="math inline">f(x) = 1 -
+2x + 4x^2 - x^3 - x^4 + 3x^5</span>. Calcolando <span
+class="math inline">f(0) = 1</span>, <span class="math inline">f&#39;(0)
+= -2</span>, <span class="math inline">f&#39;&#39;(0) = 8</span>, <span
+class="math inline">f&#39;&#39;&#39;(0) = -6</span>:</p>
+<p><span class="math display">P_3(x) = 1 - 2x + \frac{8}{2}x^2 -
+\frac{6}{6}x^3 = 1 - 2x + 4x^2 - x^3</span></p>
+<p>cioè <strong>i termini di <span class="math inline">f</span> fino al
+grado 3</strong>. Il resto è <span class="math inline">-x^4 +
+3x^5</span>, ed è davvero <span class="math inline">o(x^3)</span>:
+diviso per <span class="math inline">x^3</span> dà <span
+class="math inline">-x + 3x^2 \to 0</span>. Questa osservazione serve
+per le regole che seguono: “prendere il polinomio di Taylor di grado
+<span class="math inline">n</span> di un polinomio” vuol dire buttare
+via i termini di grado maggiore di <span
+class="math inline">n</span>.</p>
+<hr />
+<h2 id="somma-e-prodotto">3. Somma e prodotto</h2>
+<p><strong>Somma.</strong> Se <span class="math inline">f = P_n +
+o(x^n)</span> e <span class="math inline">g = Q_n + o(x^n)</span>,
+allora <span class="math inline">f + g = P_n + Q_n + o(x^n)</span>,
+perché <span class="math inline">o(x^n) + o(x^n) = o(x^n)</span> (e
+anche <span class="math inline">2\,o(x^n) = o(x^n)</span>: si verifica
+col limite). Quindi</p>
+<p><span class="math display">P_n(f + g) = P_n(f) + P_n(g)</span></p>
+<p><strong>Prodotto.</strong> <span class="math inline">(P_n +
+o(x^n))(Q_n + o(x^n)) = P_nQ_n + P_n\,o(x^n) + Q_n\,o(x^n) +
+o(x^n)\,o(x^n)</span>. Gli ultimi tre termini sono <span
+class="math inline">o(x^n)</span>. Ma <span
+class="math inline">P_nQ_n</span> ha grado <span
+class="math inline">2n</span>: si tengono i suoi termini <strong>fino al
+grado <span class="math inline">n</span></strong> e gli altri finiscono
+nell’o piccolo.</p>
+<p><span class="math display">P_n(f g) = P_n\big(P_n(f) \cdot
+P_n(g)\big) \quad \text{(prodotto dei polinomi, troncato al grado }
+n)</span></p>
+<hr />
+<h2 id="composizione-e-quoziente">4. Composizione e quoziente</h2>
+<ul>
+<li><strong>Composizione:</strong> si compongono i polinomi di ordine
+<span class="math inline">n</span> e si buttano i termini di grado
+maggiore di <span class="math inline">n</span>.</li>
+<li><strong>Quoziente:</strong> se <span class="math inline">g(x_0) \ne
+0</span> (quindi <span class="math inline">g \ne 0</span> vicino a <span
+class="math inline">x_0</span>), si divide il polinomio del numeratore
+per quello del denominatore <strong>secondo le potenze
+crescenti</strong> e ci si ferma al grado <span
+class="math inline">n</span>.</li>
+</ul>
+<p><strong>Con i numeri.</strong> Polinomio di ordine 2 di <span
+class="math inline">\dfrac{1}{1 - 2x + 3x^2 + x^4}</span>. Divisione in
+colonna partendo dalle potenze più basse:</p>
+<ul>
+<li><span class="math inline">1 : 1 = 1</span>, resto <span
+class="math inline">2x - 3x^2 - x^4</span>;</li>
+<li><span class="math inline">2x : 1 = 2x</span>, nuovo resto <span
+class="math inline">x^2 - 6x^3 - x^4 - 2x^5</span>;</li>
+<li><span class="math inline">x^2 : 1 = x^2</span>, nuovo resto <span
+class="math inline">-4x^3 - 4x^4 - 2x^5 - x^6</span>.</li>
+</ul>
+<p>Ogni passo è un’uguaglianza esatta: <span
+class="math inline">\frac{1}{1 - 2x + 3x^2 + x^4} = 1 + 2x + x^2 +
+\frac{-4x^3 - \dots}{1 - 2x + 3x^2 + x^4}</span>, e l’ultima frazione è
+<span class="math inline">o(x^2)</span>. Quindi <span
+class="math inline">P_2 = 1 + 2x + x^2</span>.</p>
+<hr />
+<h2 id="un-limite-con-taylor">5. Un limite con Taylor</h2>
+<p><strong>Perché funziona.</strong> I polinomi di Taylor sono nati da
+de l’Hôpital: sostituire nel limite il polinomio di grado <span
+class="math inline">n</span> è come applicare de l’Hôpital <span
+class="math inline">n</span> volte in un colpo solo. Se al denominatore
+c’è <span class="math inline">x^4</span>, sostituisco al numeratore il
+suo polinomio di ordine 4:</p>
+<p><span class="math display">\lim_{x \to 0} \frac{P_4(x) + o(x^4)}{x^4}
+= \lim_{x \to 0} \frac{P_4(x)}{x^4} \qquad \text{perché }
+\frac{o(x^4)}{x^4} \to 0</span></p>
+<p>Con de l’Hôpital invece servirebbero quattro derivate di un prodotto
+di tre funzioni (“saremmo masochisti”). E anche calcolare le derivate
+per scrivere <span class="math inline">P_4</span> non conviene: si usa
+la tabella.</p>
+<p><strong>L’esercizio.</strong> Calcolare (forma <span
+class="math inline">0/0</span>) <span
+class="math inline">\displaystyle\lim_{x \to 0} \frac{\cos(\sin x) +
+\frac{x}{2}\cos x \sin x - 1}{x^4}</span> (testo ricostruito dalla
+trascrizione).</p>
+<p><strong>La parte difficile: <span class="math inline">\cos(\sin
+x)</span> all’ordine 4.</strong> Scrivo <span class="math inline">\cos y
+= 1 - \frac{y^2}{2} + \frac{y^4}{4!} + o(y^4)</span> e metto <span
+class="math inline">y = \sin x</span>; poi <span
+class="math inline">\sin x = x - \frac{x^3}{3!} + o(x^4)</span> e <span
+class="math inline">\sin^4 x = x^4 + o(x^4)</span> (perché <span
+class="math inline">\frac{\sin x}{x} \to 1</span>). Nel quadrato <span
+class="math inline">\left(x - \frac{x^3}{6}\right)^2</span> tengo solo
+<span class="math inline">x^2</span> e il doppio prodotto <span
+class="math inline">-\frac{2x^4}{6}</span>; tutto il resto (<span
+class="math inline">x^6</span>, <span class="math inline">x^7</span>,
+<span class="math inline">o(x^8)</span>…) va nell’o piccolo:</p>
+<p><span class="math display">\cos(\sin x) = 1 - \frac{x^2}{2} +
+\left(\frac{1}{3!} + \frac{1}{4!}\right)x^4 + o(x^4)</span></p>
+<p>Il prodotto <span class="math inline">\cos x \sin x</span> è più
+semplice ed è lasciato da fare, poi si sommano i polinomi.</p>
+<hr />
+<h2 id="attenzione-alle-ipotesi-fracxsin-x">6. Attenzione alle ipotesi:
+<span class="math inline">\frac{x}{\sin x}</span></h2>
+<p>Applicando alla cieca la regola del quoziente all’ordine 2 si ottiene
+<span class="math inline">\frac{x}{x} = 1</span>, cioè <span
+class="math inline">\frac{x}{\sin x} = 1 + o(x^2)</span>:
+<strong>falso</strong> (dividendo per <span
+class="math inline">x^2</span> il limite non è <span
+class="math inline">0</span>). Il motivo: il denominatore <span
+class="math inline">\sin x</span> si annulla in <span
+class="math inline">0</span>, l’ipotesi della regola non vale.</p>
+<p><strong>Il trucco.</strong> Sviluppo il seno a un ordine più alto,
+raccolgo <span class="math inline">x</span> e semplifico:</p>
+<p><span class="math display">\frac{x}{\sin x} = \frac{x}{x -
+\frac{x^3}{3!} + o(x^4)} = \frac{1}{1 - \frac{x^2}{6} +
+o(x^3)}</span></p>
+<p>Ora il denominatore vale <span class="math inline">1</span> in <span
+class="math inline">0</span> e la divisione per potenze crescenti si può
+fare. Stesso trucco per <span class="math inline">\frac{x}{\tan
+x}</span>.</p>
+<hr />
+<h2 id="confronto-tra-infinitesimi">7. Confronto tra infinitesimi</h2>
+<p><strong>L’idea.</strong> Due funzioni che tendono a <span
+class="math inline">0</span> si confrontano col limite del rapporto. Se
+<span class="math inline">\frac{f}{g} \to 0</span> può darsi che <span
+class="math inline">\frac{f}{g^\alpha}</span> dia invece un numero non
+nullo: per questo nella definizione c’è un esponente <span
+class="math inline">\alpha &gt; 0</span> (<span class="math inline">g
+\to 0</span> implica <span class="math inline">g^\alpha \to
+0</span>).</p>
+<p><strong>I simboli del prof.</strong> <span class="math inline">f(x)
+\to 0</span>, <span class="math inline">g(x) \to 0</span> per <span
+class="math inline">x \to x_0</span> e</p>
+<p><span class="math display">\lim_{x \to x_0} \frac{f(x)}{g(x)^\alpha}
+= k \in \mathbb{R} \setminus \{0\}</span></p>
+<p>(<span class="math inline">k</span> reale non nullo: niente <span
+class="math inline">0</span>, niente <span
+class="math inline">\pm\infty</span>). Allora:</p>
+<ul>
+<li><span class="math inline">f</span> e <span
+class="math inline">g^\alpha</span> sono <strong>dello stesso
+ordine</strong>; <span class="math inline">f</span> è <strong>di ordine
+<span class="math inline">\alpha</span> rispetto a <span
+class="math inline">g</span></strong>.</li>
+<li><span class="math inline">k\,g^\alpha</span> è la <strong>parte
+principale</strong> di <span class="math inline">f</span> rispetto a
+<span class="math inline">g</span>: dal limite, <span
+class="math inline">f(x) \approx k\,g(x)^\alpha</span>, più precisamente
+<span class="math inline">f(x) = k\,g(x)^\alpha +
+o\big(g(x)^\alpha\big)</span>.</li>
+<li>Se <span class="math inline">k = 1</span>: <span
+class="math inline">f</span> e <span class="math inline">g^\alpha</span>
+sono <strong>equivalenti</strong>, <span class="math inline">f \sim
+g^\alpha</span>.</li>
+<li>Se il limite è <span class="math inline">0</span>: <span
+class="math inline">f = o(g^\alpha)</span>, <span
+class="math inline">f</span> è <strong>di ordine superiore</strong> (e
+<span class="math inline">g^\alpha</span> di ordine inferiore rispetto a
+<span class="math inline">f</span>).</li>
+</ul>
+<p><strong>Con i numeri.</strong></p>
+<ul>
+<li><span class="math inline">\frac{x^3}{\sin x} \to 0</span>, ma <span
+class="math inline">\frac{x^3}{\sin^3 x} \to 1</span>: <span
+class="math inline">x^3</span> e <span class="math inline">\sin^3
+x</span> hanno lo stesso ordine, <span class="math inline">x^3</span> è
+di ordine 3 rispetto a <span class="math inline">\sin x</span>, e sono
+equivalenti.</li>
+<li><span class="math inline">\frac{2x^3}{\sin^3 x} \to 2</span>:
+moltiplicare per una costante non cambia l’ordine; la parte principale
+di <span class="math inline">2x^3</span> è <span
+class="math inline">2\sin^3 x</span>. Col reciproco (<span
+class="math inline">\to \frac12</span>): <span
+class="math inline">\sin^3 x = x^3 + o(x^3)</span>.</li>
+</ul>
+<hr />
+<h2 id="infinitesimo-campione-e-casi-particolari">8. Infinitesimo
+campione e casi particolari</h2>
+<ul>
+<li><span class="math inline">g</span> è l’<strong>infinitesimo
+campione</strong>. Se non si dice rispetto a cosa, “di ordine <span
+class="math inline">\alpha</span>” vuol dire rispetto a <span
+class="math inline">x - x_0</span>, il più semplice. Se <span
+class="math inline">x_0 = +\infty</span>, <span class="math inline">x -
+x_0</span> non ha senso: si usa per esempio <span
+class="math inline">\frac{1}{x}</span>.</li>
+<li><strong>Non confrontabili.</strong> <span class="math inline">f(x) =
+|x|</span>, <span class="math inline">g(x) = x</span> per <span
+class="math inline">x \to 0</span>: <span
+class="math inline">\frac{|x|}{x^\alpha}</span> non tende mai a un <span
+class="math inline">k \ne 0</span> (per <span class="math inline">\alpha
+= 1</span> il limite non esiste, per <span class="math inline">\alpha
+&lt; 1</span> viene <span class="math inline">0</span>…). Si dice che i
+due infinitesimi non sono confrontabili.</li>
+<li>Lo stesso linguaggio vale per gli <strong>infiniti</strong>
+(funzioni che tendono a <span class="math inline">\pm\infty</span>):
+ordine superiore, ordine <span class="math inline">\alpha</span>, non
+confrontabili.</li>
+</ul>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

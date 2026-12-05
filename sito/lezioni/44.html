@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>44 LEZ UNIVERSITA&#x27; – Integrabilità delle funzioni continue, proprietà dell&#x27;integrale, media integrale, primitive, teorema fondamentale del calcolo integrale</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-integrabilità-delle-funzioni-continue-proprietà-dellintegrale-media-integrale-primitive-teorema-fondamentale-del-calcolo-integrale">44
+LEZ UNIVERSITA’ – Integrabilità delle funzioni continue, proprietà
+dell’integrale, media integrale, primitive, teorema fondamentale del
+calcolo integrale</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 30/11/2026, videolezioni ore
+8:32 (1 h) e ore 9:44 (34 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Avvisi: ponte del 7 dicembre, niente più lezioni il giovedì</li>
+<li>Le funzioni continue sono integrabili (dimostrazione)</li>
+<li>Convenzioni su <span class="math inline">\int_b^a</span> e <span
+class="math inline">\int_a^a</span></li>
+<li>Proprietà: linearità, additività, monotonia</li>
+<li><span class="math inline">\left|\int f\right| \le \int
+|f|</span></li>
+<li>Media integrale e teorema della media integrale</li>
+<li>Primitive e integrale indefinito</li>
+<li>Una funzione senza primitive</li>
+<li>Teorema fondamentale del calcolo integrale</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (proprietà
+dell’integrale, primitive, teorema fondamentale)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+30/11)</li>
+</ul>
+<hr />
+<h2 id="avvisi">1. Avvisi</h2>
+<p>Lunedì 7 dicembre si fa il ponte (martedì 8 è festa). Il corso è in
+anticipo: non ci saranno più lezioni il giovedì, e si finirà comunque
+prima di Natale.</p>
+<hr />
+<h2 id="le-funzioni-continue-sono-integrabili">2. Le funzioni continue
+sono integrabili</h2>
+<p><strong>Teorema.</strong> <span class="math inline">f : [a, b] \to
+\mathbb{R}</span> continua <span class="math inline">\Rightarrow</span>
+<span class="math inline">f</span> integrabile.</p>
+<p><strong>Gli ingredienti.</strong> Le ipotesi sono quelle di
+Weierstrass: <span class="math inline">f</span> è limitata e su ogni
+intervallo chiuso ha massimo e minimo. Per <strong>Heine-Cantor</strong>
+<span class="math inline">f</span> è anche <strong>uniformemente
+continua</strong>: per ogni <span class="math inline">\varepsilon &gt;
+0</span> esiste <span class="math inline">\delta &gt; 0</span> tale che
+<span class="math inline">|x - y| &lt; \delta \Rightarrow |f(x) - f(y)|
+&lt; \varepsilon</span>, con lo stesso <span
+class="math inline">\delta</span> per tutti i punti.</p>
+<p><strong>Dimostrazione.</strong> Fisso <span
+class="math inline">\varepsilon</span>, prendo il <span
+class="math inline">\delta</span> di Heine-Cantor e una partizione con
+punti a distanza minore di <span class="math inline">\delta</span>. Su
+<span class="math inline">[x_{i-1}, x_i]</span> il sup è un massimo
+<span class="math inline">f(\xi_i)</span> e l’inf un minimo <span
+class="math inline">f(\eta_i)</span>, con <span
+class="math inline">|\xi_i - \eta_i| &lt; \delta</span>, quindi <span
+class="math inline">f(\xi_i) - f(\eta_i) &lt; \varepsilon</span>
+(positivo: niente valore assoluto). Allora</p>
+<p><span class="math display">S(P) - s(P) = \sum_{i=1}^{n} (x_i -
+x_{i-1})\big(f(\xi_i) - f(\eta_i)\big) &lt; \varepsilon \sum_{i=1}^{n}
+(x_i - x_{i-1}) = \varepsilon\,(b - a)</span></p>
+<p>(la somma delle lunghezze è <span class="math inline">b - a</span>).
+Anche <span class="math inline">\varepsilon(b - a)</span> è piccolo a
+piacere: si conclude con la condizione di Riemann (il passaggio da <span
+class="math inline">\varepsilon(b-a)</span> a <span
+class="math inline">\varepsilon</span> è lasciato per esercizio).</p>
+<hr />
+<h2 id="convenzioni">3. Convenzioni</h2>
+<p><span class="math display">\int_b^a f := -\int_a^b f \quad (a &lt;
+b), \qquad \int_a^a f := 0</span></p>
+<hr />
+<h2 id="le-tre-proprietà-fondamentali">4. Le tre proprietà
+fondamentali</h2>
+<p>Per <span class="math inline">f, g</span> integrabili su <span
+class="math inline">[a, b]</span> e <span class="math inline">\alpha,
+\beta \in \mathbb{R}</span>:</p>
+<ol type="1">
+<li><strong>Linearità:</strong> <span class="math inline">\int_a^b
+(\alpha f + \beta g) = \alpha\int_a^b f + \beta\int_a^b g</span>. (Con
+<span class="math inline">\alpha = \beta = 1</span>: integrale della
+somma = somma degli integrali; con <span class="math inline">g =
+0</span>: le costanti escono.) L’integrale non è una funzione reale di
+variabile reale: “lineare” non vuol dire che ha per grafico una
+retta.</li>
+<li><strong>Additività:</strong> <span class="math inline">\int_a^b f =
+\int_a^c f + \int_c^b f</span>. Vale anche se <span
+class="math inline">f</span> cambia segno e, grazie alle convenzioni,
+anche se <span class="math inline">c</span> è <strong>fuori</strong> da
+<span class="math inline">[a, b]</span> (purché <span
+class="math inline">f</span> sia definita lì): utile nei conti.</li>
+<li><strong>Monotonia:</strong> <span class="math inline">f(x) \le
+g(x)</span> per ogni <span class="math inline">x \in [a, b]</span> <span
+class="math inline">\Rightarrow</span> <span
+class="math inline">\int_a^b f \le \int_a^b g</span>.</li>
+</ol>
+<p>Seguono tutte dalla definizione (esercizio).</p>
+<p><strong>Il viceversa della monotonia è falso</strong> (da una domanda
+in aula). Su <span class="math inline">[0, 1]</span>:</p>
+<p><span class="math display">f(x) = \begin{cases} 4 &amp; x \in [0,
+\tfrac14] \\ 0 &amp; x \in (\tfrac14, 1] \end{cases} \qquad g(x) =
+\begin{cases} 0 &amp; x \in [0, \tfrac14] \\ 4 &amp; x \in (\tfrac14, 1]
+\end{cases}</span></p>
+<p><span class="math inline">\int_0^1 f = 1 &lt; 3 = \int_0^1 g</span>,
+ma <span class="math inline">f &gt; g</span> su <span
+class="math inline">[0, \frac14]</span>. Il prof: anche le cose semplici
+vanno scritte per bene, e scriverle richiede tempo; è così che si
+acquisisce abilità.</p>
+<hr />
+<h2 id="valore-assoluto">5. Valore assoluto</h2>
+<p>Da <span class="math inline">-|f| \le f \le |f|</span> e dalla
+monotonia (con linearità per il segno):</p>
+<p><span class="math display">-\int_a^b |f| \le \int_a^b f \le \int_a^b
+|f|, \qquad \text{cioè} \qquad \left|\int_a^b f\right| \le
+\left|\int_a^b |f|\right|</span></p>
+<ul>
+<li>È l’analogo della <strong>disuguaglianza triangolare</strong>
+(l’integrale estende la somma).</li>
+<li>Se <span class="math inline">f \ge 0</span> vale l’uguaglianza; se
+<span class="math inline">f</span> cambia segno in generale no.</li>
+<li>Il valore assoluto esterno a destra serve solo se <span
+class="math inline">a &gt; b</span> (allora l’integrale di <span
+class="math inline">|f|</span> è negativo).</li>
+</ul>
+<hr />
+<h2 id="media-integrale">6. Media integrale</h2>
+<p><strong>L’idea (il bicchiere di neve).</strong> Riempio di neve un
+bicchiere con fondo <span class="math inline">[a, b]</span>; il profilo
+della neve è il grafico di <span class="math inline">f</span>. Quando si
+scioglie (supponendo che il volume non cambi) il livello diventa
+costante: è il <strong>livello medio</strong>. Non è una media tra un
+numero finito di valori, ma tra infiniti.</p>
+<p><strong>I simboli del prof.</strong> Il livello <span
+class="math inline">\xi</span> è l’altezza del rettangolo di base <span
+class="math inline">b - a</span> con la stessa area del
+sottografico:</p>
+<p><span class="math display">\xi\,(b - a) = \int_a^b f \qquad
+\Rightarrow \qquad \xi = \frac{1}{b - a}\int_a^b f \quad \text{(media
+integrale)}</span></p>
+<p>“Somma” dei valori divisa per l’ampiezza dell’intervallo, che fa la
+parte del “numero di valori”.</p>
+<p><strong>Teorema della media integrale.</strong> Se <span
+class="math inline">f</span> è <strong>continua</strong> su <span
+class="math inline">[a, b]</span>, esiste <span class="math inline">c
+\in [a, b]</span> con</p>
+<p><span class="math display">\frac{1}{b - a}\int_a^b f =
+f(c)</span></p>
+<p>Senza continuità è falso: il grafico può “saltare” il livello medio.
+Per la dimostrazione si usa il teorema degli zeri, spostando il livello
+<span class="math inline">0</span> al livello <span
+class="math inline">\xi</span> (cioè il teorema dei valori
+intermedi).</p>
+<hr />
+<h2 id="primitive-e-integrale-indefinito">7. Primitive e integrale
+indefinito</h2>
+<p><strong>Definizione.</strong> Sia <span class="math inline">f : I \to
+\mathbb{R}</span>, <span class="math inline">I</span> intervallo. <span
+class="math inline">F : I \to \mathbb{R}</span> è una
+<strong>primitiva</strong> di <span class="math inline">f</span> se
+<span class="math inline">F</span> è derivabile e <span
+class="math inline">F&#39; = f</span> in <span
+class="math inline">I</span>.</p>
+<p>È il problema inverso della derivazione: trovare le primitive vuol
+dire risolvere l’<strong>equazione differenziale</strong> <span
+class="math inline">y&#39; = f</span>. (Già visto: <span
+class="math inline">y&#39; = y</span> ha come soluzioni <span
+class="math inline">c\,e^x</span>, <span class="math inline">c \in
+\mathbb{R}</span>.)</p>
+<p><strong>Integrale indefinito.</strong> L’insieme di tutte le
+primitive si indica</p>
+<p><span class="math display">\int f(x)\,dx = \{F : I \to \mathbb{R}
+\text{ derivabile} : F&#39; = f\}</span></p>
+<p>Attenzione: somiglia all’integrale definito, ma è tutt’altro. <span
+class="math inline">\int_a^b f</span> è un <strong>numero</strong>
+(un’area, se esiste); <span class="math inline">\int f(x)\,dx</span> è
+un <strong>insieme di funzioni</strong>.</p>
+<p><strong>Con i numeri.</strong></p>
+<ul>
+<li><span class="math inline">f(x) = 1</span>: <span
+class="math inline">F(x) = x</span>, e anche <span class="math inline">x
++ c</span>.</li>
+<li><span class="math inline">f(x) = x</span>: <span
+class="math inline">\frac{x^2}{2} + c</span> (<span
+class="math inline">x^2</span> ha derivata <span
+class="math inline">2x</span>: divido per 2).</li>
+<li><span class="math inline">f(x) = e^x</span>: <span
+class="math inline">e^x + c</span>. La costante va
+<strong>sommata</strong>: <span class="math inline">c\,e^x</span> è
+soluzione di <span class="math inline">y&#39; = y</span>, non primitiva
+di <span class="math inline">e^x</span> (salvo <span
+class="math inline">c = 1</span>).</li>
+</ul>
+<p>Una tabella di derivate letta al contrario è una tabella di
+primitive.</p>
+<hr />
+<h2 id="una-funzione-senza-primitive">8. Una funzione senza
+primitive</h2>
+<p><span class="math display">f(x) = \begin{cases} -1 &amp; x \le 0 \\ 1
+&amp; x &gt; 0 \end{cases}</span></p>
+<p>Il candidato naturale (<span class="math inline">x</span> dove <span
+class="math inline">f = 1</span>, <span class="math inline">-x</span>
+dove <span class="math inline">f = -1</span>) è <span
+class="math inline">|x|</span>, non derivabile in <span
+class="math inline">0</span>; con costanti diverse sui due pezzi va
+sempre male. <strong>In un colpo solo:</strong> se <span
+class="math inline">F</span> fosse una primitiva, il rapporto
+incrementale in <span class="math inline">0</span> è una forma <span
+class="math inline">0/0</span> e <span class="math inline">F</span> è
+derivabile, quindi si può usare de l’Hôpital da destra e da
+sinistra:</p>
+<p><span class="math display">\lim_{x \to 0^+} \frac{F(x) - F(0)}{x} =
+\lim_{x \to 0^+} f(x) = 1, \qquad \lim_{x \to 0^-} \frac{F(x) - F(0)}{x}
+= -1</span></p>
+<p>I limiti destro e sinistro sono diversi: <span
+class="math inline">F</span> non è derivabile in <span
+class="math inline">0</span>, assurdo. Quindi <span
+class="math inline">\int f(x)\,dx = \emptyset</span>. (In aula il prof
+aveva prima applicato de l’Hôpital al limite intero; uno studente ha
+osservato che serve il limite da destra e da sinistra.) Succede ogni
+volta che <span class="math inline">f</span> ha un salto.</p>
+<hr />
+<h2 id="teorema-fondamentale-del-calcolo-integrale">9. Teorema
+fondamentale del calcolo integrale</h2>
+<p><strong>La domanda.</strong> Qual è una primitiva di una funzione
+continua complicatissima, per esempio un quoziente con logaritmi,
+arcotangenti, seni…? Risposta: la sua <strong>funzione
+integrale</strong>.</p>
+<p><strong>Teorema.</strong> Sia <span class="math inline">f</span>
+<strong>continua</strong> sull’intervallo <span
+class="math inline">I</span> e <span class="math inline">x_0 \in
+I</span>. Allora</p>
+<p><span class="math display">F(x) = \int_{x_0}^{x} f(t)\,dt</span></p>
+<p>è una primitiva di <span class="math inline">f</span>: <span
+class="math inline">F</span> è derivabile in ogni <span
+class="math inline">x \in I</span> e <span class="math inline">F&#39;(x)
+= f(x)</span>.</p>
+<ul>
+<li><span class="math inline">F</span> è definita su tutto <span
+class="math inline">I</span>: per ogni <span
+class="math inline">x</span>, <span class="math inline">f</span> è
+continua sull’intervallo chiuso tra <span class="math inline">x_0</span>
+e <span class="math inline">x</span>, quindi integrabile (se <span
+class="math inline">x &lt; x_0</span> si usa la convenzione col segno
+meno).</li>
+<li>Cambiando <span class="math inline">x_0</span> si ottengono altre
+funzioni integrali: sono <strong>tutte</strong> primitive.</li>
+<li>Un integrale è una funzione come un’altra: non è obbligatorio
+“calcolarlo”.</li>
+</ul>
+<p><strong>Dimostrazione.</strong> Rapporto incrementale (de l’Hôpital
+non serve: richiederebbe proprio <span
+class="math inline">F&#39;</span>). Per additività</p>
+<p><span class="math display">\frac{F(x + h) - F(x)}{h} =
+\frac1h\left(\int_{x_0}^{x+h} f - \int_{x_0}^{x} f\right) =
+\frac1h\int_{x}^{x+h} f(t)\,dt</span></p>
+<p>(anche se <span class="math inline">x_0</span> non sta tra <span
+class="math inline">x</span> e <span class="math inline">x + h</span>).
+Questa è una <strong>media integrale</strong>: per il teorema della
+media esiste <span class="math inline">c_h</span> tra <span
+class="math inline">x</span> e <span class="math inline">x + h</span>
+con media <span class="math inline">= f(c_h)</span>. Se <span
+class="math inline">h \to 0</span>, <span class="math inline">c_h \to
+x</span> e, per la <strong>continuità</strong> di <span
+class="math inline">f</span>, <span class="math inline">f(c_h) \to
+f(x)</span>. Il limite esiste, è finito e vale <span
+class="math inline">f(x)</span>.</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

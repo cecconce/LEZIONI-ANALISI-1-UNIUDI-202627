@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>45 LEZ UNIVERSITA&#x27; – Tutte le primitive su un intervallo, formula fondamentale del calcolo integrale, tabelle di primitive, integrazione per parti</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-tutte-le-primitive-su-un-intervallo-formula-fondamentale-del-calcolo-integrale-tabelle-di-primitive-integrazione-per-parti">45
+LEZ UNIVERSITA’ – Tutte le primitive su un intervallo, formula
+fondamentale del calcolo integrale, tabelle di primitive, integrazione
+per parti</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 01/12/2026, videolezioni ore
+8:35 (57 min) e ore 9:43 (36 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Senza continuità il teorema fondamentale non vale</li>
+<li>Su un intervallo le primitive differiscono per una costante</li>
+<li>Formula fondamentale del calcolo integrale</li>
+<li>Funzioni con punti di discontinuità</li>
+<li>Tabelle di primitive e regole (<span class="math inline">f^\alpha
+f&#39;</span>, <span class="math inline">f&#39;/f</span>, somma, <span
+class="math inline">f(\alpha x + \beta)</span>)</li>
+<li>Esercizi di calcolo di primitive</li>
+<li>Esistenza e calcolo di integrali definiti (completamento del
+quadrato)</li>
+<li>Formula di integrazione per parti</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (calcolo integrale,
+tabelle delle primitive)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+01/12)</li>
+</ul>
+<hr />
+<h2 id="le-ipotesi-servono">1. Le ipotesi servono</h2>
+<p>Domanda da farsi sempre davanti a un teorema: le ipotesi sono davvero
+necessarie? Per <span class="math inline">f = -1</span> su <span
+class="math inline">[-1, 0]</span>, <span class="math inline">f =
+1</span> su <span class="math inline">(0, 1]</span> (non continua in
+<span class="math inline">0</span>) la funzione integrale con <span
+class="math inline">x_0 = 0</span> è <span class="math inline">F(x) =
+|x|</span>, <strong>non derivabile in <span
+class="math inline">0</span></strong>: senza continuità il teorema
+fondamentale non vale (e infatti questa <span
+class="math inline">f</span> non ha primitive).</p>
+<hr />
+<h2 id="tutte-le-primitive">2. Tutte le primitive</h2>
+<p><strong>Teorema.</strong> Sia <span class="math inline">I</span> un
+<strong>intervallo</strong>, <span class="math inline">f : I \to
+\mathbb{R}</span> e <span class="math inline">F</span> una primitiva di
+<span class="math inline">f</span>. Allora</p>
+<p><span class="math display">\int f(x)\,dx = \{F + c : c \in
+\mathbb{R}\}</span></p>
+<p>Aggiungendo una costante si ottiene ancora una primitiva; il teorema
+dice che <strong>non ce ne sono altre</strong>.</p>
+<p><strong>Se il dominio non è un intervallo è falso.</strong> <span
+class="math inline">f(x) = x</span> su <span class="math inline">A =
+[-2, -1] \cup [1, 2]</span>. La funzione</p>
+<p><span class="math display">G(x) = \begin{cases} \frac{x^2}{2} &amp; x
+\in [-2, -1] \\ \frac{x^2}{2} + 1 &amp; x \in [1, 2]
+\end{cases}</span></p>
+<p>ha <span class="math inline">G&#39; = x</span> su tutto <span
+class="math inline">A</span>, ma <span class="math inline">G -
+\frac{x^2}{2}</span> vale <span class="math inline">0</span> su un pezzo
+e <span class="math inline">1</span> sull’altro: non è costante. Le
+primitive sono <span class="math inline">\frac{x^2}{2}</span> più una
+costante <strong>su ciascun intervallo</strong> (anche diverse tra
+loro).</p>
+<p><strong>Dimostrazione.</strong> L’inclusione <span
+class="math inline">\{F + c\} \subseteq \int f</span> è nota. Viceversa,
+sia <span class="math inline">y</span> una primitiva e <span
+class="math inline">w = y - F</span>. Allora <span
+class="math inline">w&#39; = y&#39; - F&#39; = f - f = 0</span> e,
+poiché <span class="math inline">I</span> è un intervallo, <span
+class="math inline">w</span> è costante (conseguenza del teorema di
+Lagrange): <span class="math inline">w = c</span>, cioè <span
+class="math inline">y = F + c</span>.</p>
+<p><strong>Conseguenza.</strong> Se <span class="math inline">f</span> è
+continua sull’intervallo <span class="math inline">I</span>, le
+primitive sono esattamente <span class="math inline">F(x) =
+\int_{x_0}^{x} f(t)\,dt + c</span>.</p>
+<hr />
+<h2 id="formula-fondamentale-del-calcolo-integrale">3. Formula
+fondamentale del calcolo integrale</h2>
+<p>Con <span class="math inline">F(x) = \int_{x_0}^x f + c</span> e
+<span class="math inline">I = [a, b]</span>:</p>
+<p><span class="math display">F(b) - F(a) = \int_{x_0}^{b} f + c -
+\int_{x_0}^{a} f - c = \int_{a}^{x_0} f + \int_{x_0}^{b} f = \int_a^b
+f</span></p>
+<p><strong>Teorema.</strong> Se <span class="math inline">f</span> è
+continua su <span class="math inline">[a, b]</span> e <span
+class="math inline">F</span> è una qualunque primitiva di <span
+class="math inline">f</span>:</p>
+<p><span class="math display">\int_a^b f(x)\,dx = F(b) - F(a) =
+\big[F(x)\big]_a^b</span></p>
+<p>Non servono più somme inferiori, superiori, sup e inf: basta trovare
+una primitiva.</p>
+<hr />
+<h2 id="se-f-ha-discontinuità">4. Se <span class="math inline">f</span>
+ha discontinuità</h2>
+<p>Applicare la formula a una funzione non continua può dare un
+risultato sbagliato. Se <span class="math inline">f</span> ha un salto
+in <span class="math inline">c</span>, si spezza: <span
+class="math inline">\int_a^b f = \int_a^c f + \int_c^b f</span> e si
+applica la formula a ciascun pezzo, dove <span
+class="math inline">f</span> è continua. Con <span
+class="math inline">r</span> punti di discontinuità si sommano <span
+class="math inline">r + 1</span> integrali.</p>
+<hr />
+<h2 id="tabelle-di-primitive">5. Tabelle di primitive</h2>
+<p><strong>Prima tabella</strong> = tabella delle derivate letta al
+contrario: <span class="math inline">k \to kx</span>; <span
+class="math inline">x^\alpha \to \frac{x^{\alpha+1}}{\alpha+1}</span>
+(<span class="math inline">\alpha \ne -1</span>); <span
+class="math inline">\frac1x \to \log|x|</span>; <span
+class="math inline">\sin \to -\cos</span>; <span
+class="math inline">\cos \to \sin</span>; …</p>
+<p><strong>Seconda tabella</strong> (funzioni composte):</p>
+<p><span class="math display">f(x)^\alpha f&#39;(x) \ \to \
+\frac{f(x)^{\alpha+1}}{\alpha + 1} \quad (\alpha \ne -1), \qquad
+\frac{f&#39;(x)}{f(x)} \ \to \ \log|f(x)|</span></p>
+<p>Si verifica derivando: <span
+class="math inline">\frac{d}{dx}\frac{f^{\alpha+1}}{\alpha+1} =
+\frac{(\alpha+1) f^\alpha f&#39;}{\alpha+1} = f^\alpha f&#39;</span>. Il
+caso <span class="math inline">\alpha = -1</span> è la seconda
+formula.</p>
+<p><strong>Con i numeri.</strong> <span class="math inline">\sin^3 x
+\cos x</span> è della forma <span class="math inline">f^3 f&#39;</span>
+con <span class="math inline">f = \sin</span>:</p>
+<p><span class="math display">\int_0^{\pi/2} \sin^3 x \cos x\,dx =
+\left[\frac{\sin^4 x}{4}\right]_0^{\pi/2} = \frac14</span></p>
+<p>(tra <span class="math inline">0</span> e <span
+class="math inline">\pi</span> verrebbe <span
+class="math inline">0</span>).</p>
+<p><strong>Regole.</strong></p>
+<ul>
+<li><span class="math inline">F + G</span> è una primitiva di <span
+class="math inline">f + g</span>; <span class="math inline">\alpha
+F</span> è una primitiva di <span class="math inline">\alpha f</span>
+(si verifica derivando).</li>
+<li><span class="math inline">\dfrac{F(\alpha x + \beta)}{\alpha}</span>
+è una primitiva di <span class="math inline">f(\alpha x + \beta)</span>,
+<span class="math inline">\alpha \ne 0</span>: derivando, la derivata
+interna <span class="math inline">\alpha</span> si semplifica.
+Attenzione: vale solo dentro una funzione <strong>affine</strong> <span
+class="math inline">\alpha x + \beta</span>, non per una composizione
+qualunque come <span class="math inline">\sin(e^x)</span> (quella si
+farà per sostituzione).</li>
+</ul>
+<hr />
+<h2 id="calcolo-di-primitive-gli-esempi-in-aula">6. Calcolo di
+primitive: gli esempi in aula</h2>
+<ul>
+<li><span class="math inline">f(x) = 3 + \frac{x}{2} - 2x^3</span>:
+<span class="math inline">F(x) = 3x + \frac{x^2}{4} -
+\frac{x^4}{2}</span>. <strong>Conviene sempre verificare
+derivando.</strong> Il dominio è <span
+class="math inline">\mathbb{R}</span> (intervallo): tutte le primitive
+sono <span class="math inline">F + c</span>.</li>
+<li><span class="math inline">f(x) = \frac{x + 1}{x + 2}</span>, dominio
+<span class="math inline">(-\infty, -2) \cup (-2, +\infty)</span> (non è
+un intervallo). Non c’è in tabella; “vorrei <span class="math inline">x
++ 2</span> al numeratore”: lo aggiungo e lo tolgo,</li>
+</ul>
+<p><span class="math display">\frac{x + 1}{x + 2} = \frac{x + 2}{x + 2}
+- \frac{1}{x + 2} = 1 - \frac{1}{x + 2} \qquad \Rightarrow \qquad F(x) =
+x - \log|x + 2|</span></p>
+<ul>
+<li><span class="math inline">f(x) = (3x + 2)^{-1/2} = \frac{1}{\sqrt{3x
++ 2}}</span>, dominio <span class="math inline">x &gt; -\frac23</span>.
+Una primitiva di <span class="math inline">x^{-1/2}</span> è <span
+class="math inline">2\sqrt{x}</span>, quindi <span
+class="math inline">F(x) = \frac{2\sqrt{3x + 2}}{3}</span>.</li>
+<li><span class="math inline">\tan^2 x = (1 + \tan^2 x) - 1</span>:
+<span class="math inline">F(x) = \tan x - x</span>.</li>
+<li><span class="math inline">\sin 2x + 3\cos(2x + 1) + e^{3x}</span>:
+tre composizioni con funzioni affini (lasciato da fare).</li>
+<li><span class="math inline">\frac{2x}{1 + x^2}</span>: il numeratore è
+la derivata del denominatore, <span class="math inline">F(x) = \log(1 +
+x^2)</span> (oppure dalla prima tabella).</li>
+</ul>
+<hr />
+<h2 id="integrali-definiti-esistenza-e-calcolo">7. Integrali definiti:
+esistenza e calcolo</h2>
+<p><strong>Esercizio.</strong> Discutere l’esistenza di <span
+class="math inline">\int_{-1/2}^{0} \frac{dx}{x^2 + x + 1}</span> e
+calcolarlo.</p>
+<ul>
+<li><strong>Esistenza.</strong> Il discriminante di <span
+class="math inline">x^2 + x + 1</span> è negativo: il denominatore non
+si annulla, dominio <span class="math inline">\mathbb{R}</span>, <span
+class="math inline">f</span> continua. Per il <strong>teorema di
+integrabilità delle funzioni continue</strong> l’integrale esiste. Il
+prof: allo scritto citate il teorema che usate (se non lo scrivete,
+all’orale ve lo chiede).</li>
+<li><strong>Calcolo.</strong> In tabella c’è <span
+class="math inline">\frac{1}{x^2 + k^2}</span> (e vale anche con <span
+class="math inline">\alpha x + \beta</span> al posto di <span
+class="math inline">x</span>). <strong>Completo il quadrato:</strong>
+<span class="math inline">x^2 + x + 1 = \left(x + \frac12\right)^2 +
+\frac34</span>, quindi <span class="math inline">k =
+\frac{\sqrt3}{2}</span> e</li>
+</ul>
+<p><span class="math display">F(x) = \frac{2}{\sqrt3}\arctan\frac{x +
+\frac12}{\frac{\sqrt3}{2}} = \frac{2}{\sqrt3}\arctan\frac{2x +
+1}{\sqrt3}</span></p>
+<p>poi <span class="math inline">F(0) - F\!\left(-\frac12\right)</span>
+(conti finali lasciati da fare).</p>
+<p><strong>Un secondo esercizio</strong> (testo incerto nella
+trascrizione): integrando con <span class="math inline">\sqrt{x(1 -
+x)}</span> al denominatore, su <span class="math inline">\left[\frac14,
+\frac12\right]</span>. Dominio: <span class="math inline">x(1 - x) &gt;
+0</span> se i fattori hanno lo stesso segno; il caso “entrambi negativi”
+(<span class="math inline">x &lt; 0</span> e <span class="math inline">x
+&gt; 1</span>) è vuoto, resta <span class="math inline">(0, 1)</span>.
+L’intervallo di integrazione è contenuto nel dominio, <span
+class="math inline">f</span> è continua lì, quindi l’integrale esiste.
+Per calcolarlo si completa il quadrato come prima.</p>
+<hr />
+<h2 id="integrazione-per-parti">8. Integrazione per parti</h2>
+<p><strong>Il problema.</strong> Per le somme è facile; per i prodotti
+no: <span class="math inline">F\,G</span> <strong>non</strong> è una
+primitiva di <span class="math inline">f\,g</span> (derivando viene
+<span class="math inline">fG + Fg</span>).</p>
+<p><strong>L’idea.</strong> Parto dalla derivata del prodotto, <span
+class="math inline">(fg)&#39; = f&#39;g + fg&#39;</span>, e la integro
+su <span class="math inline">[a, b]</span> (servono <span
+class="math inline">f, g</span> derivabili con <strong>derivata
+continua</strong>, così tutto è integrabile). L’integrale di una
+derivata è la funzione calcolata agli estremi:</p>
+<p><span class="math display">\big[f g\big]_a^b = \int_a^b f&#39; g +
+\int_a^b f g&#39; \qquad \Rightarrow \qquad \int_a^b f&#39;(x) g(x)\,dx
+= \big[f(x) g(x)\big]_a^b - \int_a^b f(x) g&#39;(x)\,dx</span></p>
+<p><strong>Teorema (integrazione per parti).</strong> Vale per <span
+class="math inline">f, g</span> derivabili con derivata continua; vale
+anche per gli integrali indefiniti: <span class="math inline">\int
+f&#39; g = f g - \int f g&#39;</span>.</p>
+<p>La derivata “passa” da <span class="math inline">f</span> a <span
+class="math inline">g</span>: conviene quando <span
+class="math inline">f g&#39;</span> è più facile da integrare di <span
+class="math inline">f&#39; g</span>.</p>
+<p><strong>Con i numeri.</strong> <span class="math inline">\int_1^2 x
+\log x\,dx</span>. Di <span class="math inline">x</span> è facile sia
+derivare che integrare; del logaritmo è più facile la derivata. Quindi
+<span class="math inline">f&#39; = x</span> (<span class="math inline">f
+= \frac{x^2}{2}</span>) e <span class="math inline">g = \log x</span>
+(<span class="math inline">g&#39; = \frac1x</span>):</p>
+<p><span class="math display">\int_1^2 x\log x\,dx =
+\left[\frac{x^2}{2}\log x\right]_1^2 - \int_1^2
+\frac{x^2}{2}\cdot\frac1x\,dx = 2\log 2 - \int_1^2
+\frac{x}{2}\,dx</span></p>
+<p>e l’ultimo integrale è l’area di un trapezio.</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

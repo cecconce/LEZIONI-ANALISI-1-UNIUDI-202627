@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>42 LEZ UNIVERSITA&#x27; – Funzioni convesse e concave, convessità in un punto, criterio della derivata seconda, primo studio di funzione</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-funzioni-convesse-e-concave-convessità-in-un-punto-criterio-della-derivata-seconda-primo-studio-di-funzione">42
+LEZ UNIVERSITA’ – Funzioni convesse e concave, convessità in un punto,
+criterio della derivata seconda, primo studio di funzione</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 26/11/2026, videolezione ore
+13:31 (48 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Insiemi convessi ed epigrafico</li>
+<li>Tre modi di vedere la convessità vicino a un punto</li>
+<li>Definizione di funzione convessa e concava su un intervallo</li>
+<li>Funzione convessa in un punto (sopra la retta tangente)</li>
+<li>Legame tra le due definizioni</li>
+<li>Criterio della derivata seconda</li>
+<li>Esempio di studio del grafico: <span class="math inline">h(x) = (x^2
+- 3x + 2)\,e^{2x}</span></li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (funzioni convesse,
+studio del grafico)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione della videolezione (lezione del
+26/11)</li>
+</ul>
+<hr />
+<h2 id="insiemi-convessi">1. Insiemi convessi</h2>
+<p><strong>L’idea.</strong> Un insieme del piano è
+<strong>convesso</strong> se, presi due suoi punti qualunque, il
+segmento che li unisce sta tutto dentro l’insieme. Se esistono due punti
+il cui segmento esce dall’insieme, l’insieme non è convesso.</p>
+<p>Una funzione sarà convessa quando il suo <strong>epigrafico</strong>
+(la parte di piano sopra il grafico) è un insieme convesso. A parole
+povere: grafico “a U” come <span class="math inline">x^2</span> =
+convessa; “a U rovesciata” = concava.</p>
+<hr />
+<h2 id="tre-osservazioni">2. Tre osservazioni</h2>
+<p>Vicino a un punto dove la funzione tende a “flettere verso
+l’alto”:</p>
+<ol type="1">
+<li>la <strong>parabola osculatrice</strong> è rivolta verso l’alto
+(verso il basso dove flette in giù);</li>
+<li>il grafico sta tutto <strong>sopra la retta tangente</strong>,
+localmente;</li>
+<li>il <strong>segmento</strong> che unisce due punti del grafico sta
+sopra il grafico (il segmento, non tutta la retta).</li>
+</ol>
+<p>Sono tre possibili definizioni. La prima richiede due derivate, la
+seconda una; quella col segmento non richiede derivabilità, quindi vale
+per più funzioni: è quella che si sceglie.</p>
+<hr />
+<h2 id="definizione">3. Definizione</h2>
+<p><strong>I simboli del prof.</strong> Sia <span
+class="math inline">I</span> un intervallo e <span class="math inline">f
+: I \to \mathbb{R}</span>. <span class="math inline">f</span> è
+<strong>convessa in <span class="math inline">I</span></strong> se</p>
+<p><span class="math display">f\big(\lambda x + (1 - \lambda) y\big) \le
+\lambda f(x) + (1 - \lambda) f(y) \qquad \forall x, y \in I,\ \forall
+\lambda \in [0, 1]</span></p>
+<p><strong>Cosa dice.</strong> Al variare di <span
+class="math inline">\lambda</span>, a destra c’è il segmento che unisce
+<span class="math inline">(x, f(x))</span> e <span
+class="math inline">(y, f(y))</span>, a sinistra il valore di <span
+class="math inline">f</span> nei punti tra <span
+class="math inline">x</span> e <span class="math inline">y</span>: il
+segmento sta sopra. Per <span class="math inline">\lambda = 1</span> o
+<span class="math inline">\lambda = 0</span> si ottiene <span
+class="math inline">f(x) \le f(x)</span> (gli estremi del segmento sono
+sul grafico).</p>
+<ul>
+<li>Se vale sempre l’<strong>uguaglianza</strong>, la funzione è
+omogenea e additiva: il grafico è una retta, e il segmento coincide col
+grafico.</li>
+<li><span class="math inline">f</span> è <strong>concava</strong> se
+vale la disuguaglianza opposta (<span
+class="math inline">\ge</span>).</li>
+</ul>
+<hr />
+<h2 id="convessa-in-un-punto">4. Convessa in un punto</h2>
+<p>Nella definizione precedente servono due punti; in un solo punto si
+usa la tangente.</p>
+<p><strong>I simboli del prof.</strong> <span class="math inline">f : I
+\to \mathbb{R}</span> derivabile in <span class="math inline">x_0</span>
+(serve per avere la retta tangente) è <strong>convessa in <span
+class="math inline">x_0</span></strong> se esiste <span
+class="math inline">\delta &gt; 0</span> tale che</p>
+<p><span class="math display">f(x) \ge f(x_0) + f&#39;(x_0)(x - x_0)
+\qquad \forall x \in I,\ |x - x_0| &lt; \delta</span></p>
+<p>La retta tangente sono i primi due termini della formula di Taylor.
+<strong>Concava in <span class="math inline">x_0</span></strong>: con
+<span class="math inline">\le</span> (sotto la tangente).</p>
+<hr />
+<h2 id="legame-tra-le-due-definizioni">5. Legame tra le due
+definizioni</h2>
+<ul>
+<li>“Convessa in ogni punto” <span
+class="math inline">\Rightarrow</span> “convessa in <span
+class="math inline">I</span>” (con la derivabilità, che è già richiesta
+per parlare di convessità in un punto).</li>
+<li>Il viceversa <strong>no</strong>: <span
+class="math inline">|x|</span> è convessa su <span
+class="math inline">\mathbb{R}</span> (ogni segmento tra due punti del
+grafico sta sopra), ma non è derivabile in <span
+class="math inline">0</span>, quindi non ha senso dire che è convessa in
+<span class="math inline">0</span>.</li>
+</ul>
+<p><strong>Teorema.</strong> Se <span class="math inline">f</span> è
+derivabile in <span class="math inline">I</span>: <span
+class="math inline">f</span> convessa in <span
+class="math inline">I</span> <span class="math inline">\iff</span> <span
+class="math inline">f</span> convessa in ogni <span
+class="math inline">x_0 \in I</span>. Analogo per le concave.
+(Dimostrazione per esercizio: basta usare le definizioni.)</p>
+<hr />
+<h2 id="criterio-della-derivata-seconda">6. Criterio della derivata
+seconda</h2>
+<p>Per studiare il grafico conosco solo la legge, e la definizione col
+segmento è difficile da verificare. Conviene guardare la parabola
+osculatrice:</p>
+<p><span class="math display">y = f(x_0) + f&#39;(x_0)(x - x_0) +
+\frac{f&#39;&#39;(x_0)}{2}(x - x_0)^2</span></p>
+<p>È rivolta verso l’alto se <span class="math inline">f&#39;&#39;(x_0)
+&gt; 0</span>, verso il basso se <span
+class="math inline">f&#39;&#39;(x_0) &lt; 0</span>, è una retta
+(parabola degenere) se <span class="math inline">f&#39;&#39;(x_0) =
+0</span>.</p>
+<p><strong>Teorema.</strong> Se <span class="math inline">f</span> è
+derivabile due volte nell’intervallo <span
+class="math inline">I</span>:</p>
+<p><span class="math display">f \text{ convessa in } I \iff
+f&#39;&#39;(x) \ge 0 \ \ \forall x \in I, \qquad f \text{ concava in } I
+\iff f&#39;&#39;(x) \le 0 \ \ \forall x \in I</span></p>
+<hr />
+<h2 id="esempio-hx-x2---3x-2e2x">7. Esempio: <span
+class="math inline">h(x) = (x^2 - 3x + 2)\,e^{2x}</span></h2>
+<ul>
+<li><strong>Dominio:</strong> <span class="math inline">\mathbb{R} =
+(-\infty, +\infty)</span>; <span class="math inline">h</span> è
+continua.</li>
+<li><strong>Limiti:</strong> per <span class="math inline">x \to
++\infty</span>, <span class="math inline">(+\infty)\cdot(+\infty) =
++\infty</span>. Per <span class="math inline">x \to -\infty</span> è
+<span class="math inline">\infty \cdot 0</span>, forma indeterminata, ma
+per un limite fondamentale l’esponenziale “vince” sul polinomio: il
+limite è <span class="math inline">0</span>.</li>
+<li><strong>Derivata prima</strong> (prodotto e funzione composta):</li>
+</ul>
+<p><span class="math display">h&#39;(x) = (2x - 3)e^{2x} + (x^2 - 3x +
+2)\,2e^{2x} = e^{2x}(2x^2 - 4x + 1)</span></p>
+<p><span class="math inline">e^{2x} &gt; 0</span>, quindi il segno è
+quello di <span class="math inline">2x^2 - 4x + 1</span>, che si annulla
+in <span class="math inline">x = 1 \pm \frac{1}{\sqrt2}</span> (entrambi
+positivi). <span class="math inline">h</span> cresce fino a <span
+class="math inline">1 - \frac{1}{\sqrt2}</span> (massimo), decresce fino
+a <span class="math inline">1 + \frac{1}{\sqrt2}</span> (minimo), poi
+cresce.</p>
+<ul>
+<li>Il minimo è positivo o negativo? Basta calcolare il segno di <span
+class="math inline">h\left(1 + \frac{1}{\sqrt2}\right)</span>: risulta
+<strong>negativo</strong>, quindi il grafico attraversa l’asse <span
+class="math inline">x</span>.</li>
+<li><strong>Derivata seconda:</strong> il segno dipende da un’altra
+disequazione di secondo grado; <span class="math inline">h&#39;&#39; \ge
+0</span> fuori dall’intervallo tra <span class="math inline">\frac{1 -
+\sqrt3}{2}</span> e <span class="math inline">\frac{1 +
+\sqrt3}{2}</span>. Quindi <span class="math inline">h</span> è
+<strong>convessa</strong> su <span class="math inline">\left(-\infty,
+\frac{1-\sqrt3}{2}\right]</span>, <strong>concava</strong> in mezzo, di
+nuovo <strong>convessa</strong> su <span
+class="math inline">\left[\frac{1+\sqrt3}{2},
++\infty\right)</span>.</li>
+</ul>
+<p>Conti completi e grafico sono sulle slide.</p>
+<p><strong>Schema.</strong> Nello schema del dominio si segnano con
+linee tratteggiate i punti che dividono gli intervalli (tratteggiate =
+non esclusi dal dominio), e sotto il segno di <span
+class="math inline">h&#39;</span> (o <span
+class="math inline">h&#39;&#39;</span>) e l’andamento.</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

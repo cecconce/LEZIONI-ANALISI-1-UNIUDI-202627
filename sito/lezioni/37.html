@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>37 LEZ UNIVERSITA&#x27; – Derivate successive, retta tangente, punti di massimo e minimo assoluti e locali</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-derivate-successive-retta-tangente-punti-di-massimo-e-minimo-assoluti-e-locali">37
+LEZ UNIVERSITA’ – Derivate successive, retta tangente, punti di massimo
+e minimo assoluti e locali</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 19/11/2026, videolezione ore
+13:30 (circa 48 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Funzione derivata e derivate di ordine superiore</li>
+<li>Significato geometrico: dalla retta secante alla retta tangente</li>
+<li>Esercizi: tangente a <span class="math inline">x^2</span> in <span
+class="math inline">(1, 1)</span>; <span class="math inline">|x|</span>
+non ha tangente in <span class="math inline">0</span></li>
+<li>Perché i problemi di massimo e minimo sono importanti</li>
+<li>Punto di massimo/minimo e valore massimo/minimo</li>
+<li>Punti di massimo e minimo locali (relativi)</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (calcolo
+differenziale, problemi di massimo e minimo)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+19/11)</li>
+</ul>
+<hr />
+<h2 id="derivate-di-ordine-superiore">1. Derivate di ordine
+superiore</h2>
+<p>Se <span class="math inline">f</span> è derivabile in tutto il
+dominio, <span class="math inline">x \mapsto f&#39;(x)</span> è a sua
+volta una <strong>funzione</strong> (la funzione derivata). Se è
+derivabile, la sua derivata è la <strong>derivata seconda</strong>, poi
+la terza e così via.</p>
+<p><strong>I simboli del prof.</strong></p>
+<p><span class="math display">f&#39;&#39;(x_0), \quad \frac{d^2
+f}{dx^2}(x_0), \quad D^2 f(x_0), \quad f^{(2)}(x_0); \qquad
+f&#39;&#39;&#39;, \ f^{(4)}, \ \dots, \ f^{(n)}</span></p>
+<p>La parentesi in <span class="math inline">f^{(2)}</span> serve a non
+confonderla con <span class="math inline">f^2</span> (il quadrato). Per
+la derivata <span class="math inline">n</span>-esima generica si scrive
+per forza <span class="math inline">f^{(n)}</span>: un <span
+class="math inline">n</span> generico non si scrive in numeri
+romani.</p>
+<hr />
+<h2 id="significato-geometrico-la-retta-tangente">2. Significato
+geometrico: la retta tangente</h2>
+<p><strong>Retta secante.</strong> Per i punti <span
+class="math inline">(x_0, f(x_0))</span> e <span
+class="math inline">(x_0 + h, f(x_0 + h))</span> passa la retta</p>
+<p><span class="math display">y = \frac{f(x_0 + h) - f(x_0)}{h}\,(x -
+x_0) + f(x_0)</span></p>
+<p>È davvero una retta (costante per <span class="math inline">x</span>
+più costante: <span class="math inline">x_0</span> e <span
+class="math inline">h</span> sono fissati) e passa per i due punti (si
+sostituisce <span class="math inline">x = x_0</span> e <span
+class="math inline">x = x_0 + h</span>); per due punti distinti passa
+una sola retta.</p>
+<p><strong>Retta tangente.</strong> Facendo <span class="math inline">h
+\to 0</span> il secondo punto scivola sul primo e la secante tende a una
+retta limite; il rapporto incrementale tende a <span
+class="math inline">f&#39;(x_0)</span>. Se <span
+class="math inline">f</span> è derivabile in <span
+class="math inline">x_0</span>, si chiama <strong>retta
+tangente</strong> al grafico in <span class="math inline">(x_0,
+f(x_0))</span> la retta</p>
+<p><span class="math display">y = f&#39;(x_0)\,(x - x_0) +
+f(x_0)</span></p>
+<p><strong>Significato geometrico.</strong> <span
+class="math inline">f&#39;(x_0)</span> è la <strong>pendenza</strong>
+(coefficiente angolare <span class="math inline">m</span>) della retta
+tangente. Conseguenza anticipata: dove la funzione decresce la tangente
+scende, quindi la derivata è negativa; dove cresce è positiva. Il legame
+tra monotonia e segno della derivata diventerà un teorema.</p>
+<hr />
+<h2 id="esercizi">3. Esercizi</h2>
+<p><strong>Tangente a <span class="math inline">f(x) = x^2</span> in
+<span class="math inline">(1, 1)</span>.</strong> <span
+class="math inline">f&#39;(x) = 2x</span>, quindi <span
+class="math inline">f&#39;(1) = 2</span> e <span
+class="math inline">f(1) = 1</span>:</p>
+<p><span class="math display">y = 2(x - 1) + 1 = 2x - 1</span></p>
+<p>Controllo: in <span class="math inline">x = 1</span> dà <span
+class="math inline">1</span>, e la pendenza <span
+class="math inline">2</span> è positiva come nel disegno.</p>
+<p><strong><span class="math inline">|x|</span> in <span
+class="math inline">0</span>.</strong> La formula richiederebbe <span
+class="math inline">f&#39;(0)</span>, che non esiste: <strong>la
+tangente non esiste</strong>. Ma perché l’asse <span
+class="math inline">x</span> (o un’altra retta per l’origine) non è
+“tangente”? Due risposte: - per definizione la tangente è quella retta:
+se non si può scrivere, non esiste; - la tangente è il limite delle
+secanti: le secanti da destra sono tutte la retta <span
+class="math inline">y = x</span>, quelle da sinistra tutte <span
+class="math inline">y = -x</span>. Limite destro e sinistro diversi,
+quindi il limite non esiste.</p>
+<hr />
+<h2 id="problemi-di-massimo-e-minimo">4. Problemi di massimo e
+minimo</h2>
+<p>Eulero: in sostanza, nulla accade nell’universo fisico che non si
+possa ricondurre a un criterio di massimo o di minimo. Esempi: -
+configurazioni di equilibrio di un sistema meccanico: minimizzano
+un’energia (potenziale, elastica, …); - la luce segue il percorso di
+tempo minimo (<strong>principio di Fermat</strong>); - una bolla di
+sapone senza forze esterne è sferica: minimizza la tensione
+superficiale; - la carica in un conduttore minimizza l’energia del campo
+elettrico (<strong>principio di Kelvin</strong>).</p>
+<p>In Analisi 1 problemi per funzioni di una variabile; in Analisi 2 di
+più variabili (a volte infinite).</p>
+<hr />
+<h2 id="punto-di-massimo-e-valore-massimo">5. Punto di massimo e valore
+massimo</h2>
+<p>Sia <span class="math inline">f : A \to \mathbb{R}</span>, <span
+class="math inline">A \subseteq \mathbb{R}</span>. <span
+class="math inline">x_0 \in A</span> è un <strong>punto di
+massimo</strong> (assoluto) se</p>
+<p><span class="math display">f(x_0) \ge f(x) \quad \text{per ogni } x
+\in A</span></p>
+<p><strong>Non confondere</strong> (nozione nuova: finora si diceva solo
+“massimo”): - il <strong>valore massimo</strong> <span
+class="math inline">\max_A f = \max f(A) = \max\{f(x) : x \in A\}</span>
+sta nel <strong>codominio</strong>; se <span
+class="math inline">x_0</span> è di massimo, <span
+class="math inline">\max_A f = f(x_0)</span>; - il <strong>punto di
+massimo</strong> <span class="math inline">x_0</span> sta nel
+<strong>dominio</strong>.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th></th>
+<th>quanti?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>valore massimo</td>
+<td>al più <strong>uno</strong> (se ce ne fossero due, il più grande
+sarebbe il massimo)</td>
+</tr>
+<tr>
+<td>punti di massimo</td>
+<td>anche <strong>più di uno</strong> (tutti con lo stesso valore)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Punto di minimo:</strong> <span class="math inline">f(x_0)
+\le f(x)</span> per ogni <span class="math inline">x \in A</span>.
+Equivalenze utili:</p>
+<p><span class="math display">x_0 \text{ di minimo} \iff f(x_0) = \min_A
+f \iff f(x_0) = \inf_A f</span></p>
+<p>(l’ultima è già stata usata nella dimostrazione del teorema di
+Weierstrass); analogamente per il massimo.</p>
+<hr />
+<h2 id="massimi-e-minimi-locali-relativi">6. Massimi e minimi locali
+(relativi)</h2>
+<p><span class="math inline">x_0 \in A</span> è un punto di
+<strong>massimo locale</strong> (o relativo) se esiste un intorno <span
+class="math inline">U</span> di <span class="math inline">x_0</span>
+con</p>
+<p><span class="math display">f(x_0) \ge f(x) \quad \text{per ogni } x
+\in U \cap A</span></p>
+<p>cioè è di massimo <strong>guardando solo vicino</strong> a <span
+class="math inline">x_0</span>. Allo stesso modo il <strong>minimo
+locale</strong>.</p>
+<ul>
+<li>Un grafico con più “gobbe”: ogni cima è un massimo locale, ma solo
+la più alta (o le più alte, se allo stesso livello) è di massimo
+assoluto.</li>
+<li>Assoluto <span class="math inline">\Rightarrow</span> locale, non
+viceversa.</li>
+<li>Siccome ogni intorno contiene un <span
+class="math inline">\varepsilon</span>-intorno, la definizione equivale
+a: esiste <span class="math inline">\varepsilon &gt; 0</span> con <span
+class="math inline">f(x) \le f(x_0)</span> per ogni <span
+class="math inline">x \in A</span>, <span class="math inline">|x - x_0|
+&lt; \varepsilon</span>. Per i conti è spesso più comoda.</li>
+</ul>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>40 LEZ UNIVERSITA&#x27; – Parabola osculatrice, polinomio e formula di Taylor, resto di Lagrange, o piccolo e O grande</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-parabola-osculatrice-polinomio-e-formula-di-taylor-resto-di-lagrange-o-piccolo-e-o-grande">40
+LEZ UNIVERSITA’ – Parabola osculatrice, polinomio e formula di Taylor,
+resto di Lagrange, o piccolo e O grande</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 24/11/2026, videolezione ore
+8:32 (1 h 6 min); la seconda videolezione (ore 9:48) risulta con
+trascrizione vuota, quindi qui manca la seconda parte (secondo il
+registro: esercizi sulla formula di Taylor, irrazionalità di <span
+class="math inline">e</span>, calcolo approssimato)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Ripasso: la tangente approssima meglio di ogni altra retta</li>
+<li>Tra le parabole: la parabola osculatrice</li>
+<li>Polinomi di grado <span class="math inline">n</span> e il resto</li>
+<li>Polinomio di Taylor e di Mac Laurin, formula di Taylor</li>
+<li>Teorema di Taylor: resto in forma di Peano e di Lagrange</li>
+<li>Casi <span class="math inline">n = 0</span> (Lagrange) e <span
+class="math inline">n = 1</span> (retta tangente)</li>
+<li>Infinitesimi di ordine superiore: o piccolo e O grande</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (approssimazione del
+grafico, formula di Taylor)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+24/11)</li>
+</ul>
+<hr />
+<h2 id="ripasso-la-retta-tangente">1. Ripasso: la retta tangente</h2>
+<p>Confronto l’errore con la tangente e quello con un’altra retta per lo
+stesso punto (pendenza <span class="math inline">m \ne
+f&#39;(x_0)</span>):</p>
+<p><span class="math display">\frac{f(x) - f(x_0) - f&#39;(x_0)(x -
+x_0)}{f(x) - f(x_0) - m(x - x_0)}</span></p>
+<p>Divido sopra e sotto per <span class="math inline">x - x_0</span>: il
+numeratore tende a <span class="math inline">f&#39;(x_0) - f&#39;(x_0) =
+0</span>, il denominatore a <span class="math inline">f&#39;(x_0) - m
+\ne 0</span>. Il limite è <span class="math inline">0</span>: l’errore
+della tangente tende a zero più velocemente.</p>
+<hr />
+<h2 id="la-parabola-osculatrice">2. La parabola osculatrice</h2>
+<p><strong>Le parabole per il punto:</strong></p>
+<p><span class="math display">y(x) = f(x_0) + a(x - x_0) + b(x -
+x_0)^2</span></p>
+<ul>
+<li>L’errore <span class="math inline">f(x) - y(x) \to 0</span> per
+tutte.</li>
+<li><span class="math inline">\frac{f(x) - y(x)}{x - x_0} \to
+f&#39;(x_0) - a</span>: vale <span class="math inline">0</span> se e
+solo se <span class="math inline">a = f&#39;(x_0)</span>. Restano
+infinite parabole (una per ogni <span
+class="math inline">b</span>).</li>
+<li><strong>Chiedo di più:</strong> divido per <span
+class="math inline">(x - x_0)^2</span>, che tende a <span
+class="math inline">0</span> <strong>più velocemente</strong> di <span
+class="math inline">x - x_0</span> (il loro rapporto tende a <span
+class="math inline">0</span>). Con de l’Hôpital (abbassa il grado del
+denominatore), se <span class="math inline">f</span> è derivabile due
+volte:</li>
+</ul>
+<p><span class="math display">\lim_{x \to x_0} \frac{f(x) - f(x_0) -
+f&#39;(x_0)(x - x_0) - b(x - x_0)^2}{(x - x_0)^2} = \lim_{x \to x_0}
+\frac12 \cdot \frac{f&#39;(x) - f&#39;(x_0)}{x - x_0} - b =
+\frac{f&#39;&#39;(x_0)}{2} - b</span></p>
+<p>Vale <span class="math inline">0</span> se e solo se <span
+class="math inline">b = \frac{f&#39;&#39;(x_0)}{2}</span>. <strong>Una
+sola</strong> parabola:</p>
+<p><span class="math display">y(x) = f(x_0) + f&#39;(x_0)(x - x_0) +
+\frac{f&#39;&#39;(x_0)}{2}(x - x_0)^2</span></p>
+<p>Si chiama <strong>parabola osculatrice</strong> (“parabola tangente”
+si capisce, ma non è il nome usato). I primi due termini sono la retta
+tangente.</p>
+<hr />
+<h2 id="andando-avanti-grado-n">3. Andando avanti: grado <span
+class="math inline">n</span></h2>
+<p>(Da una domanda in aula.) Per avere un errore che tende a zero più
+velocemente di <span class="math inline">(x - x_0)^3</span> le parabole
+non bastano: aggiungo <span class="math inline">c(x - x_0)^3</span>, e
+l’unico <span class="math inline">c</span> che funziona è <span
+class="math inline">\frac{f&#39;&#39;&#39;(x_0)}{3!}</span>. Notando che
+<span class="math inline">2 = 2!</span> e <span class="math inline">1 =
+1!</span>, lo schema è: la derivata <span
+class="math inline">k</span>-esima va divisa per <span
+class="math inline">k!</span>.</p>
+<hr />
+<h2 id="polinomio-e-formula-di-taylor">4. Polinomio e formula di
+Taylor</h2>
+<p><strong>Definizione.</strong> Sia <span class="math inline">f</span>
+derivabile <span class="math inline">n</span> volte in <span
+class="math inline">x_0</span> (serve la derivabilità anche
+geometricamente: un polinomio non ha punti angolosi, quindi non può
+approssimare bene un punto angoloso). Il <strong>polinomio di
+Taylor</strong> di grado <span class="math inline">n</span> e centro
+<span class="math inline">x_0</span> è</p>
+<p><span class="math display">P_{n, x_0}(x) = \sum_{k=0}^{n}
+\frac{f^{(k)}(x_0)}{k!}\,(x - x_0)^k = f(x_0) + f&#39;(x_0)(x - x_0) +
+\dots + \frac{f^{(n)}(x_0)}{n!}(x - x_0)^n</span></p>
+<ul>
+<li>“Centro <span class="math inline">x_0</span>”: <span
+class="math inline">P_{n, x_0}(x_0) = f(x_0)</span>, il grafico passa
+per il punto. Cambiando punto cambia il polinomio.</li>
+<li>Con <span class="math inline">x_0 = 0</span> si chiama
+<strong>polinomio di Mac Laurin</strong> e si scrive solo <span
+class="math inline">P_n</span>.</li>
+<li>Il <strong>resto</strong> di ordine <span
+class="math inline">n</span> è l’errore <span class="math inline">R_{n,
+x_0}(x) = f(x) - P_{n, x_0}(x)</span> (R come “resto”). Si dice “ordine”
+e non “grado” perché in generale non è un polinomio (per esempio se
+<span class="math inline">f</span> è <span
+class="math inline">\sin</span> o l’esponenziale); se <span
+class="math inline">f</span> è già un polinomio di grado <span
+class="math inline">n</span>, il resto è <span
+class="math inline">0</span>.</li>
+<li>La <strong>formula di Taylor</strong> è <span
+class="math inline">f(x) = P_{n, x_0}(x) + R_{n, x_0}(x)</span>: vera
+per definizione del resto.</li>
+</ul>
+<hr />
+<h2 id="teorema-di-taylor">5. Teorema di Taylor</h2>
+<p>Sia <span class="math inline">f</span> definita su <span
+class="math inline">[a, b]</span>, <span class="math inline">x_0 \in [a,
+b]</span>, derivabile un numero sufficiente di volte.</p>
+<ol type="1">
+<li><strong>(Resto di Peano)</strong> Il resto tende a zero più
+velocemente di <span class="math inline">(x - x_0)^n</span>:</li>
+</ol>
+<p><span class="math display">\lim_{x \to x_0} \frac{R_{n, x_0}(x)}{(x -
+x_0)^n} = 0, \qquad \text{cioè} \qquad f(x) = P_{n, x_0}(x) + o\big((x -
+x_0)^n\big) \ \ (x \to x_0)</span></p>
+<p>e <span class="math inline">P_{n, x_0}</span> è l’unico polinomio di
+grado <span class="math inline">n</span> con questa proprietà.</p>
+<ol start="2" type="1">
+<li><strong>(Resto di Lagrange)</strong> Se <span
+class="math inline">f</span> è derivabile <span class="math inline">n +
+1</span> volte, esiste un punto <span class="math inline">\xi_x</span>
+strettamente compreso tra <span class="math inline">x_0</span> e <span
+class="math inline">x</span> con</li>
+</ol>
+<p><span class="math display">R_{n, x_0}(x) = \frac{f^{(n+1)}(\xi_x)}{(n
++ 1)!}\,(x - x_0)^{n+1}</span></p>
+<p><strong>Perché <span class="math inline">\xi_x</span> e non <span
+class="math inline">x_0</span>.</strong> Se al polinomio aggiungessi il
+termine successivo con <span class="math inline">f^{(n+1)}(x_0)</span>
+resterebbe ancora un resto <span class="math inline">o\big((x -
+x_0)^{n+1}\big)</span>, che in generale non è zero (lo sarebbe solo se
+<span class="math inline">f</span> fosse un polinomio di grado <span
+class="math inline">n + 1</span>). Quindi il resto <strong>non</strong>
+è quel termine calcolato in <span class="math inline">x_0</span>: lo è
+calcolato in un punto opportuno, che dipende da <span
+class="math inline">x</span>, come nella formula del valore medio.</p>
+<p><strong>Dimostrazione.</strong> Per <strong>induzione</strong> su
+<span class="math inline">n</span> (le tesi dipendono da <span
+class="math inline">n</span>): il passo base è Lagrange, i passi
+successivi riordinano i conti fatti per passare da retta a parabola a
+grado <span class="math inline">n</span> (de l’Hôpital per la 1,
+Lagrange per la 2). È sulle slide; saltata in aula: conta capire il
+procedimento e cosa dice il teorema.</p>
+<hr />
+<h2 id="casi-particolari">6. Casi particolari</h2>
+<ul>
+<li><strong><span class="math inline">n = 0</span>:</strong> <span
+class="math inline">f(x) = f(x_0) + f&#39;(\xi_x)(x - x_0)</span>, cioè
+<span class="math inline">f(x) - f(x_0) = f&#39;(\xi_x)(x - x_0)</span>:
+è il <strong>teorema di Lagrange</strong> (la derivata “zeresima” è
+<span class="math inline">f</span> stessa, <span class="math inline">0!
+= 1</span>, <span class="math inline">(x - x_0)^0 = 1</span>).</li>
+<li><strong><span class="math inline">n = 1</span>:</strong> <span
+class="math inline">P_{1, x_0}(x) = f(x_0) + f&#39;(x_0)(x - x_0)</span>
+è la <strong>retta tangente</strong>; <span class="math inline">P_{2,
+x_0}</span> è la parabola osculatrice.</li>
+</ul>
+<hr />
+<h2 id="o-piccolo-e-o-grande">7. o piccolo e O grande</h2>
+<ul>
+<li><span class="math inline">g(x) = o\big((x - x_0)^n\big)</span> per
+<span class="math inline">x \to x_0</span>: <span
+class="math inline">\frac{g(x)}{(x - x_0)^n} \to 0</span>. Si dice che
+<span class="math inline">g</span> è un <strong>infinitesimo di ordine
+superiore</strong> rispetto a <span class="math inline">(x -
+x_0)^n</span> (tende a zero più velocemente).</li>
+<li><span class="math inline">g(x) = O\big((x - x_0)^n\big)</span> per
+<span class="math inline">x \to x_0</span> (O maiuscola, usata in alcuni
+testi e nei corsi di calcolo numerico): <span
+class="math inline">\frac{g(x)}{(x - x_0)^n}</span> è
+<strong>limitata</strong> in un intorno di <span
+class="math inline">x_0</span>. Si dice ordine <strong>maggiore o
+uguale</strong>.</li>
+<li>o piccolo <span class="math inline">\Rightarrow</span> O grande (una
+funzione che tende a <span class="math inline">0</span> è limitata
+vicino al punto), non viceversa. Importante: le due definizioni sono
+diverse, non confonderle.</li>
+</ul>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

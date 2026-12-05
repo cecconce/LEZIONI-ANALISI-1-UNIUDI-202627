@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>38 LEZ UNIVERSITA&#x27; – Teorema dei punti critici, ricerca di massimi e minimi, teoremi di Rolle, Cauchy e Lagrange</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-teorema-dei-punti-critici-ricerca-di-massimi-e-minimi-teoremi-di-rolle-cauchy-e-lagrange">38
+LEZ UNIVERSITA’ – Teorema dei punti critici, ricerca di massimi e
+minimi, teoremi di Rolle, Cauchy e Lagrange</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 20/11/2026, videolezioni ore
+8:30 (1 h 3 min) e ore 9:45 (33 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Dove cercare massimi e minimi: tangente orizzontale</li>
+<li>Teorema dei punti critici (di Fermat) e dimostrazione</li>
+<li>I tre tipi di candidati: punti critici interni, punti di non
+derivabilità, punti di frontiera</li>
+<li>Esercizi: <span class="math inline">x^3 - 3x + 2</span> su <span
+class="math inline">[0, 2]</span> e <span class="math inline">1 -
+|x|</span> su <span class="math inline">[-1, 1]</span></li>
+<li>Teorema di Rolle: dimostrazione e significato geometrico</li>
+<li>Teorema di Cauchy</li>
+<li>Teorema di Lagrange (del valore medio) e interpretazione
+geometrica</li>
+<li>Derivata nulla su un intervallo <span
+class="math inline">\Rightarrow</span> funzione costante</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (problemi di massimo
+e minimo, teoremi sulle funzioni derivabili)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+20/11)</li>
+</ul>
+<hr />
+<h2 id="dove-cercare-massimi-e-minimi">1. Dove cercare massimi e
+minimi</h2>
+<p>Nelle applicazioni si conosce la legge della funzione, non il
+grafico. Un calcolatore può suddividere il dominio in tanti punti e
+confrontare i valori; a mano serve un’idea migliore.</p>
+<p><strong>Dal disegno.</strong> Nei massimi e minimi
+<strong>interni</strong> dove la tangente esiste, la tangente è
+<strong>orizzontale</strong>. Fanno eccezione: i punti angolosi (la
+tangente non esiste) e gli estremi del dominio (la tangente può esistere
+ma non essere orizzontale).</p>
+<hr />
+<h2 id="teorema-dei-punti-critici-o-di-fermat">2. Teorema dei punti
+critici (o di Fermat)</h2>
+<p><strong>Enunciato.</strong> Sia <span class="math inline">f : A \to
+\mathbb{R}</span> e <span class="math inline">x_0</span> un punto di
+massimo o minimo <strong>locale</strong>. Se <span
+class="math inline">f</span> è derivabile in <span
+class="math inline">x_0</span> e <span class="math inline">x_0</span> è
+<strong>interno</strong> al dominio, allora <span
+class="math inline">f&#39;(x_0) = 0</span>.</p>
+<p>È una <strong>condizione necessaria</strong>: dove la derivata non si
+annulla non ci sono massimi né minimi (interni, con <span
+class="math inline">f</span> derivabile). I punti con <span
+class="math inline">f&#39;(x_0) = 0</span> si chiamano <strong>punti
+critici</strong> o <strong>stazionari</strong>.</p>
+<p><strong>Dimostrazione</strong> (caso minimo; il massimo è analogo).
+Per ipotesi esiste</p>
+<p><span class="math display">f&#39;(x_0) = \lim_{x \to x_0} \frac{f(x)
+- f(x_0)}{x - x_0}</span></p>
+<p>In un intorno di <span class="math inline">x_0</span> vale <span
+class="math inline">f(x) \ge f(x_0)</span>: numeratore <span
+class="math inline">\ge 0</span>. - Da destra il denominatore è <span
+class="math inline">&gt; 0</span>: il limite è <span
+class="math inline">\ge 0</span>. - Da sinistra il denominatore è <span
+class="math inline">&lt; 0</span>: il limite è <span
+class="math inline">\le 0</span>.</p>
+<p>Il limite esiste (derivabilità), quindi i due coincidono con <span
+class="math inline">f&#39;(x_0)</span>: <span class="math inline">0 \le
+f&#39;(x_0) \le 0</span>.</p>
+<hr />
+<h2 id="il-procedimento-i-candidati">3. Il procedimento: i
+candidati</h2>
+<p>Massimi e minimi locali vanno cercati tra: 1. i <strong>punti critici
+interni</strong> (dove <span class="math inline">f&#39; = 0</span>); 2.
+i punti dove <span class="math inline">f</span> <strong>non è
+derivabile</strong> (il teorema lì non dice nulla); 3. i <strong>punti
+di frontiera</strong> del dominio.</p>
+<p>Poi si confrontano i valori di <span class="math inline">f</span> nei
+candidati.</p>
+<hr />
+<h2 id="esercizi">4. Esercizi</h2>
+<p><strong><span class="math inline">f(x) = x^3 - 3x + 2</span> su <span
+class="math inline">[0, 2]</span>.</strong> Il testo chiede massimo e
+minimo (valori, non punti) di <span class="math inline">f</span>
+ristretta a <span class="math inline">[0, 2]</span> (non sul dominio
+naturale <span class="math inline">\mathbb{R}</span>). -
+<strong>Esistenza:</strong> <span class="math inline">f</span> continua
+(polinomio) su un intervallo chiuso e limitato: per
+<strong>Weierstrass</strong> esistono. - <strong>Candidati:</strong>
+<span class="math inline">f&#39;(x) = 3x^2 - 3 = 0 \iff x = \pm
+1</span>; solo <span class="math inline">1</span> è nel dominio. Punti
+di non derivabilità: nessuno. Frontiera: <span
+class="math inline">0</span> e <span class="math inline">2</span>. -
+<strong>Valori:</strong> <span class="math inline">f(1) = 0</span>,
+<span class="math inline">f(0) = 2</span>, <span
+class="math inline">f(2) = 8 - 6 + 2 = 4</span>. -
+<strong>Risultato:</strong> minimo <span class="math inline">0</span>
+(nel punto <span class="math inline">1</span>), massimo <span
+class="math inline">4</span> (nel punto <span
+class="math inline">2</span>).</p>
+<p><strong><span class="math inline">f(x) = 1 - |x|</span> su <span
+class="math inline">[-1, 1]</span>.</strong> - Continua su un chiuso e
+limitato: massimo e minimo esistono (Weierstrass). - Per casi: <span
+class="math inline">f(x) = 1 + x</span> per <span class="math inline">x
+\in [-1, 0)</span>, <span class="math inline">f(x) = 1 - x</span> per
+<span class="math inline">x \in [0, 1]</span>. Quindi <span
+class="math inline">f&#39; = 1</span> a sinistra di <span
+class="math inline">0</span>, <span class="math inline">f&#39; =
+-1</span> a destra; in <span class="math inline">0</span> non esiste
+(punto angoloso). In <span class="math inline">0</span> non si può
+derivare “pezzo per pezzo”: a destra e a sinistra la legge è diversa. -
+<strong>Candidati:</strong> nessun punto critico; <span
+class="math inline">0</span> (non derivabile); <span
+class="math inline">\pm 1</span> (frontiera). - <strong>Valori:</strong>
+<span class="math inline">f(0) = 1</span>, <span
+class="math inline">f(\pm1) = 0</span>. - <strong>Risultato:</strong>
+massimo <span class="math inline">1</span> (unico punto di massimo <span
+class="math inline">0</span>), minimo <span class="math inline">0</span>
+(due punti di minimo, <span class="math inline">1</span> e <span
+class="math inline">-1</span>).</p>
+<hr />
+<h2 id="teorema-di-rolle">5. Teorema di Rolle</h2>
+<p><strong>Enunciato.</strong> Sia <span class="math inline">f : [a, b]
+\to \mathbb{R}</span> 1. continua in <span class="math inline">[a,
+b]</span>, 2. derivabile in <span class="math inline">(a, b)</span>, 3.
+con <span class="math inline">f(a) = f(b)</span>.</p>
+<p>Allora esiste <span class="math inline">c \in (a, b)</span> con <span
+class="math inline">f&#39;(c) = 0</span>. È una condizione
+<strong>sufficiente</strong> per l’esistenza di un punto critico
+interno.</p>
+<p><strong>Esempio in negativo.</strong> <span class="math inline">1 -
+|x|</span> su <span class="math inline">[-1, 1]</span> è continua e
+<span class="math inline">f(-1) = f(1)</span>, ma non ha punti critici:
+manca la derivabilità in <span class="math inline">0</span>.</p>
+<p><strong>Significato geometrico.</strong> Per tornare allo stesso
+livello evitando una tangente orizzontale l’unico modo è un punto
+angoloso: il grafico di una funzione derivabile <strong>non ha punti
+angolosi</strong>.</p>
+<p><strong>Dimostrazione (solo logica, nessun conto).</strong> Per
+<strong>Weierstrass</strong> esistono un punto di minimo <span
+class="math inline">x_0</span> e uno di massimo <span
+class="math inline">x_1</span>. - Se <span
+class="math inline">x_0</span> è interno, per il teorema dei punti
+critici <span class="math inline">f&#39;(x_0) = 0</span>: fatto. Lo
+stesso se è interno <span class="math inline">x_1</span>. - Altrimenti
+stanno entrambi negli estremi, dove <span class="math inline">f(a) =
+f(b)</span>: minimo <span class="math inline">=</span> massimo, quindi
+<span class="math inline">f</span> è <strong>costante</strong> e <span
+class="math inline">f&#39; = 0</span> in tutto <span
+class="math inline">(a, b)</span>.</p>
+<p>(Il quadratino in fondo alle dimostrazioni significa “come volevasi
+dimostrare”; il prof racconta delle riviste di matematica e della
+biblioteca, con il catalogo online.)</p>
+<hr />
+<h2 id="teorema-di-cauchy">6. Teorema di Cauchy</h2>
+<p><strong>Prima osservazione.</strong> Se <span
+class="math inline">g</span> è continua in <span class="math inline">[a,
+b]</span>, derivabile in <span class="math inline">(a, b)</span> e <span
+class="math inline">g&#39;(x) \ne 0</span> per ogni <span
+class="math inline">x \in (a, b)</span>, allora <span
+class="math inline">g(a) \ne g(b)</span>: altrimenti Rolle darebbe un
+punto con <span class="math inline">g&#39; = 0</span>.</p>
+<p><strong>La funzione ausiliaria.</strong> Date <span
+class="math inline">f</span>, <span class="math inline">g</span>
+continue in <span class="math inline">[a, b]</span> e derivabili in
+<span class="math inline">(a, b)</span> (senza chiedere valori uguali
+agli estremi), pongo</p>
+<p><span class="math display">h(x) = \big(f(b) - f(a)\big)\, g(x) -
+\big(g(b) - g(a)\big)\, f(x)</span></p>
+<p>Facendo i conti <span class="math inline">h(a) = h(b) = f(b)g(a) -
+g(b)f(a)</span>, quindi <span class="math inline">h</span> soddisfa
+<strong>tutte</strong> le ipotesi di Rolle: esiste <span
+class="math inline">c</span> con <span class="math inline">h&#39;(c) =
+0</span>, cioè</p>
+<p><span class="math display">\big(f(b) - f(a)\big)\, g&#39;(c) =
+\big(g(b) - g(a)\big)\, f&#39;(c)</span></p>
+<p><strong>Enunciato (teorema di Cauchy).</strong> Se in più <span
+class="math inline">g&#39; \ne 0</span> in <span class="math inline">(a,
+b)</span>, allora <span class="math inline">g(a) \ne g(b)</span> ed
+esiste <span class="math inline">c \in (a, b)</span> con</p>
+<p><span class="math display">\frac{f(b) - f(a)}{g(b) - g(a)} =
+\frac{f&#39;(c)}{g&#39;(c)} \qquad \text{(formula di Cauchy)}</span></p>
+<hr />
+<h2 id="teorema-di-lagrange-del-valore-medio">7. Teorema di Lagrange
+(del valore medio)</h2>
+<p>Caso particolare (corollario) di Cauchy con <span
+class="math inline">g(x) = x</span> (continua, derivabile, <span
+class="math inline">g&#39; = 1 \ne 0</span>). Storicamente prima
+Lagrange, poi la generalizzazione di Cauchy.</p>
+<p><strong>Enunciato.</strong> Se <span class="math inline">f</span> è
+continua in <span class="math inline">[a, b]</span> e derivabile in
+<span class="math inline">(a, b)</span> (con <span class="math inline">a
+&lt; b</span>), esiste <span class="math inline">c \in (a, b)</span>
+con</p>
+<p><span class="math display">\frac{f(b) - f(a)}{b - a} = f&#39;(c),
+\qquad \text{cioè} \qquad f(b) - f(a) = f&#39;(c)(b - a)</span></p>
+<p><strong>Interpretazione geometrica.</strong> A sinistra c’è la
+pendenza della <strong>secante</strong> tra gli estremi del grafico, a
+destra quella della <strong>tangente</strong> in <span
+class="math inline">c</span>: esiste almeno una tangente
+<strong>parallela alla secante</strong>. Senza derivabilità è falso (un
+punto angoloso può evitarlo). Si chiama “del valore medio” perché il
+rapporto incrementale è una sorta di media.</p>
+<p>Ha molte applicazioni allo studio di funzione (per esempio segno
+della derivata e crescenza).</p>
+<hr />
+<h2 id="derivata-nulla-su-un-intervallo">8. Derivata nulla su un
+intervallo</h2>
+<p><strong>Teorema.</strong> Se <span class="math inline">f</span> è
+derivabile sull’intervallo <span class="math inline">(a, b)</span> e
+<span class="math inline">f&#39;(x) = 0</span> per ogni <span
+class="math inline">x</span>, allora <span class="math inline">f</span>
+è costante.</p>
+<p><strong>Dimostrazione.</strong> Lagrange su ogni <span
+class="math inline">[x, y] \subseteq (a, b)</span>: <span
+class="math inline">f(y) - f(x) = f&#39;(c)(y - x) = 0</span>.</p>
+<p><strong>Serve che il dominio sia un intervallo.</strong> Su <span
+class="math inline">(a, b) \cup (c, d)</span> una funzione che vale
+<span class="math inline">c_1</span> sul primo intervallo e <span
+class="math inline">c_2</span> sul secondo ha derivata nulla ovunque ma
+non è costante: è <strong>costante a tratti</strong> (in inglese
+<em>piecewise constant</em>, “a pezzi”).</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

@@ -40,6 +40,14 @@ Si aggiorna ogni domenica alle 20:17 con l'attività «Aggiornamento Analisi 1»
 | 30 | 10/11/2026 | $\sin n$ non ha limite, successioni definite per induzione *(dalla videolezione, non ancora studiata)* | [30 LEZ UNIVERSITA'](<30%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 31 | 11/11/2026 | Limite di $\sqrt[n]{n}$, confronto tra infiniti e o piccolo, il numero $e$ di Eulero *(dalla videolezione, non ancora studiata)* | [31 LEZ UNIVERSITA'](<31%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 32 | 12/11/2026 | Limite inferiore e superiore di una successione, criterio della radice *(dalla videolezione, non ancora studiata)* | [32 LEZ UNIVERSITA'](<32%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 33 | 13/11/2026 | Teorema di Cesàro, criterio del rapporto, limiti fondamentali, verso il teorema degli zeri *(dalla videolezione, non ancora studiata)* | [33 LEZ UNIVERSITA'](<33%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 34 | 16/11/2026 | Teorema degli zeri e bisezione, valori intermedi, Bolzano-Weierstrass, verso il teorema di Weierstrass *(dalla videolezione, non ancora studiata)* | [34 LEZ UNIVERSITA'](<34%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 35 | 17/11/2026 | Teorema di Weierstrass, funzioni coercive, continuità uniforme, teorema di Heine-Cantor *(dalla videolezione, non ancora studiata)* | [35 LEZ UNIVERSITA'](<35%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 36 | 18/11/2026 | Derivata, derivabile ⇒ continua, regole di derivazione, funzione composta e inversa *(dalla videolezione, non ancora studiata)* | [36 LEZ UNIVERSITA'](<36%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 37 | 19/11/2026 | Derivate successive, retta tangente, punti di massimo e minimo assoluti e locali *(dalla videolezione, non ancora studiata)* | [37 LEZ UNIVERSITA'](<37%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 38 | 20/11/2026 | Teorema dei punti critici, ricerca di massimi e minimi, teoremi di Rolle, Cauchy e Lagrange *(dalla videolezione, non ancora studiata)* | [38 LEZ UNIVERSITA'](<38%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 39 | 23/11/2026 | Equazione $y' = y$, derivata limitata ⇒ lipschitziana, criterio di monotonia, de l'Hôpital, approssimazione con la tangente *(dalla videolezione, non ancora studiata)* | [39 LEZ UNIVERSITA'](<39%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 40 | 24/11/2026 | Parabola osculatrice, polinomio e formula di Taylor, resto di Lagrange, o piccolo e O grande *(dalla videolezione, non ancora studiata)* | [40 LEZ UNIVERSITA'](<40%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 
 ## Calendario ufficiale del corso (registro del prof. Freddi)
 Dal registro delle lezioni del 24/11/2026: 38 lezioni, 75 ore svolte su 96 previste. Gli argomenti sono riassunti dal registro. L'ultima colonna dice in quale cartella di questo repository l'ho studiata (vuota = ancora da studiare).
@@ -76,13 +84,13 @@ Dal registro delle lezioni del 24/11/2026: 38 lezioni, 75 ore svolte su 96 previ
 | 28 | 10/11/2026 | 2 | Successioni definite per induzione | 30 |
 | 29 | 11/11/2026 | 2 | Limite di ⁿ√n, o piccolo, il numero e di Eulero | 31 |
 | 30 | 12/11/2026 | 1 | Limite inferiore e superiore di una successione, criterio della radice per le successioni | 32 |
-| 31 | 13/11/2026 | 2 | Limiti fondamentali |  |
-| 32 | 16/11/2026 | 2 | Teorema degli zeri, teorema di Bolzano-Weierstrass |  |
-| 33 | 17/11/2026 | 2 | Teorema di Weierstrass, funzioni uniformemente continue, teorema di Heine-Cantor |  |
-| 34 | 18/11/2026 | 2 | Derivata, regole di derivazione, derivate delle funzioni elementari, funzioni composte e inversa |  |
-| 35 | 19/11/2026 | 1 | Derivate di ordine superiore, retta tangente, problemi di massimo e minimo, massimi e minimi locali |  |
-| 36 | 20/11/2026 | 2 | Teorema dei punti critici, teoremi di Rolle, Cauchy e Lagrange, funzioni con derivata nulla in un intervallo |  |
-| 37 | 23/11/2026 | 2 | Esempi di equazioni differenziali, criterio di monotonia, teoremi di de l'Hôpital, approssimazione del grafico |  |
-| 38 | 24/11/2026 | 2 | Approssimazione del grafico, teorema di Taylor, simboli di Landau, irrazionalità di e, calcolo approssimato |  |
+| 31 | 13/11/2026 | 2 | Limiti fondamentali | 33 |
+| 32 | 16/11/2026 | 2 | Teorema degli zeri, teorema di Bolzano-Weierstrass | 34 |
+| 33 | 17/11/2026 | 2 | Teorema di Weierstrass, funzioni uniformemente continue, teorema di Heine-Cantor | 35 |
+| 34 | 18/11/2026 | 2 | Derivata, regole di derivazione, derivate delle funzioni elementari, funzioni composte e inversa | 36 |
+| 35 | 19/11/2026 | 1 | Derivate di ordine superiore, retta tangente, problemi di massimo e minimo, massimi e minimi locali | 37 |
+| 36 | 20/11/2026 | 2 | Teorema dei punti critici, teoremi di Rolle, Cauchy e Lagrange, funzioni con derivata nulla in un intervallo | 38 |
+| 37 | 23/11/2026 | 2 | Esempi di equazioni differenziali, criterio di monotonia, teoremi di de l'Hôpital, approssimazione del grafico | 39 |
+| 38 | 24/11/2026 | 2 | Approssimazione del grafico, teorema di Taylor, simboli di Landau, irrazionalità di e, calcolo approssimato | 40 |
 
-Ultimo aggiornamento: 2026-12-04
+Ultimo aggiornamento: 2026-12-05

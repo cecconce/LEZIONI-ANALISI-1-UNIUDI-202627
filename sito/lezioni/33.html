@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>33 LEZ UNIVERSITA&#x27; – Teorema di Cesàro, criterio del rapporto, limiti fondamentali, verso il teorema degli zeri</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-teorema-di-cesàro-criterio-del-rapporto-limiti-fondamentali-verso-il-teorema-degli-zeri">33
+LEZ UNIVERSITA’ – Teorema di Cesàro, criterio del rapporto, limiti
+fondamentali, verso il teorema degli zeri</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 13/11/2026, videolezioni ore
+8:30 (1 h 11 min) e ore 9:53 (27 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Successioni delle medie (aritmetiche, geometriche, armoniche) e
+teorema di Cesàro</li>
+<li>Esempio: <span class="math inline">\frac{\log n!}{n} \to
++\infty</span></li>
+<li>Criterio del rapporto (e sua dimostrazione con le medie
+geometriche)</li>
+<li>Confronto tra <span class="math inline">n^p</span>, <span
+class="math inline">a^n</span>, <span class="math inline">n!</span>,
+<span class="math inline">n^n</span></li>
+<li>Dal limite di una successione al limite di una funzione: <span
+class="math inline">\left(1 + \frac1x\right)^x \to e</span> e la parte
+intera</li>
+<li>Tabella dei limiti fondamentali e il loro significato
+geometrico</li>
+<li>Esercizio: <span class="math inline">\lim_{x \to 0^+} \left(1 +
+\frac1x\right)^{\sin x}</span></li>
+<li>Zeri di una funzione ed enunciato del teorema degli zeri</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (limiti
+fondamentali, criteri per le successioni)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+13/11)</li>
+</ul>
+<hr />
+<h2 id="successioni-delle-medie-e-teorema-di-cesàro">1. Successioni
+delle medie e teorema di Cesàro</h2>
+<p><strong>L’idea.</strong> Da una successione <span
+class="math inline">(a_n)</span> se ne costruiscono altre facendo la
+media dei primi <span class="math inline">n</span> termini. Se gli <span
+class="math inline">a_n</span> si avvicinano sempre più a <span
+class="math inline">L</span>, anche la loro media dovrebbe avvicinarsi a
+<span class="math inline">L</span> (caso limite: tutti uguali a <span
+class="math inline">L</span>, la media è sempre <span
+class="math inline">L</span>).</p>
+<p><strong>I simboli del prof.</strong></p>
+<p><span class="math display">\alpha_n = \frac{a_1 + \dots + a_n}{n} \
+\text{(aritmetica)}, \qquad \gamma_n = \sqrt[n]{a_1 \cdots a_n} \
+\text{(geometrica)}, \qquad \frac{n}{\frac1{a_1} + \dots + \frac1{a_n}}
+\ \text{(armonica)}</span></p>
+<p><strong>Teorema di Cesàro.</strong> Se <span class="math inline">a_n
+\to L \in \overline{\mathbb{R}}</span> (anche <span
+class="math inline">\pm\infty</span>), allora anche le successioni delle
+medie tendono a <span class="math inline">L</span>. Si dimostra con la
+definizione di limite (non fatto in aula).</p>
+<p><strong>Esempio.</strong> <span class="math inline">\lim \frac{\log
+n!}{n}</span> è una forma <span
+class="math inline">\frac{\infty}{\infty}</span> (<span
+class="math inline">\log n! \ge \log n \to +\infty</span>). Ma il
+logaritmo di un prodotto è la somma dei logaritmi:</p>
+<p><span class="math display">\frac{\log n!}{n} = \frac{\log 1 + \log 2
++ \dots + \log n}{n}</span></p>
+<p>è la media aritmetica della successione <span
+class="math inline">\log n</span>, che tende a <span
+class="math inline">+\infty</span>. Per Cesàro anche la media tende a
+<span class="math inline">+\infty</span>.</p>
+<hr />
+<h2 id="criterio-del-rapporto">2. Criterio del rapporto</h2>
+<p><strong>Ripasso: criterio della radice.</strong> Se <span
+class="math inline">\limsup \sqrt[n]{|a_n|} &lt; 1</span> (in
+particolare se il limite esiste ed è <span class="math inline">&lt;
+1</span>), allora <span class="math inline">a_n \to 0</span>.</p>
+<p><strong>Il criterio.</strong> Se <span class="math inline">a_n &gt;
+0</span> (strettamente, perché va al denominatore) e</p>
+<p><span class="math display">\lim_{n} \frac{a_{n+1}}{a_n} = L \quad
+\Longrightarrow \quad \lim_n \sqrt[n]{a_n} = L</span></p>
+<p><strong>A cosa serve.</strong> Se la radice <span
+class="math inline">n</span>-esima è difficile da calcolare, si calcola
+il limite del rapporto, dove la radice sparisce. Messo “a cascata” con
+il criterio della radice:</p>
+<p><span class="math display">\lim_n \frac{a_{n+1}}{a_n} &lt; 1 \quad
+\Longrightarrow \quad a_n \to 0</span></p>
+<p><strong>Dimostrazione (mezza riga).</strong> Posto <span
+class="math inline">a_0 = 1</span>, divido e moltiplico per tutti i
+termini precedenti:</p>
+<p><span class="math display">\sqrt[n]{a_n} =
+\sqrt[n]{\frac{a_n}{a_{n-1}} \cdot \frac{a_{n-1}}{a_{n-2}} \cdots
+\frac{a_1}{a_0}}</span></p>
+<p>È la media geometrica della successione <span
+class="math inline">\frac{a_n}{a_{n-1}}</span>, che differisce da <span
+class="math inline">\frac{a_{n+1}}{a_n}</span> solo per il primo
+termine. Per Cesàro ha lo stesso limite <span
+class="math inline">L</span>.</p>
+<hr />
+<h2 id="confrontare-il-comportamento-al-limite">3. Confrontare il
+comportamento al limite</h2>
+<p><strong>Il problema.</strong> Con <span class="math inline">p &gt;
+0</span> e <span class="math inline">a &gt; 1</span> le successioni
+<span class="math inline">n^p</span>, <span
+class="math inline">a^n</span>, <span class="math inline">n!</span>,
+<span class="math inline">n^n</span> tendono tutte a <span
+class="math inline">+\infty</span>, ma con velocità diverse.
+Confrontarle vuol dire calcolare il limite del loro rapporto.</p>
+<ul>
+<li>Già visto: <span class="math inline">\frac{n^p}{a^n} \to 0</span>
+(criterio della radice), cioè <span class="math inline">n^p =
+o(a^n)</span>.</li>
+<li><strong>Con il rapporto:</strong> per <span
+class="math inline">\frac{n^p}{n!}</span> la radice <span
+class="math inline">n</span>-esima non semplifica nulla; il rapporto
+invece sì, perché <span class="math inline">(n+1)! = (n+1)\,
+n!</span>:</li>
+</ul>
+<p><span class="math display">\frac{a_{n+1}}{a_n} =
+\frac{(n+1)^p}{(n+1)!} \cdot \frac{n!}{n^p} =
+\left(\frac{n+1}{n}\right)^{p-1} \cdot \frac1n \to 1 \cdot 0 = 0 &lt;
+1</span></p>
+<p>Quindi <span class="math inline">\frac{n^p}{n!} \to 0</span>, cioè
+<span class="math inline">n^p = o(n!)</span>: il fattoriale va
+all’infinito più in fretta di ogni potenza.</p>
+<hr />
+<h2 id="dalla-successione-alla-funzione-left1-frac1xrightx">4. Dalla
+successione alla funzione: <span class="math inline">\left(1 +
+\frac1x\right)^x</span></h2>
+<p><strong>Il problema.</strong> Sappiamo che <span
+class="math inline">\left(1 + \frac1n\right)^n \to e</span>. La funzione
+<span class="math inline">f(x) = \left(1 + \frac1x\right)^x</span> su
+<span class="math inline">(0, +\infty)</span> ha la stessa legge ma
+<strong>dominio più grande</strong>: è un’altra funzione, e non è detto
+che abbia lo stesso limite.</p>
+<p><strong>Il teorema sui limiti mediante successioni</strong> (modo per
+ricordarlo: “se <span class="math inline">x</span> tende a <span
+class="math inline">x_0</span> lungo una successione, <span
+class="math inline">f</span> tende a <span class="math inline">L</span>
+lungo quella successione”):</p>
+<p><span class="math display">\lim_{x \to x_0} f(x) = L \iff \text{per
+ogni } x_n \to x_0,\ x_n \neq x_0: \ f(x_n) \to L</span></p>
+<ul>
+<li>Verso <span class="math inline">\Rightarrow</span>: se sapessimo il
+limite della funzione, avremmo quello della successione (basta <span
+class="math inline">x_n = n</span>).</li>
+<li>Verso <span class="math inline">\Leftarrow</span>: servirebbe il
+limite lungo <strong>tutte</strong> le successioni che tendono a <span
+class="math inline">+\infty</span> (<span
+class="math inline">n^3</span>, <span class="math inline">\sqrt
+n</span>, …), non solo lungo <span class="math inline">x_n = n</span>.
+Quindi il teorema <strong>non basta</strong>.</li>
+</ul>
+<p><strong>La tecnica giusta: la parte intera.</strong></p>
+<p><span class="math display">[x] := \max\{p \in \mathbb{Z} : p \le x\}
+\quad \text{(il più grande intero} \le x\text{)}</span></p>
+<p>Esempi: <span class="math inline">[0{,}5] = 0</span>, ma <span
+class="math inline">[-0{,}5] = -1</span> (per i negativi non è “quello
+prima della virgola”). Confrontando <span class="math inline">x</span>
+con <span class="math inline">[x]</span> (che è un naturale) ci si
+riconduce alla successione. Il prof non entra nei dettagli (il programma
+è indietro): sono svolti sulle slide. Allo stesso modo si ottiene <span
+class="math inline">\frac{x^p}{a^x} \to 0</span> per <span
+class="math inline">x \to +\infty</span>.</p>
+<hr />
+<h2 id="tabella-dei-limiti-fondamentali">5. Tabella dei limiti
+fondamentali</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>limite</th>
+<th>valore</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="math inline">\displaystyle\lim_{x \to 0} \frac{\sin
+x}{x}</span></td>
+<td><span class="math inline">1</span></td>
+</tr>
+<tr>
+<td><span class="math inline">\displaystyle\lim_{x \to 0} \frac{1 - \cos
+x}{x^2}</span></td>
+<td><span class="math inline">\frac12</span></td>
+</tr>
+<tr>
+<td><span class="math inline">\displaystyle\lim_{x \to +\infty} \left(1
++ \frac1x\right)^x</span></td>
+<td><span class="math inline">e</span></td>
+</tr>
+<tr>
+<td><span class="math inline">\displaystyle\lim_{x \to +\infty}
+\frac{x^p}{a^x}</span> (<span class="math inline">a &gt; 1</span>, <span
+class="math inline">p &gt; 0</span>)</td>
+<td><span class="math inline">0</span></td>
+</tr>
+<tr>
+<td><span class="math inline">\displaystyle\lim_{x \to 0} \frac{\log_a(1
++ x)}{x}</span> (<span class="math inline">a &gt; 0</span>, <span
+class="math inline">a \ne 1</span>)</td>
+<td><span class="math inline">\log_a e</span></td>
+</tr>
+<tr>
+<td><span class="math inline">\displaystyle\lim_{x \to 0} \frac{a^x -
+1}{x}</span></td>
+<td><span class="math inline">\log a</span></td>
+</tr>
+<tr>
+<td><span class="math inline">\displaystyle\lim_{x \to 0^+} x^\alpha
+(\log x)^p</span> (<span class="math inline">\alpha &gt; 0</span>, <span
+class="math inline">p \in \mathbb{N}</span>)</td>
+<td><span class="math inline">0</span></td>
+</tr>
+<tr>
+<td><span class="math inline">\displaystyle\lim_{x \to +\infty}
+\frac{(\log x)^p}{x^\alpha}</span></td>
+<td><span class="math inline">0</span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Base <span class="math inline">e</span>.</strong> Il
+logaritmo in base <span class="math inline">e</span> si scrive senza
+base, <span class="math inline">\log x</span> (gli informatici scrivono
+<span class="math inline">\ln x</span>, logaritmo naturale). Con <span
+class="math inline">a = e</span>: <span
+class="math inline">\frac{\log(1+x)}{x} \to 1</span> e <span
+class="math inline">\frac{e^x - 1}{x} \to 1</span>, perché <span
+class="math inline">\log_a a = 1</span> sempre (è <span
+class="math inline">f^{-1}(f(1)) = 1</span>).</p>
+<p><strong>L’idea geometrica.</strong> <span class="math inline">\sin
+x</span>, <span class="math inline">\log(1 + x)</span>, <span
+class="math inline">e^x - 1</span> e <span class="math inline">x</span>
+tendono tutti a <span class="math inline">0</span> e i loro grafici,
+vicino all’origine, “si confondono” con la retta <span
+class="math inline">y = x</span>: per questo il rapporto tende a <span
+class="math inline">1</span>. Con <span class="math inline">2x</span> al
+denominatore verrebbe <span class="math inline">\frac12</span>, con
+<span class="math inline">mx</span> verrebbe <span
+class="math inline">\frac1m</span>.</p>
+<p><strong>Errori tipici.</strong> <span class="math inline">\frac{\log
+x}{x}</span> per <span class="math inline">x \to 0</span>
+<strong>non</strong> tende a 1: il limite da destra è <span
+class="math inline">-\infty</span>, quindi non vale il limite
+fondamentale (il logaritmo di <span class="math inline">x</span> non
+tende a <span class="math inline">0</span>). Allo stesso modo <span
+class="math inline">\frac{e^x}{x}</span> non tende a 1.</p>
+<p><strong>Ultime due righe.</strong> Danno la stessa informazione: il
+logaritmo tende all’infinito <strong>più lentamente di qualunque
+potenza</strong>, anche con esponente <span
+class="math inline">\alpha</span> vicinissimo a <span
+class="math inline">0</span>. Si ottengono con un cambiamento di
+variabile.</p>
+<hr />
+<h2 id="esercizio-lim_x-to-0-left1-frac1xrightsin-x">6. Esercizio: <span
+class="math inline">\lim_{x \to 0^+} \left(1 + \frac1x\right)^{\sin
+x}</span></h2>
+<ul>
+<li>Dominio <span class="math inline">(0, +\infty)</span>, <span
+class="math inline">0</span> è di accumulazione. Forma <span
+class="math inline">\infty^0</span>, indeterminata (come <span
+class="math inline">\sqrt[n]{n}</span>).</li>
+<li>Scrivo <span class="math inline">e^{\sin x \cdot \log(1 +
+1/x)}</span>: all’esponente c’è <span class="math inline">0 \cdot
+\infty</span>.</li>
+<li>Faccio comparire <span class="math inline">\frac{\sin x}{x} \to
+1</span>: resta <span class="math inline">x \log\!\left(1 +
+\frac1x\right) = x \log(x + 1) - x \log x</span>.</li>
+<li><span class="math inline">x \log x \to 0</span> (tabella, <span
+class="math inline">\alpha = p = 1</span>); <span class="math inline">x
+\log(x + 1) \to 0 \cdot 0 = 0</span>, non è una forma indeterminata (in
+aula il prof prima si è complicato la vita, poi se n’è accorto).</li>
+<li>L’esponente tende a <span class="math inline">0</span>, quindi il
+limite è <span class="math inline">e^0 = 1</span>.</li>
+</ul>
+<p>Il prof sottolinea che un limite si può calcolare in modi diversi (le
+slide usano un cambiamento di variabile): se le idee sono corrette il
+risultato è lo stesso.</p>
+<hr />
+<h2 id="verso-il-teorema-degli-zeri">7. Verso il teorema degli zeri</h2>
+<p><strong>Zeri di una funzione.</strong> Data <span
+class="math inline">f : A \to \mathbb{R}</span>, gli <span
+class="math inline">a \in A</span> con <span class="math inline">f(a) =
+0</span> si chiamano <strong>zeri</strong> di <span
+class="math inline">f</span> (soluzioni o radici dell’equazione <span
+class="math inline">f(x) = 0</span>). Esempi: <span
+class="math inline">x^2 - 1</span> ha zeri <span class="math inline">\pm
+1</span> (<span class="math inline">0</span> non è uno zero: <span
+class="math inline">f(0) = -1</span>); <span class="math inline">x^2 -
+2</span> ha zeri <span class="math inline">\pm\sqrt2</span>.</p>
+<p><strong>Teorema degli zeri (enunciato, dimostrazione la prossima
+volta).</strong> Se <span class="math inline">f : [a, b] \to
+\mathbb{R}</span> è continua e <span class="math inline">f(a) \cdot f(b)
+&lt; 0</span> (segni opposti agli estremi), allora esiste <span
+class="math inline">x_0</span> interno al dominio con <span
+class="math inline">f(x_0) = 0</span>.</p>
+<p><strong>L’idea.</strong> Per passare da sopra a sotto l’asse <span
+class="math inline">x</span> il grafico deve attraversarlo: non può
+“saltare”. È il senso preciso di “si disegna senza staccare la penna”,
+che vale quando il dominio è un <strong>intervallo</strong>. Ovvio
+pensando alla continuità fisica, meno ovvio partendo dalla definizione
+<span class="math inline">\lim_{x \to x_0} f(x) = f(x_0)</span>.</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

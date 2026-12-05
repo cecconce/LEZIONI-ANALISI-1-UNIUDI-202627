@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>35 LEZ UNIVERSITA&#x27; – Teorema di Weierstrass, funzioni coercive, continuità uniforme, teorema di Heine-Cantor</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="testata"><a href="../index.html">Analisi 1 · Lezioni 2026/27</a></header>
+<main>
+<h1
+id="lez-universita-teorema-di-weierstrass-funzioni-coercive-continuità-uniforme-teorema-di-heine-cantor">35
+LEZ UNIVERSITA’ – Teorema di Weierstrass, funzioni coercive, continuità
+uniforme, teorema di Heine-Cantor</h1>
+<ul>
+<li><strong>Docente:</strong> prof. Lorenzo Freddi – Analisi Matematica
+1, Università di Udine, a.a. 2026/27</li>
+<li><strong>Data della lezione:</strong> 17/11/2026, videolezioni ore
+8:34 (58 min) e ore 9:45 (34 min)</li>
+<li><strong>Studiata in chat:</strong> non ancora — appunti ricavati
+dalla videolezione (trascrizione automatica)</li>
+</ul>
+<h2 id="argomenti-trattati">Argomenti trattati</h2>
+<ol type="1">
+<li>Dimostrazione del teorema di Weierstrass (con
+Bolzano-Weierstrass)</li>
+<li>Lemma: esistenza di una successione minimizzante</li>
+<li>Weierstrass è solo una condizione sufficiente</li>
+<li>Esercizio: <span class="math inline">x^2 + x\sin x + \cos x</span>
+ha minimo su <span class="math inline">\mathbb{R}</span>; funzioni
+coercive</li>
+<li>Funzioni uniformemente continue: definizione</li>
+<li>Lipschitziane <span class="math inline">\Rightarrow</span>
+uniformemente continue; modulo di continuità, funzioni hölderiane</li>
+<li><span class="math inline">x^2</span> è continua ma non uniformemente
+continua su <span class="math inline">\mathbb{R}</span></li>
+<li>Teorema di Heine-Cantor</li>
+</ol>
+<h2 id="materiali-su-drive-solo-link">Materiali su Drive (solo
+link)</h2>
+<ul>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1OgQIBe9c9f1YIxR2XMhxxLRMG_xvAXVC">ANALISI
+1 PROF. LORENZO FREDDI</a> – slide del prof. Freddi (teorema di
+Weierstrass, continuità uniforme)</li>
+<li>Cartella <a
+href="https://drive.google.com/drive/folders/1FPDiiLj8EaTNsb37LCXdhxmXUU1IMb--">ANALISI
+1</a> – contiene la trascrizione delle videolezioni (lezione del
+17/11)</li>
+</ul>
+<hr />
+<h2 id="dimostrazione-del-teorema-di-weierstrass">1. Dimostrazione del
+teorema di Weierstrass</h2>
+<p><strong>Enunciato.</strong> <span class="math inline">f : [a, b] \to
+\mathbb{R}</span> continua <span class="math inline">\Rightarrow</span>
+<span class="math inline">f</span> ha massimo e minimo. Si dimostra il
+minimo (il massimo è uguale).</p>
+<p><strong>Obiettivo.</strong> Detto <span class="math inline">m =
+\inf_{[a,b]} f</span>, trovare <span class="math inline">\bar x \in [a,
+b]</span> con <span class="math inline">f(\bar x) = m</span>.</p>
+<p><strong>I passi.</strong> 1. Prendo una <strong>successione
+minimizzante</strong>: <span class="math inline">x_n \in [a, b]</span>
+con <span class="math inline">f(x_n) \to m</span> (esiste per il lemma
+qui sotto). 2. <span class="math inline">(x_n)</span> è limitata (sta in
+<span class="math inline">[a, b]</span>) ma <strong>può non
+convergere</strong>: se l’inf è “raggiunto vicino” a due punti diversi,
+la successione può saltare dall’uno all’altro. 3. Per
+<strong>Bolzano-Weierstrass</strong> c’è una sottosuccessione <span
+class="math inline">x_{n_k} \to \bar x</span>. 4. <span
+class="math inline">\bar x \in [a, b]</span>: per confronto, da <span
+class="math inline">a \le x_{n_k} \le b</span> segue <span
+class="math inline">a \le \bar x \le b</span>. <strong>Qui serve
+l’intervallo chiuso</strong>: su <span class="math inline">(a, b)</span>
+il limite potrebbe essere un estremo, fuori dal dominio. 5. <span
+class="math inline">f(x_n) \to m</span>, quindi anche la
+sottosuccessione: <span class="math inline">f(x_{n_k}) \to m</span>. Per
+la <strong>continuità</strong> <span class="math inline">f(x_{n_k}) \to
+f(\bar x)</span>. Unicità del limite: <span class="math inline">f(\bar
+x) = m</span>.</p>
+<p>Tutte le ipotesi sono usate: limitato (Bolzano-Weierstrass), chiuso
+(<span class="math inline">\bar x</span> nel dominio), continuità
+(ultimo passo).</p>
+<hr />
+<h2 id="lemma-la-successione-minimizzante-esiste">2. Lemma: la
+successione minimizzante esiste</h2>
+<p><strong>Enunciato.</strong> Se <span class="math inline">f : A \to
+\mathbb{R}</span>, <span class="math inline">A \ne \emptyset</span>,
+esiste <span class="math inline">(x_n)</span> in <span
+class="math inline">A</span> con <span class="math inline">f(x_n) \to m
+= \inf_A f</span>. (<span class="math inline">m</span> non può essere
+<span class="math inline">+\infty</span>.)</p>
+<p><strong>Caso <span class="math inline">m = -\infty</span>.</strong>
+Vuol dire <span class="math inline">f</span> non limitata inferiormente:
+non esiste <span class="math inline">p \in \mathbb{R}</span> con <span
+class="math inline">p \le f(x)</span> per ogni <span
+class="math inline">x</span>. Negando: per ogni <span
+class="math inline">p</span> esiste <span class="math inline">x_p</span>
+con <span class="math inline">f(x_p) &lt; p</span>. Con <span
+class="math inline">p = -n</span> ottengo <span
+class="math inline">x_n</span> con <span class="math inline">f(x_n) &lt;
+-n \to -\infty</span>, quindi <span class="math inline">f(x_n) \to
+-\infty</span> per confronto.</p>
+<p><strong>Caso <span class="math inline">m \in
+\mathbb{R}</span>.</strong> L’inf è il <strong>massimo dei
+minoranti</strong>, quindi <span class="math inline">m + \frac1n</span>
+non è un minorante: esiste <span class="math inline">x_n</span> con</p>
+<p><span class="math display">m \le f(x_n) &lt; m + \frac1n</span></p>
+<p>e per i carabinieri <span class="math inline">f(x_n) \to
+m</span>.</p>
+<p><strong>Il consiglio del prof.</strong> Questa dimostrazione usa solo
+definizioni (inf, minorante, negazione dei quantificatori). Se sembra
+difficile è perché non si ricordano le definizioni: ogni volta che si
+legge una parola di cui non si ricorda la definizione, andarla a
+rivedere (“come sul vocabolario”), anche costruendosi un proprio
+vocabolario delle definizioni.</p>
+<hr />
+<h2 id="weierstrass-è-solo-unimplicazione">3. Weierstrass è solo
+un’implicazione</h2>
+<p><span class="math inline">f</span> continua su <span
+class="math inline">[a, b]</span> chiuso e limitato è condizione
+<strong>sufficiente</strong> per l’esistenza di massimo e minimo, non
+necessaria. Esempi con minimo senza le ipotesi: - <span
+class="math inline">x^2</span> su <span
+class="math inline">\mathbb{R}</span>: chiuso ma non limitato, il minimo
+c’è. - <span class="math inline">x^2</span> su <span
+class="math inline">(-1, 1)</span>: non chiuso, il minimo c’è.</p>
+<p>Se le ipotesi non valgono, il teorema semplicemente non dice
+nulla.</p>
+<hr />
+<h2 id="esercizio-fx-x2-x-sin-x-cos-x-ha-minimo-su-mathbbr">4.
+Esercizio: <span class="math inline">f(x) = x^2 + x \sin x + \cos
+x</span> ha minimo su <span class="math inline">\mathbb{R}</span></h2>
+<ul>
+<li><span class="math inline">f</span> è continua, ma <span
+class="math inline">\mathbb{R}</span> non è limitato: Weierstrass non si
+applica direttamente.</li>
+<li><strong>Limiti all’infinito.</strong> <span class="math inline">x^2
++ \cos x \ge x^2 - 1 \to +\infty</span>. Per <span class="math inline">x
+\sin x</span> raccolgo: <span class="math inline">x^2 + x\sin x = x(x +
+\sin x)</span> e <span class="math inline">x + \sin x \ge x - 1 \to
++\infty</span>. Quindi <span class="math inline">f \to +\infty</span>
+per <span class="math inline">x \to +\infty</span>; allo stesso modo
+(<span class="math inline">-\infty \cdot -\infty</span>) per <span
+class="math inline">x \to -\infty</span>.</li>
+<li><strong>Idea grafica.</strong> Una curva continua che parte da <span
+class="math inline">+\infty</span> e torna a <span
+class="math inline">+\infty</span> deve avere un punto più basso.</li>
+<li><strong>In formule.</strong> <span class="math inline">f(0) =
+1</span>, quindi <span class="math inline">\inf f \le 1</span>. Per la
+definizione di limite esistono <span class="math inline">\bar x_2 &lt; 0
+&lt; x_2</span> tali che <span class="math inline">f(x) &gt; 2</span>
+fuori da <span class="math inline">[\bar x_2, x_2]</span>. Quindi l’inf
+su <span class="math inline">\mathbb{R}</span> coincide con l’inf su
+<span class="math inline">[\bar x_2, x_2]</span>, e lì Weierstrass si
+applica: è un minimo.</li>
+</ul>
+<p><strong>Generalizzazione.</strong> Se <span class="math inline">f :
+\mathbb{R} \to \mathbb{R}</span> è continua e <span
+class="math inline">\lim_{x \to \pm\infty} f(x) = +\infty</span>, allora
+<span class="math inline">f</span> ha minimo. Funzioni così si chiamano
+<strong>coercive</strong> (dall’inglese <em>coercive</em>, “coercitive”:
+costringono la funzione ad avere minimo).</p>
+<hr />
+<h2 id="funzioni-uniformemente-continue">5. Funzioni uniformemente
+continue</h2>
+<p><strong>Ripasso.</strong> <span class="math inline">f</span> continua
+in <span class="math inline">D</span> significa continua in ogni
+punto:</p>
+<p><span class="math display">\forall x_0 \in D\ \forall \varepsilon
+&gt; 0\ \exists \delta = \delta(\varepsilon, x_0) &gt; 0 : \ |x - x_0|
+&lt; \delta \Rightarrow |f(x) - f(x_0)| &lt; \varepsilon</span></p>
+<p>Il <span class="math inline">\delta</span> può dipendere
+<strong>sia</strong> da <span class="math inline">\varepsilon</span>
+<strong>sia</strong> dal punto <span class="math inline">x_0</span> (la
+posizione dei simboli nella scrittura non conta).</p>
+<p><strong>L’idea.</strong> In certi casi va bene lo stesso <span
+class="math inline">\delta</span> per tutti i punti (esempio estremo:
+<span class="math inline">f</span> costante, va bene qualunque <span
+class="math inline">\delta</span>). Se il <span
+class="math inline">\delta</span> dipende solo da <span
+class="math inline">\varepsilon</span>, il <span
+class="math inline">\delta</span> è <strong>uniforme</strong> rispetto
+al punto.</p>
+<p><strong>Definizione.</strong> <span class="math inline">f : D \to
+\mathbb{R}</span> è <strong>uniformemente continua</strong> in <span
+class="math inline">D</span> se</p>
+<p><span class="math display">\forall \varepsilon &gt; 0\ \exists
+\delta_\varepsilon &gt; 0 : \ \forall x, y \in D, \ |x - y| &lt;
+\delta_\varepsilon \Rightarrow |f(x) - f(y)| &lt; \varepsilon</span></p>
+<ul>
+<li>Uniformemente continua <span class="math inline">\Rightarrow</span>
+continua (basta prendere <span class="math inline">y = x_0</span>).</li>
+<li>Il viceversa <strong>non</strong> vale (vedi <span
+class="math inline">x^2</span>).</li>
+<li>È un concetto che servirà per gli integrali (e in Analisi 2).</li>
+</ul>
+<hr />
+<h2 id="lipschitziane-hölderiane-modulo-di-continuità">6. Lipschitziane,
+hölderiane, modulo di continuità</h2>
+<p><strong>Lipschitziane <span class="math inline">\Rightarrow</span>
+uniformemente continue.</strong> Se <span class="math inline">|f(x) -
+f(y)| \le L|x - y|</span>, con <span class="math inline">|x - y| &lt;
+\delta</span> ottengo <span class="math inline">|f(x) - f(y)| &lt;
+L\delta</span>; basta <span class="math inline">\delta =
+\frac{\varepsilon}{L}</span>, che non dipende dal punto. Esempi: <span
+class="math inline">\sin x</span>, funzioni affini.</p>
+<p><strong>L’inclusione è stretta.</strong> <span
+class="math inline">\sqrt x</span> è uniformemente continua ma non
+lipschitziana (non lipschitziana: stessa idea usata per <span
+class="math inline">x^2</span>).</p>
+<p><strong>Modulo di continuità.</strong> Basta che valga</p>
+<p><span class="math display">|f(x) - f(y)| \le \omega(|x - y|) \quad
+\text{con} \quad \lim_{t \to 0^+} \omega(t) = 0</span></p>
+<p>perché <span class="math inline">f</span> sia uniformemente continua.
+Casi particolari: - <span class="math inline">\omega(t) = Lt</span>:
+funzioni <strong>lipschitziane</strong>; - <span
+class="math inline">\omega(t) = Ht^\alpha</span> con <span
+class="math inline">0 &lt; \alpha &lt; 1</span>: funzioni
+<strong>hölderiane</strong>, <span class="math inline">|f(x) - f(y)| \le
+H|x - y|^\alpha</span> (per esempio <span class="math inline">\alpha =
+\frac12</span>).</p>
+<p>Il prof dice che probabilmente non lo useremo nel corso, ma è bene
+averlo sentito.</p>
+<hr />
+<h2 id="x2-non-è-uniformemente-continua-su-mathbbr">7. <span
+class="math inline">x^2</span> non è uniformemente continua su <span
+class="math inline">\mathbb{R}</span></h2>
+<p><strong>Osservazione.</strong> Se <span class="math inline">f</span>
+è uniformemente continua, allora <span class="math inline">|x_n - y_n|
+\to 0 \Rightarrow |f(x_n) - f(y_n)| \to 0</span>.</p>
+<p><strong>L’idea dal grafico.</strong> Sulla parabola sposto verso
+l’alto due valori <span class="math inline">f(x)</span>, <span
+class="math inline">f(y)</span> tenendo <strong>fissa</strong> la loro
+distanza: i corrispondenti <span class="math inline">x</span>, <span
+class="math inline">y</span> si avvicinano sempre di più (la parabola
+diventa sempre più ripida). Distanza nel dominio <span
+class="math inline">\to 0</span>, distanza delle immagini costante.</p>
+<p><strong>In formule.</strong> Impongo <span class="math inline">y^2 -
+x^2 = 1</span>: con <span class="math inline">x_n = n</span> e <span
+class="math inline">y_n = \sqrt{n^2 + 1}</span> ho <span
+class="math inline">f(y_n) - f(x_n) = 1</span> sempre, ma</p>
+<p><span class="math display">y_n - x_n = \sqrt{n^2 + 1} - n =
+\frac{1}{\sqrt{n^2 + 1} + n} \to 0</span></p>
+<p><strong>Criterio generale.</strong> <span
+class="math inline">f</span> non è uniformemente continua <span
+class="math inline">\iff</span> esistono <span
+class="math inline">\varepsilon &gt; 0</span> e successioni <span
+class="math inline">(x_n)</span>, <span class="math inline">(y_n)</span>
+in <span class="math inline">D</span> con <span class="math inline">|x_n
+- y_n| \to 0</span> ma <span class="math inline">|f(x_n) - f(y_n)| \ge
+\varepsilon</span>.</p>
+<p>Il prof sottolinea che conta capire il disegno; il trucco dei conti è
+un’idea in più da aggiungere al proprio repertorio.</p>
+<hr />
+<h2 id="teorema-di-heine-cantor">8. Teorema di Heine-Cantor</h2>
+<p><strong>Enunciato.</strong> Se <span class="math inline">f : [a, b]
+\to \mathbb{R}</span> è continua su un intervallo chiuso e limitato,
+allora è <strong>uniformemente continua</strong>. (Stesse ipotesi di
+Weierstrass, tesi diversa.)</p>
+<p><strong>Esempio.</strong> <span class="math inline">x^2</span> su
+<span class="math inline">\mathbb{R}</span> non è uniformemente
+continua, ma ristretta a qualunque <span class="math inline">[a,
+b]</span> (per esempio <span class="math inline">[-7, 13]</span>) lo
+è.</p>
+<p><strong>Dimostrazione (per assurdo, veloce in aula).</strong> -
+Negando la definizione: esiste <span class="math inline">\varepsilon
+&gt; 0</span> tale che per ogni <span class="math inline">\delta</span>
+ci sono <span class="math inline">x_\delta, y_\delta</span> con <span
+class="math inline">|x_\delta - y_\delta| &lt; \delta</span> ma <span
+class="math inline">|f(x_\delta) - f(y_\delta)| \ge \varepsilon</span>.
+(Per negare conviene scrivere l’implicazione come “per ogni”.) - Con
+<span class="math inline">\delta = \frac1n</span> ottengo <span
+class="math inline">(x_n)</span>, <span class="math inline">(y_n)</span>
+sempre più vicine. - <span class="math inline">(x_n)</span> è limitata:
+per Bolzano-Weierstrass <span class="math inline">x_{n_k} \to x</span>,
+e anche <span class="math inline">y_{n_k} \to x</span>. - Per continuità
+<span class="math inline">f(x_{n_k}) \to f(x)</span> e <span
+class="math inline">f(y_{n_k}) \to f(x)</span>, quindi <span
+class="math inline">|f(x_{n_k}) - f(y_{n_k})| \to 0</span>:
+contraddizione con <span class="math inline">\ge \varepsilon</span>.</p>
+<p>Il teorema servirà per gli integrali. Dalla lezione successiva:
+calcolo differenziale (derivate).</p>
+
+</main>
+<footer>Appunti personali di Pierluigi Ceccon · Analisi Matematica 1, Università di Udine.
+Le slide del docente non sono riprodotte qui.</footer>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>
+document.querySelectorAll('.math').forEach(function (el) {
+  try {
+    katex.render(el.textContent, el, {displayMode: el.classList.contains('display'), throwOnError: false});
+  } catch (e) {}
+});
+</script>
+</body>
+</html>
